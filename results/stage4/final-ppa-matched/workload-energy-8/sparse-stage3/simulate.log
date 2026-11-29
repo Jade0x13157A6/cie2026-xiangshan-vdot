@@ -1,0 +1,5 @@
+VCD info: dumpfile activity.raw.vcd opened for output.
+MEASUREMENT BEGIN t_ps=110000
+MEASUREMENT END t_ps=270000
+WORKLOAD PASS stage3 sparse operations=8 cycles=16
+tb.sv:2362: $finish called at 270000 (1ps)

@@ -1,0 +1,36 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-stories260k-ffn/build/vdot-stories260k-ffn-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+STORIES GEMV PASS case=dense_w1 mode=rvvdot rows=172 k=64 padded=176x64 cycles=15087
+STORIES GEMV PASS case=dense_w1 mode=rvvout rows=172 k=64 padded=176x64 cycles=12380
+STORIES GEMV PASS case=dense_w1 mode=denseacc rows=172 k=64 padded=176x64 cycles=4420
+STORIES GEMV PASS case=dense_w3 mode=rvvdot rows=172 k=64 padded=176x64 cycles=15208
+STORIES GEMV PASS case=dense_w3 mode=rvvout rows=172 k=64 padded=176x64 cycles=12240
+STORIES GEMV PASS case=dense_w3 mode=denseacc rows=172 k=64 padded=176x64 cycles=4347
+STORIES GEMV PASS case=dense_w2 mode=rvvdot rows=64 k=172 padded=64x176 cycles=16929
+STORIES GEMV PASS case=dense_w2 mode=rvvout rows=64 k=172 padded=64x176 cycles=12332
+STORIES GEMV PASS case=dense_w2 mode=denseacc rows=64 k=172 padded=64x176 cycles=4088
+STORIES GEMV PASS case=sparse_w1 mode=rvvdot rows=172 k=64 padded=176x64 cycles=14375
+STORIES GEMV PASS case=sparse_w1 mode=rvvout rows=172 k=64 padded=176x64 cycles=10436
+STORIES GEMV PASS case=sparse_w1 mode=denseacc rows=172 k=64 padded=176x64 cycles=4346
+STORIES GEMV PASS case=sparse_w1 mode=sparse10 rows=172 k=64 padded=176x64 cycles=2862
+STORIES GEMV PASS case=sparse_w1 mode=sparse16 rows=172 k=64 padded=176x64 cycles=2500
+STORIES GEMV PASS case=sparse_w3 mode=rvvdot rows=172 k=64 padded=176x64 cycles=10459
+STORIES GEMV PASS case=sparse_w3 mode=rvvout rows=172 k=64 padded=176x64 cycles=10344
+STORIES GEMV PASS case=sparse_w3 mode=denseacc rows=172 k=64 padded=176x64 cycles=4284
+STORIES GEMV PASS case=sparse_w3 mode=sparse10 rows=172 k=64 padded=176x64 cycles=2805
+STORIES GEMV PASS case=sparse_w3 mode=sparse16 rows=172 k=64 padded=176x64 cycles=2428
+STORIES GEMV PASS case=sparse_w2 mode=rvvdot rows=64 k=172 padded=64x176 cycles=11245
+STORIES GEMV PASS case=sparse_w2 mode=rvvout rows=64 k=172 padded=64x176 cycles=11170
+STORIES GEMV PASS case=sparse_w2 mode=denseacc rows=64 k=172 padded=64x176 cycles=3922
+STORIES GEMV PASS case=sparse_w2 mode=sparse10 rows=64 k=172 padded=64x176 cycles=3233
+STORIES GEMV PASS case=sparse_w2 mode=sparse16 rows=64 k=172 padded=64x176 cycles=2775
+STORIES REAL FFN ALL PASS cases=6 checks=24
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 332,928, cycleCnt = 475,462, IPC = 0.700220
+[0m[34mSeed=0 Guest cycle spent: 475,482 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 761,636ms
+[0m

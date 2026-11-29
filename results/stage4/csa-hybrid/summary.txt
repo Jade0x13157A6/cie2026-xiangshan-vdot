@@ -1,0 +1,12 @@
+Standalone pre-layout Nangate45; no whole-core Fmax/power claim.
+Mode order: all, dense, denseacc, sparse, sparseacc.
+Architecture               Area/um2    All/ns      D/ns     DA/ns      S/ns     SA/ns
+csa_current                5347.398    3.1926    1.9558    2.8352    1.9157    2.3661
+csa_fused                  5534.928    2.8152    2.4672    2.4911    2.3350    2.3412
+csa_hybrid_shared          5356.442    2.7376    1.6968    2.3359    1.6051    2.3888
+csa_hybrid_split           5796.672    2.7472    1.9482    2.3818    1.8988    2.3945
+Relative to current (%; negative means reduced):
+csa_current                +0.00%     +0.00%     +0.00%     +0.00%     +0.00%     +0.00%
+csa_fused                  +3.51%    -11.82%    +26.15%    -12.14%    +21.89%     -1.05%
+csa_hybrid_shared          +0.17%    -14.25%    -13.24%    -17.61%    -16.21%     +0.96%
+csa_hybrid_split           +8.40%    -13.95%     -0.39%    -15.99%     -0.88%     +1.20%

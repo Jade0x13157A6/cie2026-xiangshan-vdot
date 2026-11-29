@@ -1,0 +1,5 @@
+cf021fa7b9df8b9b4a92d43c0d7491a27696db0012436a714e386bfe53ed52cf  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-ffn-gemv-stage4/Makefile
+7d7eee4be3c96baf9743a041107e70489db0c8c82448d0b3ece20c8f550f0c83  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-ffn-gemv-stage4/main.c
+777cc40f7628932f08ea56c24bfe292ac8091c3a7b301e30d8cc11954090dc6c  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-ffn-gemv-stage4/build/vdot-ffn-gemv-stage4-riscv64-xs.bin
+d0ccab2df82337b60ae918dcb55baf86a0c7403c760e705771b126d451da0aff  /home/jade/work/xiangshan-vdot/xs-env/XiangShan/build/emu
+148d5aade556b6d5441ec38a8d3b04534fa721bb364015de4890b647b8227bae  /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so

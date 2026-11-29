@@ -1,0 +1,7 @@
+STORIES E2E mode=0 pos=0 token=1 pred=403 py_pred=403 rmse_x1000=0 cosine_x100000=100000 maxerr_x1000=0 calls=36 hash=c70b85f3 cycles=0 gemv=0
+STORIES E2E mode=0 pos=1 token=403 pred=407 py_pred=407 rmse_x1000=0 cosine_x100000=100000 maxerr_x1000=0 calls=36 hash=9a4d8c14 cycles=0 gemv=0
+STORIES E2E TOTAL mode=0 positions=2 cycles=0 gemv=0
+STORIES E2E mode=1 pos=0 token=1 pred=403 py_pred=403 rmse_x1000=0 cosine_x100000=100000 maxerr_x1000=0 calls=36 hash=c70b85f3 cycles=0 gemv=0
+STORIES E2E mode=1 pos=1 token=403 pred=407 py_pred=407 rmse_x1000=0 cosine_x100000=100000 maxerr_x1000=0 calls=36 hash=9a4d8c14 cycles=0 gemv=0
+STORIES E2E TOTAL mode=1 positions=2 cycles=0 gemv=0
+STORIES FULL FORWARD ALL PASS positions=2 modes=2 matrices_per_position=36

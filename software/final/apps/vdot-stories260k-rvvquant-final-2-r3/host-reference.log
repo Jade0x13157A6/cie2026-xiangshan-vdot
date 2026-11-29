@@ -1,0 +1,22 @@
+RVVQUANT FINAL START positions=2 modes=2 rounds=3
+RVVQUANT FINAL TOKEN round=0 mode=0 pos=0 token=1 pred=403 py_pred=403 cycles=0
+RVVQUANT FINAL TOKEN round=0 mode=0 pos=1 token=403 pred=407 py_pred=407 cycles=0
+RVVQUANT FINAL TOTAL round=0 mode=0 positions=2 cycles=0
+RVVQUANT FINAL TOKEN round=0 mode=1 pos=0 token=1 pred=403 py_pred=403 cycles=0
+RVVQUANT FINAL TOKEN round=0 mode=1 pos=1 token=403 pred=407 py_pred=407 cycles=0
+RVVQUANT FINAL TOTAL round=0 mode=1 positions=2 cycles=0
+RVVQUANT FINAL TOKEN round=1 mode=1 pos=0 token=1 pred=403 py_pred=403 cycles=0
+RVVQUANT FINAL TOKEN round=1 mode=1 pos=1 token=403 pred=407 py_pred=407 cycles=0
+RVVQUANT FINAL TOTAL round=1 mode=1 positions=2 cycles=0
+RVVQUANT FINAL TOKEN round=1 mode=0 pos=0 token=1 pred=403 py_pred=403 cycles=0
+RVVQUANT FINAL TOKEN round=1 mode=0 pos=1 token=403 pred=407 py_pred=407 cycles=0
+RVVQUANT FINAL TOTAL round=1 mode=0 positions=2 cycles=0
+RVVQUANT FINAL TOKEN round=2 mode=0 pos=0 token=1 pred=403 py_pred=403 cycles=0
+RVVQUANT FINAL TOKEN round=2 mode=0 pos=1 token=403 pred=407 py_pred=407 cycles=0
+RVVQUANT FINAL TOTAL round=2 mode=0 positions=2 cycles=0
+RVVQUANT FINAL TOKEN round=2 mode=1 pos=0 token=1 pred=403 py_pred=403 cycles=0
+RVVQUANT FINAL TOKEN round=2 mode=1 pos=1 token=403 pred=407 py_pred=407 cycles=0
+RVVQUANT FINAL TOTAL round=2 mode=1 positions=2 cycles=0
+RVVQUANT FINAL STATS mode=0 rounds=3 min=0 median=0 max=0
+RVVQUANT FINAL STATS mode=1 rounds=3 min=0 median=0 max=0
+STORIES RVVQUANT FINAL ALL PASS positions=2 modes=2 rounds=3

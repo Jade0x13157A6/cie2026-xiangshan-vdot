@@ -1,0 +1,24 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-vecquant4/build/vdot-real-int8-vecquant4-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+S24-VECQUANT BOUNDARY PASS
+S24-VECQUANT VERIFY PASS mode=vecquant samples=32 correct=31 reference=python-int8
+S24-VECQUANT VERIFY PASS mode=fullblock samples=32 correct=31 reference=python-int8
+S24-VECQUANT ROUND round=0 warmup vecquant=17441 fullblock=20288
+S24-VECQUANT ROUND round=1 warmup vecquant=16381 fullblock=16681
+S24-VECQUANT ROUND round=2 warmup vecquant=15724 fullblock=14919
+S24-VECQUANT ROUND round=3 measured vecquant=15013 fullblock=14620
+S24-VECQUANT ROUND round=4 measured vecquant=15354 fullblock=14104
+S24-VECQUANT ROUND round=5 measured vecquant=14933 fullblock=14490
+S24-VECQUANT ROUND round=6 measured vecquant=15244 fullblock=14094
+S24-VECQUANT ROUND round=7 measured vecquant=14899 fullblock=14487
+S24-VECQUANT MEDIAN samples=32 rounds=5 warmup=3 vecquant=15013 fullblock=14487
+S24-VECQUANT ALL PASS reference_predictions_match=yes layer0_dots_match=yes hidden_match=yes layer1_dots_match=yes
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 655,565, cycleCnt = 481,236, IPC = 1.362253
+[0m[34mSeed=0 Guest cycle spent: 481,256 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 742,249ms
+[0m

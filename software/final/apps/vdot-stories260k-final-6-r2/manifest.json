@@ -1,0 +1,25 @@
+{
+  "model_sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696",
+  "tokens": [
+    1,
+    403,
+    407,
+    261,
+    378,
+    432
+  ],
+  "predictions": [
+    403,
+    407,
+    261,
+    378,
+    432,
+    383
+  ],
+  "prompt_length": 5,
+  "rounds": 2,
+  "verify": false,
+  "mode0": "RVVOut + quant reuse",
+  "mode1": "DenseACC + quant reuse",
+  "scope": "forward + argmax; checks and printing outside measured region; hash only in verify build; alternating order; prompt then greedy decode; tokenizer excluded"
+}

@@ -1,0 +1,23 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-biasacc/build/vdot-real-int8-biasacc-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+S24-BIASACC VERIFY PASS mode=biasacc samples=32 correct=31 reference=python-int8
+S24-BIASACC VERIFY PASS mode=fullblock samples=32 correct=31 reference=python-int8
+S24-BIASACC ROUND round=0 warmup biasacc=20631 fullblock=20099
+S24-BIASACC ROUND round=1 warmup biasacc=16088 fullblock=16213
+S24-BIASACC ROUND round=2 warmup biasacc=14719 fullblock=14945
+S24-BIASACC ROUND round=3 measured biasacc=14100 fullblock=14805
+S24-BIASACC ROUND round=4 measured biasacc=14179 fullblock=14318
+S24-BIASACC ROUND round=5 measured biasacc=13856 fullblock=14410
+S24-BIASACC ROUND round=6 measured biasacc=14189 fullblock=14072
+S24-BIASACC ROUND round=7 measured biasacc=13828 fullblock=14410
+S24-BIASACC MEDIAN samples=32 rounds=5 warmup=3 biasacc=14100 fullblock=14410
+S24-BIASACC ALL PASS reference_predictions_match=yes layer0_biased_or_raw_match=yes hidden_match=yes layer1_biased_or_raw_match=yes
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 746,738, cycleCnt = 481,201, IPC = 1.551821
+[0m[34mSeed=0 Guest cycle spent: 481,221 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 742,333ms
+[0m

@@ -1,0 +1,4 @@
+4f9c82c733350391ee8495610356075f9b66b5b19a6ff2407ae700e7d3a6f746  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-pairacc/Makefile
+c3fca3f11e896dda6993a545b86c23da9d52649ed4dcf1b0dce92c0babfcb004  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-pairacc/vdot_real_int8_opt.c
+11d49584b79221616ae1213886ef24a3aa8759fc4723b109786b360bfac30aee  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-pairacc/real_weights.h
+68436395be02402ed8d766e79afb281a7ac4d5b9715ac73711ae8914c82d93e3  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-pairacc/build/vdot-real-int8-pairacc-riscv64-xs.bin

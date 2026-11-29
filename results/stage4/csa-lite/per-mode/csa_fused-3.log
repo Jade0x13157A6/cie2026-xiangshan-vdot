@@ -1,0 +1,220 @@
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: w[69] (input port clocked by virtual_clk)
+Endpoint: result[31] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v w[69] (in)
+   0.0741    0.0741 ^ u_84/ZN (NOR2_X1)
+   0.0530    0.1272 ^ u_92/ZN (AND2_X1)
+   0.0239    0.1511 v u_2409/ZN (AOI222_X1)
+   0.1203    0.2714 ^ u_2411/ZN (OAI21_X1)
+   0.0338    0.3051 v u_2573/ZN (NAND2_X1)
+   0.0646    0.3697 v u_2576/Z (XOR2_X1)
+   0.0454    0.4152 v u_2609/ZN (XNOR2_X1)
+   0.0471    0.4622 v u_2610/ZN (XNOR2_X1)
+   0.0463    0.5085 v u_2612/ZN (XNOR2_X1)
+   0.0566    0.5651 v u_2644/Z (XOR2_X1)
+   0.0458    0.6109 v u_2649/ZN (XNOR2_X1)
+   0.0459    0.6568 v u_2675/ZN (XNOR2_X1)
+   0.0616    0.7184 v u_2716/Z (XOR2_X1)
+   0.0440    0.7623 ^ u_2717/ZN (AOI21_X1)
+   0.0243    0.7866 v u_2719/ZN (OAI21_X1)
+   0.0411    0.8277 ^ u_2721/ZN (AOI21_X1)
+   0.0284    0.8561 v u_2722/ZN (OAI21_X1)
+   0.0455    0.9016 ^ u_2723/ZN (AOI21_X1)
+   0.0129    0.9145 v u_2725/ZN (NOR2_X1)
+   0.0450    0.9595 ^ u_2726/ZN (OAI21_X1)
+   0.0155    0.9750 v u_2749/ZN (AOI21_X1)
+   0.0844    1.0594 v u_2755/ZN (OR3_X1)
+   0.0510    1.1103 v u_3553/ZN (OR2_X1)
+   0.0192    1.1295 ^ u_3554/ZN (NAND2_X1)
+   0.0592    1.1887 ^ u_3555/Z (XOR2_X1)
+   0.0201    1.2088 v u_3557/ZN (NOR2_X1)
+   0.0326    1.2413 ^ u_3558/ZN (NOR2_X1)
+   0.0501    1.2914 ^ u_3561/Z (XOR2_X1)
+   0.0915    1.3830 ^ u_3562/ZN (OR2_X1)
+   0.0996    1.4826 v u_3567/ZN (NAND2_X1)
+   0.0613    1.5439 v u_3714/ZN (XNOR2_X1)
+   0.0447    1.5886 v u_3715/ZN (AND3_X1)
+   0.0273    1.6159 ^ u_3723/ZN (NOR2_X1)
+   0.0508    1.6667 ^ u_3724/ZN (XNOR2_X1)
+   0.0726    1.7393 ^ u_4498/Z (XOR2_X1)
+   0.0262    1.7655 v u_4500/ZN (AOI21_X1)
+   0.0425    1.8079 ^ u_4505/ZN (OAI21_X1)
+   0.0222    1.8301 v u_4507/ZN (AOI211_X1)
+   0.1140    1.9441 ^ u_4509/ZN (OAI33_X1)
+   0.0349    1.9790 v u_4511/ZN (OAI211_X1)
+   0.0463    2.0253 v u_4513/ZN (AND3_X1)
+   0.1051    2.1304 ^ u_4515/ZN (OAI33_X1)
+   0.0346    2.1650 v u_4518/ZN (OAI211_X1)
+   0.0458    2.2108 v u_4520/ZN (AND3_X1)
+   0.0849    2.2957 ^ u_4522/ZN (OAI33_X1)
+   0.0455    2.3412 ^ u_4529/ZN (XNOR2_X1)
+   0.0000    2.3412 ^ result[31] (out)
+             2.3412   data arrival time
+
+  10.0000   10.0000   clock virtual_clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -2.3412   data arrival time
+-------------------------------------------------------------
+             7.6588   slack (MET)
+
+
+Startpoint: w[69] (input port clocked by virtual_clk)
+Endpoint: result[30] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v w[69] (in)
+   0.0741    0.0741 ^ u_84/ZN (NOR2_X1)
+   0.0530    0.1272 ^ u_92/ZN (AND2_X1)
+   0.0239    0.1511 v u_2409/ZN (AOI222_X1)
+   0.1203    0.2714 ^ u_2411/ZN (OAI21_X1)
+   0.0338    0.3051 v u_2573/ZN (NAND2_X1)
+   0.0646    0.3697 v u_2576/Z (XOR2_X1)
+   0.0454    0.4152 v u_2609/ZN (XNOR2_X1)
+   0.0471    0.4622 v u_2610/ZN (XNOR2_X1)
+   0.0463    0.5085 v u_2612/ZN (XNOR2_X1)
+   0.0566    0.5651 v u_2644/Z (XOR2_X1)
+   0.0458    0.6109 v u_2649/ZN (XNOR2_X1)
+   0.0459    0.6568 v u_2675/ZN (XNOR2_X1)
+   0.0616    0.7184 v u_2716/Z (XOR2_X1)
+   0.0440    0.7623 ^ u_2717/ZN (AOI21_X1)
+   0.0243    0.7866 v u_2719/ZN (OAI21_X1)
+   0.0411    0.8277 ^ u_2721/ZN (AOI21_X1)
+   0.0284    0.8561 v u_2722/ZN (OAI21_X1)
+   0.0455    0.9016 ^ u_2723/ZN (AOI21_X1)
+   0.0129    0.9145 v u_2725/ZN (NOR2_X1)
+   0.0450    0.9595 ^ u_2726/ZN (OAI21_X1)
+   0.0155    0.9750 v u_2749/ZN (AOI21_X1)
+   0.0844    1.0594 v u_2755/ZN (OR3_X1)
+   0.0510    1.1103 v u_3553/ZN (OR2_X1)
+   0.0192    1.1295 ^ u_3554/ZN (NAND2_X1)
+   0.0592    1.1887 ^ u_3555/Z (XOR2_X1)
+   0.0201    1.2088 v u_3557/ZN (NOR2_X1)
+   0.0326    1.2413 ^ u_3558/ZN (NOR2_X1)
+   0.0501    1.2914 ^ u_3561/Z (XOR2_X1)
+   0.0915    1.3830 ^ u_3562/ZN (OR2_X1)
+   0.0996    1.4826 v u_3567/ZN (NAND2_X1)
+   0.0613    1.5439 v u_3714/ZN (XNOR2_X1)
+   0.0447    1.5886 v u_3715/ZN (AND3_X1)
+   0.0273    1.6159 ^ u_3723/ZN (NOR2_X1)
+   0.0508    1.6667 ^ u_3724/ZN (XNOR2_X1)
+   0.0726    1.7393 ^ u_4498/Z (XOR2_X1)
+   0.0262    1.7655 v u_4500/ZN (AOI21_X1)
+   0.0425    1.8079 ^ u_4505/ZN (OAI21_X1)
+   0.0222    1.8301 v u_4507/ZN (AOI211_X1)
+   0.1140    1.9441 ^ u_4509/ZN (OAI33_X1)
+   0.0349    1.9790 v u_4511/ZN (OAI211_X1)
+   0.0463    2.0253 v u_4513/ZN (AND3_X1)
+   0.1051    2.1304 ^ u_4515/ZN (OAI33_X1)
+   0.0346    2.1650 v u_4518/ZN (OAI211_X1)
+   0.0458    2.2108 v u_4520/ZN (AND3_X1)
+   0.0507    2.2615 v u_4521/ZN (OR2_X1)
+   0.0517    2.3132 v u_4530/Z (XOR2_X1)
+   0.0000    2.3132 v result[30] (out)
+             2.3132   data arrival time
+
+  10.0000   10.0000   clock virtual_clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -2.3132   data arrival time
+-------------------------------------------------------------
+             7.6868   slack (MET)
+
+
+Startpoint: w[77] (input port clocked by virtual_clk)
+Endpoint: result[63] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock virtual_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v w[77] (in)
+   0.0683    0.0683 v u_52/ZN (OR2_X1)
+   0.0728    0.1411 ^ u_57/ZN (OAI21_X1)
+   0.0448    0.1859 ^ u_405/ZN (AND2_X1)
+   0.0524    0.2383 ^ u_409/ZN (OR2_X1)
+   0.0771    0.3154 ^ u_418/ZN (AND4_X1)
+   0.0121    0.3275 v u_420/ZN (NOR2_X1)
+   0.0408    0.3683 v u_422/ZN (XNOR2_X1)
+   0.0832    0.4514 v u_439/ZN (OR3_X1)
+   0.0348    0.4862 v u_440/ZN (AND2_X1)
+   0.0429    0.5292 ^ u_531/ZN (XNOR2_X1)
+   0.0628    0.5920 ^ u_536/Z (XOR2_X1)
+   0.0502    0.6422 ^ u_571/ZN (XNOR2_X1)
+   0.0627    0.7049 ^ u_573/Z (XOR2_X1)
+   0.0502    0.7550 ^ u_617/ZN (XNOR2_X1)
+   0.0674    0.8225 ^ u_620/Z (XOR2_X1)
+   0.0093    0.8318 v u_621/ZN (INV_X1)
+   0.0691    0.9008 ^ u_764/ZN (AOI21_X1)
+   0.0336    0.9345 v u_767/ZN (OAI21_X1)
+   0.0605    0.9949 ^ u_770/ZN (AOI21_X1)
+   0.0335    1.0285 v u_773/ZN (OAI21_X1)
+   0.0400    1.0684 ^ u_792/ZN (AOI21_X1)
+   0.0181    1.0865 v u_800/ZN (NOR2_X1)
+   0.2819    1.3684 ^ u_1976/ZN (NOR3_X1)
+   0.1032    1.4716 v u_4572/ZN (NOR2_X1)
+   0.0860    1.5576 v u_4653/Z (XOR2_X1)
+   0.0711    1.6286 v u_4805/Z (XOR2_X1)
+   0.0496    1.6783 ^ u_4806/ZN (AOI21_X1)
+   0.0310    1.7093 v u_4808/ZN (OAI21_X1)
+   0.0505    1.7598 ^ u_4809/ZN (AOI21_X1)
+   0.0345    1.7943 v u_4810/ZN (OAI21_X1)
+   0.0736    1.8679 ^ u_4812/ZN (AOI211_X1)
+   0.0447    1.9127 v u_4814/ZN (OAI33_X1)
+   0.0527    1.9654 ^ u_4815/ZN (NOR2_X1)
+   0.0202    1.9857 v u_4816/ZN (NOR3_X1)
+   0.0898    2.0754 ^ u_4818/ZN (OAI33_X1)
+   0.0187    2.0941 v u_4819/ZN (NOR2_X1)
+   0.0541    2.1482 ^ u_4820/ZN (AOI21_X1)
+   0.0275    2.1757 v u_4821/ZN (AOI21_X1)
+   0.0449    2.2206 ^ u_4822/ZN (AOI21_X1)
+   0.0164    2.2370 v u_4899/ZN (NAND2_X1)
+   0.0218    2.2588 ^ u_4900/ZN (NAND2_X1)
+   0.0145    2.2732 v u_4905/ZN (OAI21_X1)
+   0.0319    2.3052 ^ u_4906/ZN (AOI21_X1)
+   0.0000    2.3052 ^ result[63] (out)
+             2.3052   data arrival time
+
+  10.0000   10.0000   clock virtual_clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -2.3052   data arrival time
+-------------------------------------------------------------
+             7.6948   slack (MET)
+
+
+worst slack max 7.6588

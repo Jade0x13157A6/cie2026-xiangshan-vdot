@@ -1,0 +1,84 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-ffn-gemv-stage4/build/vdot-ffn-gemv-stage4-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+FFNGEMV SHAPE rows=256 k=64 dense_bytes=16384 sparse10_bytes=10240 sparse16_bytes=16384 guard_bytes=16
+FFNGEMV VERIFY PASS mode=rvvdot rows=256 k=64
+FFNGEMV VERIFY PASS mode=rvvout rows=256 k=64
+FFNGEMV VERIFY PASS mode=denseacc rows=256 k=64
+FFNGEMV VERIFY PASS mode=sparse10 rows=256 k=64
+FFNGEMV VERIFY PASS mode=sparse16 rows=256 k=64
+FFNGEMV ROUND rows=256 k=64 mode=rvvdot round=0 warmup cycles=13084
+FFNGEMV ROUND rows=256 k=64 mode=rvvout round=0 warmup cycles=14645
+FFNGEMV ROUND rows=256 k=64 mode=denseacc round=0 warmup cycles=6039
+FFNGEMV ROUND rows=256 k=64 mode=sparse10 round=0 warmup cycles=3585
+FFNGEMV ROUND rows=256 k=64 mode=sparse16 round=0 warmup cycles=2787
+FFNGEMV ROUND rows=256 k=64 mode=rvvout round=1 warmup cycles=14558
+FFNGEMV ROUND rows=256 k=64 mode=denseacc round=1 warmup cycles=6011
+FFNGEMV ROUND rows=256 k=64 mode=sparse10 round=1 warmup cycles=3535
+FFNGEMV ROUND rows=256 k=64 mode=sparse16 round=1 warmup cycles=2703
+FFNGEMV ROUND rows=256 k=64 mode=rvvdot round=1 warmup cycles=12984
+FFNGEMV ROUND rows=256 k=64 mode=denseacc round=2 measured cycles=5977
+FFNGEMV ROUND rows=256 k=64 mode=sparse10 round=2 measured cycles=3578
+FFNGEMV ROUND rows=256 k=64 mode=sparse16 round=2 measured cycles=2635
+FFNGEMV ROUND rows=256 k=64 mode=rvvdot round=2 measured cycles=12971
+FFNGEMV ROUND rows=256 k=64 mode=rvvout round=2 measured cycles=14623
+FFNGEMV ROUND rows=256 k=64 mode=sparse10 round=3 measured cycles=3560
+FFNGEMV ROUND rows=256 k=64 mode=sparse16 round=3 measured cycles=2687
+FFNGEMV ROUND rows=256 k=64 mode=rvvdot round=3 measured cycles=13149
+FFNGEMV ROUND rows=256 k=64 mode=rvvout round=3 measured cycles=14578
+FFNGEMV ROUND rows=256 k=64 mode=denseacc round=3 measured cycles=6024
+FFNGEMV ROUND rows=256 k=64 mode=sparse16 round=4 measured cycles=2692
+FFNGEMV ROUND rows=256 k=64 mode=rvvdot round=4 measured cycles=12970
+FFNGEMV ROUND rows=256 k=64 mode=rvvout round=4 measured cycles=14582
+FFNGEMV ROUND rows=256 k=64 mode=denseacc round=4 measured cycles=6026
+FFNGEMV ROUND rows=256 k=64 mode=sparse10 round=4 measured cycles=3502
+FFNGEMV MEDIAN rows=256 k=64 mode=rvvdot cycles=12971
+FFNGEMV MEDIAN rows=256 k=64 mode=rvvout cycles=14582
+FFNGEMV MEDIAN rows=256 k=64 mode=denseacc cycles=6024
+FFNGEMV MEDIAN rows=256 k=64 mode=sparse10 cycles=3560
+FFNGEMV MEDIAN rows=256 k=64 mode=sparse16 cycles=2687
+FFNGEMV SHAPE rows=64 k=256 dense_bytes=16384 sparse10_bytes=10240 sparse16_bytes=16384 guard_bytes=16
+FFNGEMV VERIFY PASS mode=rvvdot rows=64 k=256
+FFNGEMV VERIFY PASS mode=rvvout rows=64 k=256
+FFNGEMV VERIFY PASS mode=denseacc rows=64 k=256
+FFNGEMV VERIFY PASS mode=sparse10 rows=64 k=256
+FFNGEMV VERIFY PASS mode=sparse16 rows=64 k=256
+FFNGEMV ROUND rows=64 k=256 mode=rvvdot round=0 warmup cycles=12509
+FFNGEMV ROUND rows=64 k=256 mode=rvvout round=0 warmup cycles=14722
+FFNGEMV ROUND rows=64 k=256 mode=denseacc round=0 warmup cycles=5448
+FFNGEMV ROUND rows=64 k=256 mode=sparse10 round=0 warmup cycles=3172
+FFNGEMV ROUND rows=64 k=256 mode=sparse16 round=0 warmup cycles=2265
+FFNGEMV ROUND rows=64 k=256 mode=rvvout round=1 warmup cycles=14657
+FFNGEMV ROUND rows=64 k=256 mode=denseacc round=1 warmup cycles=5424
+FFNGEMV ROUND rows=64 k=256 mode=sparse10 round=1 warmup cycles=3135
+FFNGEMV ROUND rows=64 k=256 mode=sparse16 round=1 warmup cycles=2222
+FFNGEMV ROUND rows=64 k=256 mode=rvvdot round=1 warmup cycles=12528
+FFNGEMV ROUND rows=64 k=256 mode=denseacc round=2 measured cycles=5388
+FFNGEMV ROUND rows=64 k=256 mode=sparse10 round=2 measured cycles=3154
+FFNGEMV ROUND rows=64 k=256 mode=sparse16 round=2 measured cycles=2230
+FFNGEMV ROUND rows=64 k=256 mode=rvvdot round=2 measured cycles=12523
+FFNGEMV ROUND rows=64 k=256 mode=rvvout round=2 measured cycles=14712
+FFNGEMV ROUND rows=64 k=256 mode=sparse10 round=3 measured cycles=3161
+FFNGEMV ROUND rows=64 k=256 mode=sparse16 round=3 measured cycles=2222
+FFNGEMV ROUND rows=64 k=256 mode=rvvdot round=3 measured cycles=12560
+FFNGEMV ROUND rows=64 k=256 mode=rvvout round=3 measured cycles=14708
+FFNGEMV ROUND rows=64 k=256 mode=denseacc round=3 measured cycles=5435
+FFNGEMV ROUND rows=64 k=256 mode=sparse16 round=4 measured cycles=2194
+FFNGEMV ROUND rows=64 k=256 mode=rvvdot round=4 measured cycles=12493
+FFNGEMV ROUND rows=64 k=256 mode=rvvout round=4 measured cycles=14694
+FFNGEMV ROUND rows=64 k=256 mode=denseacc round=4 measured cycles=5425
+FFNGEMV ROUND rows=64 k=256 mode=sparse10 round=4 measured cycles=3134
+FFNGEMV MEDIAN rows=64 k=256 mode=rvvdot cycles=12523
+FFNGEMV MEDIAN rows=64 k=256 mode=rvvout cycles=14708
+FFNGEMV MEDIAN rows=64 k=256 mode=denseacc cycles=5425
+FFNGEMV MEDIAN rows=64 k=256 mode=sparse10 cycles=3154
+FFNGEMV MEDIAN rows=64 k=256 mode=sparse16 cycles=2222
+FFNGEMV ALL PASS shapes=2 modes=5 warmup=2 measured=3 reference=scalar-int32
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 3,380,822, cycleCnt = 2,082,216, IPC = 1.623665
+[0m[34mSeed=0 Guest cycle spent: 2,082,236 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 3,758,069ms
+[0m

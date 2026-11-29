@@ -1,0 +1,4 @@
+funct6=110010
+vm=1
+funct3=000
+vd8_vs1_v1_vs2_v2=0xca208457

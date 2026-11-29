@@ -1,0 +1,6 @@
+01d9091ffc3c842e1f966da8937a470683cf7baee6f02d3aec91070759505521  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-fullblock/Makefile
+dd2754b2cc9ccd69c6de57fbdc019d6a655a2b132643de09d5369182d33f1ded  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-fullblock/vdot_real_int8_opt.c
+11d49584b79221616ae1213886ef24a3aa8759fc4723b109786b360bfac30aee  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-fullblock/real_weights.h
+4a961f18da6bcd1c7da0131b14f063c132376b4a7a1a0a1a93d89ac56fd351e2  /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-fullblock/build/vdot-real-int8-fullblock-riscv64-xs.bin
+8244c45be6d42fa9055ccafc5dc0b409445b07296970af2dafb28b72ea295fc6  /home/jade/work/xiangshan-vdot/xs-env/XiangShan/build/emu
+fbe4be8c536d37deec8e048f81bffead27c82b488ee5b01788d92ce81b8ce382  /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so

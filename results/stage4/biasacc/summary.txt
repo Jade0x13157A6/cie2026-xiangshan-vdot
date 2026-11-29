@@ -1,0 +1,5 @@
+FullBlock: 14,410 cycles
+BiasAcc: 14,100 cycles
+Saved cycles: 310
+Cycle reduction: 2.15%
+Speedup: 1.022x

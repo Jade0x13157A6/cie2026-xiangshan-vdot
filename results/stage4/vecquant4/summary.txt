@@ -1,0 +1,5 @@
+FullBlock: 14,487 cycles
+VecQuant: 15,013 cycles
+Saved cycles: -526
+Cycle reduction: -3.63%
+Speedup: 0.965x

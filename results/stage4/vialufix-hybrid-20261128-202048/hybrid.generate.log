@@ -1,0 +1,16 @@
+Picked up JAVA_TOOL_OPTIONS: -Xmx5g -XX:ActiveProcessorCount=3
+Picked up JAVA_TOOL_OPTIONS: -Xmx5g -XX:ActiveProcessorCount=3
+Mill version 0.12.17 is different than configured for this directory!
+Configured version is 0.12.3 (/home/jade/work/xiangshan-vdot/xs-env/XiangShan/.mill-version)
+================== xiangshan.runMain top.VdotCsaMain --config KunminghuV2Config ==================
+[658/664] xiangshan.compile
+[658] [info] compiling 1 Scala source to /home/jade/work/xiangshan-vdot/xs-env/XiangShan/out/xiangshan/compile.dest/classes ...
+[658] [info] done compiling
+[664/664] xiangshan.runMain
+[664] Picked up JAVA_TOOL_OPTIONS: -Xmx5g -XX:ActiveProcessorCount=3
+[664] numBytes: 16, byteWidth: 4
+[664] elemIdxWidth: 8
+[664] [warn] home/jade/work/xiangshan-vdot/xs-env/XiangShan/src/main/scala/xiangshan/backend/fu/wrapper/VIAluFix.scala 331:47: [W004] Dynamic index with width 7 is too wide for Vec of size 8 (expected index width 3).
+[664] [warn] home/jade/work/xiangshan-vdot/xs-env/XiangShan/src/main/scala/xiangshan/backend/fu/wrapper/VIAluFix.scala 333:79: [W004] Dynamic index with width 7 is too wide for Vec of size 8 (expected index width 3).
+[664] [warn] There were 2 warning(s) during hardware elaboration.
+[664/664] =============== xiangshan.runMain top.Vdo...config KunminghuV2Config =============== 20s

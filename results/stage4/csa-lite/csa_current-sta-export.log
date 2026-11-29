@@ -1,0 +1,25 @@
+
+-- Running command `read_liberty -lib "/home/jade/work/xiangshan-vdot/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"; read_verilog "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage4/csa-lite/csa_current.mapped.v"; hierarchy -check -top csa_current; write_json "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage4/csa-lite/csa_current.sta.json"' --
+
+1. Executing Liberty frontend: /home/jade/work/xiangshan-vdot/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib
+Imported 135 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage4/csa-lite/csa_current.mapped.v
+Parsing Verilog input from `/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage4/csa-lite/csa_current.mapped.v' to AST representation.
+Generating RTLIL representation for module `\csa_current'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \csa_current
+
+3.2. Analyzing design hierarchy..
+Top module:  \csa_current
+Removed 0 unused modules.
+
+4. Executing JSON backend.
+
+End of script. Logfile hash: 7863be759b, time: 0.35s, user: 0.33s, system: 0.02s, MEM: 55.35 MB peak
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 82% 2x read_verilog (0 sec), 8% 2x read_liberty (0 sec), ...

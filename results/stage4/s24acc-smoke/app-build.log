@@ -1,0 +1,12 @@
+make: 进入目录“/home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-s24acc-smoke”
+# Building vdot-s24acc-smoke [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/xs-env/nexus-am}
++ CC main.c
+# Building lib-am [riscv64-xs]
++ AS src/nemu/common/mainargs.S
++ AR -> build/am-riscv64-xs.a
+# Building lib-klib [riscv64-xs]
+# Creating binary image [riscv64-xs]
++ LD -> build/vdot-s24acc-smoke-riscv64-xs.elf
+/nix/store/41mz0ydznri9g7c5pm1b9r4axnv1n5cm-riscv64-unknown-linux-gnu-binutils-2.46/bin/riscv64-unknown-linux-gnu-ld.bfd: warning: /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-s24acc-smoke/build/vdot-s24acc-smoke-riscv64-xs.elf has a LOAD segment with RWX permissions
++ OBJCOPY -> build/vdot-s24acc-smoke-riscv64-xs.bin
+make: 离开目录“/home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-s24acc-smoke”

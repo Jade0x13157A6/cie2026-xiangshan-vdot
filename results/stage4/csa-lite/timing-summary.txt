@@ -1,0 +1,4 @@
+Standalone combinational datapath; pre-layout Nangate45 STA.
+csa_current: worst slack=6.8074 ns, max delay=3.1926 ns
+csa_fused: worst slack=7.1848 ns, max delay=2.8152 ns
+Delay reduction: 11.82%

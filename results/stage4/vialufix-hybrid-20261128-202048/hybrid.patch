@@ -1,0 +1,18 @@
+--- current
++++ hybrid_shared
+@@ -272,8 +272,13 @@
+   private val sparseGroup1 = Cat(Fill(32 - vdotWidth, group1(vdotWidth - 1)), group1)
+   // ACC uses two independent modulo-2^32 sums, not one 64-bit addition.
+   // Share the low-lane accumulator between dense and sparse modes.
+-  private val accDot0 = Mux(isDenseVdotAcc, vdotSum32.asUInt, sparseGroup0)
+-  private val sparseAcc0 = (accDot0 + oldVd(31, 0))(31, 0)
++  // Hybrid-width CSA: resolve the signed 19-bit groups before extending.
++  // Dense ACC uses both groups; sparse ACC uses the low group only.
++  private val accGroup1 = Mux(isSparseVdot, 0.U(32.W), sparseGroup1)
++  private val accSum0 = sparseGroup0 ^ accGroup1 ^ oldVd(31, 0)
++  private val accCarry0 = ((sparseGroup0 & accGroup1) |
++    (sparseGroup0 & oldVd(31, 0)) | (accGroup1 & oldVd(31, 0))) << 1
++  private val sparseAcc0 = (accSum0 + accCarry0(31, 0))(31, 0)
+   private val vdotResult = Cat(0.U((dataWidth - 32).W),
+     Mux(isDenseVdotAcc, sparseAcc0, vdotSum32.asUInt))
+   private val sparseAcc1 = (sparseGroup1 + oldVd(63, 32))(31, 0)

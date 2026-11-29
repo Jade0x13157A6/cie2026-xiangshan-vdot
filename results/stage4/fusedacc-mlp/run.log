@@ -1,0 +1,23 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-fusedacc/build/vdot-real-int8-fusedacc-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+S24-FUSEDACC VERIFY PASS mode=fusedacc samples=32 correct=31 reference=python-int8
+S24-FUSEDACC VERIFY PASS mode=pairacc samples=32 correct=31 reference=python-int8
+S24-FUSEDACC ROUND round=0 warmup fusedacc=21057 pairacc=25656
+S24-FUSEDACC ROUND round=1 warmup fusedacc=16166 pairacc=21868
+S24-FUSEDACC ROUND round=2 warmup fusedacc=14920 pairacc=19936
+S24-FUSEDACC ROUND round=3 measured fusedacc=14314 pairacc=19562
+S24-FUSEDACC ROUND round=4 measured fusedacc=14595 pairacc=19076
+S24-FUSEDACC ROUND round=5 measured fusedacc=14220 pairacc=19344
+S24-FUSEDACC ROUND round=6 measured fusedacc=14534 pairacc=19078
+S24-FUSEDACC ROUND round=7 measured fusedacc=14222 pairacc=19392
+S24-FUSEDACC MEDIAN samples=32 rounds=5 warmup=3 fusedacc=14314 pairacc=19344
+S24-FUSEDACC ALL PASS reference_predictions_match=yes layer0_dots_match=yes hidden_match=yes layer1_dots_match=yes
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 849,818, cycleCnt = 531,392, IPC = 1.599230
+[0m[34mSeed=0 Guest cycle spent: 531,412 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 823,161ms
+[0m

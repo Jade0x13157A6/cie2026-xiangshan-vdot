@@ -1,0 +1,33 @@
+{
+  "model_sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696",
+  "tokens": [
+    1,
+    403
+  ],
+  "python_predictions": [
+    403,
+    407
+  ],
+  "mode0": "RVVOut + RVV quantization reuse",
+  "mode1": "DenseACC + RVV quantization reuse",
+  "scope": "fixed two positions; forward + argmax timed; hash, per-GEMV cycle reads and call counters removed; full logits cross-mode/round equality and NumPy reference check outside timing; native host scalar fallback; no warmup; cache not explicitly flushed",
+  "rounds": 3,
+  "execution_order": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "warmup_rounds": 0,
+  "source_app": "vdot-stories260k-rvvquant-e2e-2",
+  "source_main_sha256": "8f9ef71025acfa8e6e214b14dd4230cfc5c822e0d391397ef08485225e554f15",
+  "model_data_sha256": "f39b0b16d7f19cd4da94a9dc76302dd65f6fd97efdd3b0d994ca691ab4fd5c41"
+}

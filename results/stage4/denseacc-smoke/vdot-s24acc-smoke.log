@@ -1,0 +1,14 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-s24acc-smoke/build/vdot-s24acc-smoke-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+S24ACC PASS tu,mu dependent chain, wrap, independent lanes, original sparse
+S24ACC PASS ta,ma dependent chain, wrap, independent lanes, original sparse
+S24ACC SMOKE ALL PASS
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 8,925, cycleCnt = 27,644, IPC = 0.322855
+[0m[34mSeed=0 Guest cycle spent: 27,664 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 44,273ms
+[0m

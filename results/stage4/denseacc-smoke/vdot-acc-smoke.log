@@ -1,0 +1,12 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-acc-smoke/build/vdot-acc-smoke-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+DENSEACC ALL PASS cases=64 policies=2 overlap=2 chain=yes wrap=yes original_dense=yes
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 38,479, cycleCnt = 46,264, IPC = 0.831727
+[0m[34mSeed=0 Guest cycle spent: 46,284 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 73,361ms
+[0m

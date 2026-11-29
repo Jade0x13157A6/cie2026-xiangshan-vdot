@@ -1,0 +1,31 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-stories260k-rvvquant-final-2-r3/build/vdot-stories260k-rvvquant-final-2-r3-riscv64-xs.bin
+RVVQUANT FINAL START positions=2 modes=2 rounds=3
+RVVQUANT FINAL TOKEN round=0 mode=0 pos=0 token=1 pred=403 py_pred=403 cycles=314047
+RVVQUANT FINAL TOKEN round=0 mode=0 pos=1 token=403 pred=407 py_pred=407 cycles=294303
+RVVQUANT FINAL TOTAL round=0 mode=0 positions=2 cycles=608350
+RVVQUANT FINAL TOKEN round=0 mode=1 pos=0 token=1 pred=403 py_pred=403 cycles=151528
+RVVQUANT FINAL TOKEN round=0 mode=1 pos=1 token=403 pred=407 py_pred=407 cycles=150440
+RVVQUANT FINAL TOTAL round=0 mode=1 positions=2 cycles=301968
+RVVQUANT FINAL TOKEN round=1 mode=1 pos=0 token=1 pred=403 py_pred=403 cycles=145924
+RVVQUANT FINAL TOKEN round=1 mode=1 pos=1 token=403 pred=407 py_pred=407 cycles=148613
+RVVQUANT FINAL TOTAL round=1 mode=1 positions=2 cycles=294537
+RVVQUANT FINAL TOKEN round=1 mode=0 pos=0 token=1 pred=403 py_pred=403 cycles=283882
+RVVQUANT FINAL TOKEN round=1 mode=0 pos=1 token=403 pred=407 py_pred=407 cycles=286678
+RVVQUANT FINAL TOTAL round=1 mode=0 positions=2 cycles=570560
+RVVQUANT FINAL TOKEN round=2 mode=0 pos=0 token=1 pred=403 py_pred=403 cycles=283594
+RVVQUANT FINAL TOKEN round=2 mode=0 pos=1 token=403 pred=407 py_pred=407 cycles=286504
+RVVQUANT FINAL TOTAL round=2 mode=0 positions=2 cycles=570098
+RVVQUANT FINAL TOKEN round=2 mode=1 pos=0 token=1 pred=403 py_pred=403 cycles=144791
+RVVQUANT FINAL TOKEN round=2 mode=1 pos=1 token=403 pred=407 py_pred=407 cycles=147618
+RVVQUANT FINAL TOTAL round=2 mode=1 positions=2 cycles=292409
+RVVQUANT FINAL STATS mode=0 rounds=3 min=570098 median=570560 max=608350
+RVVQUANT FINAL STATS mode=1 rounds=3 min=292409 median=294537 max=301968
+STORIES RVVQUANT FINAL ALL PASS positions=2 modes=2 rounds=3
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 4,619,038, cycleCnt = 2,904,043, IPC = 1.590554
+[0m[34mSeed=0 Guest cycle spent: 2,904,063 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 5,073,352ms
+[0m

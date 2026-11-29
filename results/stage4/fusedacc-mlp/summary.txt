@@ -1,0 +1,5 @@
+PairAcc: 19,344 cycles
+FusedAcc: 14,314 cycles
+Saved cycles: 5,030
+Cycle reduction: 26.00%
+Speedup: 1.351x

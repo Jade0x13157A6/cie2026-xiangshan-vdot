@@ -1,0 +1,31 @@
+FINAL TOKEN round=0 mode=0 pos=0 token=1 pred=403 cycles=0
+FINAL TOKEN round=0 mode=0 pos=1 token=403 pred=407 cycles=0
+FINAL TOKEN round=0 mode=0 pos=2 token=407 pred=261 cycles=0
+FINAL TOKEN round=0 mode=0 pos=3 token=261 pred=378 cycles=0
+FINAL TOKEN round=0 mode=0 pos=4 token=378 pred=432 cycles=0
+FINAL TOKEN round=0 mode=0 pos=5 token=432 pred=383 cycles=0
+FINAL TOTAL round=0 mode=0 positions=6 cycles=0
+FINAL TOKEN round=0 mode=1 pos=0 token=1 pred=403 cycles=0
+FINAL TOKEN round=0 mode=1 pos=1 token=403 pred=407 cycles=0
+FINAL TOKEN round=0 mode=1 pos=2 token=407 pred=261 cycles=0
+FINAL TOKEN round=0 mode=1 pos=3 token=261 pred=378 cycles=0
+FINAL TOKEN round=0 mode=1 pos=4 token=378 pred=432 cycles=0
+FINAL TOKEN round=0 mode=1 pos=5 token=432 pred=383 cycles=0
+FINAL TOTAL round=0 mode=1 positions=6 cycles=0
+FINAL TOKEN round=1 mode=1 pos=0 token=1 pred=403 cycles=0
+FINAL TOKEN round=1 mode=1 pos=1 token=403 pred=407 cycles=0
+FINAL TOKEN round=1 mode=1 pos=2 token=407 pred=261 cycles=0
+FINAL TOKEN round=1 mode=1 pos=3 token=261 pred=378 cycles=0
+FINAL TOKEN round=1 mode=1 pos=4 token=378 pred=432 cycles=0
+FINAL TOKEN round=1 mode=1 pos=5 token=432 pred=383 cycles=0
+FINAL TOTAL round=1 mode=1 positions=6 cycles=0
+FINAL TOKEN round=1 mode=0 pos=0 token=1 pred=403 cycles=0
+FINAL TOKEN round=1 mode=0 pos=1 token=403 pred=407 cycles=0
+FINAL TOKEN round=1 mode=0 pos=2 token=407 pred=261 cycles=0
+FINAL TOKEN round=1 mode=0 pos=3 token=261 pred=378 cycles=0
+FINAL TOKEN round=1 mode=0 pos=4 token=378 pred=432 cycles=0
+FINAL TOKEN round=1 mode=0 pos=5 token=432 pred=383 cycles=0
+FINAL TOTAL round=1 mode=0 positions=6 cycles=0
+FINAL MEAN mode=0 rounds=2 positions=6 cycles=0
+FINAL MEAN mode=1 rounds=2 positions=6 cycles=0
+STORIES FINAL ALL PASS positions=6 modes=2 rounds=2

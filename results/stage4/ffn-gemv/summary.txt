@@ -1,0 +1,20 @@
+
+===== GEMV 64 -> 256 =====
+Best standard RVV: 12,971 cycles
+sparse16    :      2,687 cycles  Speedup=4.827x
+sparse10    :      3,560 cycles  Speedup=3.644x
+denseacc    :      6,024 cycles  Speedup=2.153x
+rvvdot      :     12,971 cycles  Speedup=1.000x
+rvvout      :     14,582 cycles  Speedup=0.890x
+Sparse aligned vs DenseACC: 2.242x
+Sparse compact vs DenseACC: 1.692x
+
+===== GEMV 256 -> 64 =====
+Best standard RVV: 12,523 cycles
+sparse16    :      2,222 cycles  Speedup=5.636x
+sparse10    :      3,154 cycles  Speedup=3.971x
+denseacc    :      5,425 cycles  Speedup=2.308x
+rvvdot      :     12,523 cycles  Speedup=1.000x
+rvvout      :     14,708 cycles  Speedup=0.851x
+Sparse aligned vs DenseACC: 2.441x
+Sparse compact vs DenseACC: 1.720x

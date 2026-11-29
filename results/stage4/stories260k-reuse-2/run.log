@@ -1,0 +1,22 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-stories260k-reuse-2/build/vdot-stories260k-reuse-2-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+STORIES E2E mode=0 pos=0 token=1 pred=403 py_pred=403 rmse_x1000=0 cosine_x100000=100000 maxerr_x1000=0 calls=36 hash=c70b85f3 cycles=304719 gemv=112146
+STORIES PROFILE mode=0 pos=0 enabled=1 quant_calls=36 quant=127877 dequant=9547 hash=10919 rms=3142 attention=6414 swiglu=32284
+STORIES E2E mode=0 pos=1 token=403 pred=407 py_pred=407 rmse_x1000=0 cosine_x100000=100000 maxerr_x1000=0 calls=36 hash=9a4d8c14 cycles=279930 gemv=91571
+STORIES PROFILE mode=0 pos=1 enabled=1 quant_calls=36 quant=121986 dequant=9251 hash=10771 rms=2861 attention=9077 swiglu=32429
+STORIES E2E TOTAL mode=0 positions=2 cycles=584649 gemv=203717
+STORIES E2E mode=1 pos=0 token=1 pred=403 py_pred=403 rmse_x1000=0 cosine_x100000=100000 maxerr_x1000=0 calls=36 hash=c70b85f3 cycles=228750 gemv=91706
+STORIES PROFILE mode=1 pos=0 enabled=1 quant_calls=21 quant=76314 dequant=9328 hash=10702 rms=2915 attention=5651 swiglu=30029
+STORIES E2E mode=1 pos=1 token=403 pred=407 py_pred=407 rmse_x1000=0 cosine_x100000=100000 maxerr_x1000=0 calls=36 hash=9a4d8c14 cycles=225914 gemv=91387
+STORIES PROFILE mode=1 pos=1 enabled=1 quant_calls=21 quant=72084 dequant=9422 hash=10506 rms=2897 attention=8474 swiglu=29194
+STORIES E2E TOTAL mode=1 positions=2 cycles=454664 gemv=183093
+STORIES QUANT REUSE ALL PASS positions=2 modes=2 matrices_per_position=36
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 1,704,841, cycleCnt = 1,249,259, IPC = 1.364682
+[0m[34mSeed=0 Guest cycle spent: 1,249,279 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 1,998,452ms
+[0m

@@ -1,0 +1,5 @@
+Standalone combinational datapath; not VIAluFix or whole-core PPA.
+csa_current: area=5347.398000 um^2
+  STA unavailable; no delay/Fmax claim.
+csa_fused: area=5534.928000 um^2
+  STA unavailable; no delay/Fmax claim.

@@ -1,0 +1,8 @@
+Synthetic chained dot accumulation; complete VIAluFix mapped gate-level, zero-delay, 100 MHz. No core energy/CTS/parasitics/glitch claim.
+Energy = average power x measured active window / dot accumulation tasks.
+dense  stage3: cycles=256 VCD coverage=100.00% internal=2.788718 mW switching=2.095611 mW leakage=1.217793 mW total=6.102122 mW energy=122.042438 pJ/task
+dense  stage4: cycles=128 VCD coverage=100.00% internal=2.474833 mW switching=1.640366 mW leakage=1.241461 mW total=5.356659 mW energy=53.566587 pJ/task
+sparse stage3: cycles=256 VCD coverage=100.00% internal=3.052009 mW switching=2.338140 mW leakage=1.215711 mW total=6.605860 mW energy=132.117197 pJ/task
+sparse stage4: cycles=128 VCD coverage=100.00% internal=2.675212 mW switching=1.836810 mW leakage=1.237992 mW total=5.750014 mW energy=57.500144 pJ/task
+dense fused energy change: -56.108%
+sparse fused energy change: -56.478%

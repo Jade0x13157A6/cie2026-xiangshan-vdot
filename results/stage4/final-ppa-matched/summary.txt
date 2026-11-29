@@ -1,0 +1,16 @@
+VIAluFix; Nangate45 typical; pre-layout mapped cell area and constrained STA.
+Global 10-slack includes sequential timing requirements; not pure combinational delay or whole-core Fmax.
+VDOT endpoint slack only when mapped result flops are identified; check endpoint list.
+Power not measured.
+
+Version         Cells      Area/um2     WNS/ns    10-WNS/ns    VDOT slack/ns
+stage3          42752     52685.822     6.2282       3.7718           7.8870
+stage4          43198     53342.044     6.3264       3.6736           7.0977
+
+Stage 3 FastSel vs Stage 4 Current ACC; identical timing-aware mapping and STA settings.
+Stage 4 area change: +1.246%
+Stage 4 global slack change: +0.0982 ns
+Stage 4 global 10-WNS change: -2.604%
+Stage 4 VDOT endpoint slack change: -0.7893 ns (different instruction sets; inspect endpoints)
+Historical default-mapped area is intentionally not used as the denominator.
+No power estimate; no whole-core area or frequency claim.

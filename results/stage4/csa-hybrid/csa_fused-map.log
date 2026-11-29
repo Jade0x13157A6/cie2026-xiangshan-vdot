@@ -1,0 +1,1033 @@
+
+-- Running command `read_verilog -sv csa_fused.sv; synth -top csa_fused -flatten -noabc; abc -liberty "/home/jade/work/xiangshan-vdot/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"; clean; stat -liberty "/home/jade/work/xiangshan-vdot/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"; write_verilog -noattr csa_fused.mapped.v' --
+
+1. Executing Verilog-2005 frontend: csa_fused.sv
+Parsing SystemVerilog input from `csa_fused.sv' to AST representation.
+Generating RTLIL representation for module `\csa_fused'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \csa_fused
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \csa_fused
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 72 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:36$273'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:36$272'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:36$271'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:36$270'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:36$269'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:36$268'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:36$267'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:36$266'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:26$264'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:26$262'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:26$260'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:26$258'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:26$256'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:26$254'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:26$252'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:26$250'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:52$234'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:51$218'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:50$202'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:49$186'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:42$170'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:41$154'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:40$138'.
+Creating decoders for process `\csa_fused.$proc$csa_fused.sv:39$122'.
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\csa_fused.\q[7]' from process `\csa_fused.$proc$csa_fused.sv:36$273'.
+No latch inferred for signal `\csa_fused.\q[6]' from process `\csa_fused.$proc$csa_fused.sv:36$272'.
+No latch inferred for signal `\csa_fused.\q[5]' from process `\csa_fused.$proc$csa_fused.sv:36$271'.
+No latch inferred for signal `\csa_fused.\q[4]' from process `\csa_fused.$proc$csa_fused.sv:36$270'.
+No latch inferred for signal `\csa_fused.\q[3]' from process `\csa_fused.$proc$csa_fused.sv:36$269'.
+No latch inferred for signal `\csa_fused.\q[2]' from process `\csa_fused.$proc$csa_fused.sv:36$268'.
+No latch inferred for signal `\csa_fused.\q[1]' from process `\csa_fused.$proc$csa_fused.sv:36$267'.
+No latch inferred for signal `\csa_fused.\q[0]' from process `\csa_fused.$proc$csa_fused.sv:36$266'.
+No latch inferred for signal `\csa_fused.\p[7]' from process `\csa_fused.$proc$csa_fused.sv:26$264'.
+No latch inferred for signal `\csa_fused.\p[6]' from process `\csa_fused.$proc$csa_fused.sv:26$262'.
+No latch inferred for signal `\csa_fused.\p[5]' from process `\csa_fused.$proc$csa_fused.sv:26$260'.
+No latch inferred for signal `\csa_fused.\p[4]' from process `\csa_fused.$proc$csa_fused.sv:26$258'.
+No latch inferred for signal `\csa_fused.\p[3]' from process `\csa_fused.$proc$csa_fused.sv:26$256'.
+No latch inferred for signal `\csa_fused.\p[2]' from process `\csa_fused.$proc$csa_fused.sv:26$254'.
+No latch inferred for signal `\csa_fused.\p[1]' from process `\csa_fused.$proc$csa_fused.sv:26$252'.
+No latch inferred for signal `\csa_fused.\p[0]' from process `\csa_fused.$proc$csa_fused.sv:26$250'.
+No latch inferred for signal `\csa_fused.\csa$func$csa_fused.sv:52$8.$result' from process `\csa_fused.$proc$csa_fused.sv:52$234'.
+No latch inferred for signal `\csa_fused.\csa$func$csa_fused.sv:51$7.$result' from process `\csa_fused.$proc$csa_fused.sv:51$218'.
+No latch inferred for signal `\csa_fused.\csa$func$csa_fused.sv:50$6.$result' from process `\csa_fused.$proc$csa_fused.sv:50$202'.
+No latch inferred for signal `\csa_fused.\csa$func$csa_fused.sv:49$5.$result' from process `\csa_fused.$proc$csa_fused.sv:49$186'.
+No latch inferred for signal `\csa_fused.\csa$func$csa_fused.sv:42$4.$result' from process `\csa_fused.$proc$csa_fused.sv:42$170'.
+No latch inferred for signal `\csa_fused.\csa$func$csa_fused.sv:41$3.$result' from process `\csa_fused.$proc$csa_fused.sv:41$154'.
+No latch inferred for signal `\csa_fused.\csa$func$csa_fused.sv:40$2.$result' from process `\csa_fused.$proc$csa_fused.sv:40$138'.
+No latch inferred for signal `\csa_fused.\csa$func$csa_fused.sv:39$1.$result' from process `\csa_fused.$proc$csa_fused.sv:39$122'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `csa_fused.$proc$csa_fused.sv:36$273'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:36$272'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:36$271'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:36$270'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:36$269'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:36$268'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:36$267'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:36$266'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:26$264'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:26$262'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:26$260'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:26$258'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:26$256'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:26$254'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:26$252'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:26$250'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:52$234'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:51$218'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:50$202'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:49$186'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:42$170'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:41$154'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:40$138'.
+Removing empty process `csa_fused.$proc$csa_fused.sv:39$122'.
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+<suppressed ~8 debug messages>
+
+2.3. Executing CHECK pass (checking for obvious problems).
+Checking module csa_fused...
+Found and reported 0 problems.
+
+2.4. Executing FLATTEN pass (flatten design).
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+Removed 0 unused cells and 144 unused wires.
+<suppressed ~1 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module csa_fused...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 169 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Computing hashes of 165 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \csa_fused..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \csa_fused.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 165 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+2.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \csa_fused..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+2.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \csa_fused.
+Performed a total of 0 changes.
+
+2.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 165 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing FSM pass (extract and optimize FSM).
+
+2.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.10. Executing OPT pass (performing simple optimizations).
+
+2.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 165 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \csa_fused..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+2.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \csa_fused.
+Performed a total of 0 changes.
+
+2.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 165 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.10.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.11. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 3) from port A of cell csa_fused.$add$csa_fused.sv:8$26 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$26 ($add).
+Removed top 1 bits (of 3) from port Y of cell csa_fused.$add$csa_fused.sv:8$26 ($add).
+Removed top 1 bits (of 3) from port A of cell csa_fused.$add$csa_fused.sv:8$27 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$27 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$28 ($add).
+Removed top 1 bits (of 3) from port B of cell csa_fused.$ne$csa_fused.sv:9$29 ($ne).
+Removed top 2 bits (of 3) from port A of cell csa_fused.$add$csa_fused.sv:8$30 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$30 ($add).
+Removed top 1 bits (of 3) from port Y of cell csa_fused.$add$csa_fused.sv:8$30 ($add).
+Removed top 1 bits (of 3) from port A of cell csa_fused.$add$csa_fused.sv:8$31 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$31 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$32 ($add).
+Removed top 1 bits (of 3) from port B of cell csa_fused.$ne$csa_fused.sv:9$33 ($ne).
+Removed top 2 bits (of 3) from port A of cell csa_fused.$add$csa_fused.sv:8$34 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$34 ($add).
+Removed top 1 bits (of 3) from port Y of cell csa_fused.$add$csa_fused.sv:8$34 ($add).
+Removed top 1 bits (of 3) from port A of cell csa_fused.$add$csa_fused.sv:8$35 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$35 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$36 ($add).
+Removed top 1 bits (of 3) from port B of cell csa_fused.$ne$csa_fused.sv:9$37 ($ne).
+Removed top 2 bits (of 3) from port A of cell csa_fused.$add$csa_fused.sv:8$38 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$38 ($add).
+Removed top 1 bits (of 3) from port Y of cell csa_fused.$add$csa_fused.sv:8$38 ($add).
+Removed top 1 bits (of 3) from port A of cell csa_fused.$add$csa_fused.sv:8$39 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$39 ($add).
+Removed top 2 bits (of 3) from port B of cell csa_fused.$add$csa_fused.sv:8$40 ($add).
+Removed top 1 bits (of 3) from port B of cell csa_fused.$ne$csa_fused.sv:9$41 ($ne).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$136 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$136 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$136 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$152 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$152 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$152 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$168 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$168 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$168 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$184 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$184 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$184 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$200 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$200 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$200 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$216 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$216 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$216 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$232 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$232 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$232 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$248 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$248 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$248 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$134 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$134 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$134 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$135 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$135 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$135 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$150 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$150 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$150 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$151 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$151 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$151 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$166 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$166 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$166 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$167 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$167 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$167 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$182 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$182 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$182 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$183 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$183 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$183 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$198 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$198 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$198 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$199 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$199 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$199 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$214 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$214 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$214 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$215 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$215 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$215 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$230 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$230 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$230 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$231 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$231 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$231 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$or$csa_fused.sv:31$246 ($or).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$or$csa_fused.sv:31$246 ($or).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$or$csa_fused.sv:31$246 ($or).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$247 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$247 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$247 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$132 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$132 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$132 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$133 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$133 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$133 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$148 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$148 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$148 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$149 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$149 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$149 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$164 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$164 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$164 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$165 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$165 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$165 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$180 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$180 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$180 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$181 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$181 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$181 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$196 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$196 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$196 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$197 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$197 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$197 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$212 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$212 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$212 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$213 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$213 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$213 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$228 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$228 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$228 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$229 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$229 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$229 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$244 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$244 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$244 ($and).
+Removed top 1 bits (of 32) from port Y of cell csa_fused.$and$csa_fused.sv:31$245 ($and).
+Removed top 1 bits (of 32) from port A of cell csa_fused.$and$csa_fused.sv:31$245 ($and).
+Removed top 1 bits (of 32) from port B of cell csa_fused.$and$csa_fused.sv:31$245 ($and).
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$200_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$228_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$229_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$230_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$231_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$232_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$183_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$182_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$181_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$180_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$184_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$152_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$199_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$151_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$150_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$149_Y.
+Removed top 1 bits (of 3) from wire csa_fused.$add$csa_fused.sv:8$38_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$244_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$245_Y.
+Removed top 1 bits (of 3) from wire csa_fused.$add$csa_fused.sv:8$34_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$246_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$247_Y.
+Removed top 1 bits (of 3) from wire csa_fused.$add$csa_fused.sv:8$30_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$248_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$148_Y.
+Removed top 1 bits (of 3) from wire csa_fused.$add$csa_fused.sv:8$26_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$196_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$168_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$212_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$213_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$214_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$215_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$136_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$135_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$134_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$133_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$132_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$216_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$167_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$166_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$165_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$164_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$and$csa_fused.sv:31$197_Y.
+Removed top 1 bits (of 32) from wire csa_fused.$or$csa_fused.sv:31$198_Y.
+
+2.12. Executing PEEPOPT pass (run peephole optimizers).
+
+2.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+Removed 0 unused cells and 52 unused wires.
+<suppressed ~1 debug messages>
+
+2.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module csa_fused:
+  creating $macc model for $mul$csa_fused.sv:26$253 ($mul).
+  creating $macc model for $mul$csa_fused.sv:26$257 ($mul).
+  creating $macc model for $mul$csa_fused.sv:26$255 ($mul).
+  creating $macc model for $mul$csa_fused.sv:26$263 ($mul).
+  creating $macc model for $mul$csa_fused.sv:26$265 ($mul).
+  creating $macc model for $mul$csa_fused.sv:26$259 ($mul).
+  creating $macc model for $mul$csa_fused.sv:26$261 ($mul).
+  creating $macc model for $mul$csa_fused.sv:26$251 ($mul).
+  creating $macc model for $add$csa_fused.sv:8$40 ($add).
+  creating $macc model for $add$csa_fused.sv:8$39 ($add).
+  creating $macc model for $add$csa_fused.sv:8$38 ($add).
+  creating $macc model for $add$csa_fused.sv:8$36 ($add).
+  creating $macc model for $add$csa_fused.sv:8$35 ($add).
+  creating $macc model for $add$csa_fused.sv:8$34 ($add).
+  creating $macc model for $add$csa_fused.sv:8$32 ($add).
+  creating $macc model for $add$csa_fused.sv:8$31 ($add).
+  creating $macc model for $add$csa_fused.sv:8$30 ($add).
+  creating $macc model for $add$csa_fused.sv:8$28 ($add).
+  creating $macc model for $add$csa_fused.sv:8$27 ($add).
+  creating $macc model for $add$csa_fused.sv:8$26 ($add).
+  creating $macc model for $add$csa_fused.sv:53$24 ($add).
+  creating $macc model for $add$csa_fused.sv:53$23 ($add).
+  merging $macc model for $add$csa_fused.sv:8$26 into $add$csa_fused.sv:8$27.
+  merging $macc model for $add$csa_fused.sv:8$27 into $add$csa_fused.sv:8$28.
+  merging $macc model for $add$csa_fused.sv:8$30 into $add$csa_fused.sv:8$31.
+  merging $macc model for $add$csa_fused.sv:8$31 into $add$csa_fused.sv:8$32.
+  merging $macc model for $add$csa_fused.sv:8$34 into $add$csa_fused.sv:8$35.
+  merging $macc model for $add$csa_fused.sv:8$35 into $add$csa_fused.sv:8$36.
+  merging $macc model for $add$csa_fused.sv:8$38 into $add$csa_fused.sv:8$39.
+  merging $macc model for $add$csa_fused.sv:8$39 into $add$csa_fused.sv:8$40.
+  creating $alu model for $macc $add$csa_fused.sv:53$24.
+  creating $alu model for $macc $add$csa_fused.sv:53$23.
+  creating $macc cell for $add$csa_fused.sv:8$36: $auto$alumacc.cc:382:replace_macc$318
+  creating $macc cell for $add$csa_fused.sv:8$32: $auto$alumacc.cc:382:replace_macc$319
+  creating $macc cell for $add$csa_fused.sv:8$28: $auto$alumacc.cc:382:replace_macc$320
+  creating $macc cell for $add$csa_fused.sv:8$40: $auto$alumacc.cc:382:replace_macc$321
+  creating $macc cell for $mul$csa_fused.sv:26$251: $auto$alumacc.cc:382:replace_macc$322
+  creating $macc cell for $mul$csa_fused.sv:26$261: $auto$alumacc.cc:382:replace_macc$323
+  creating $macc cell for $mul$csa_fused.sv:26$259: $auto$alumacc.cc:382:replace_macc$324
+  creating $macc cell for $mul$csa_fused.sv:26$265: $auto$alumacc.cc:382:replace_macc$325
+  creating $macc cell for $mul$csa_fused.sv:26$263: $auto$alumacc.cc:382:replace_macc$326
+  creating $macc cell for $mul$csa_fused.sv:26$255: $auto$alumacc.cc:382:replace_macc$327
+  creating $macc cell for $mul$csa_fused.sv:26$257: $auto$alumacc.cc:382:replace_macc$328
+  creating $macc cell for $mul$csa_fused.sv:26$253: $auto$alumacc.cc:382:replace_macc$329
+  creating $alu cell for $add$csa_fused.sv:53$23: $auto$alumacc.cc:512:replace_alu$330
+  creating $alu cell for $add$csa_fused.sv:53$24: $auto$alumacc.cc:512:replace_alu$333
+  created 2 $alu and 12 $macc cells.
+
+2.15. Executing SHARE pass (SAT-based resource sharing).
+
+2.16. Executing OPT pass (performing simple optimizations).
+
+2.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 165 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \csa_fused..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+2.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \csa_fused.
+Performed a total of 0 changes.
+
+2.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 165 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+Removed 8 unused cells and 8 unused wires.
+<suppressed ~9 debug messages>
+
+2.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \csa_fused..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+2.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \csa_fused.
+Performed a total of 0 changes.
+
+2.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 157 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.17. Executing MEMORY pass.
+
+2.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.19. Executing OPT pass (performing simple optimizations).
+
+2.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+<suppressed ~302 debug messages>
+
+2.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 157 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+Removed 0 unused cells and 86 unused wires.
+<suppressed ~1 debug messages>
+
+2.19.5. Finished fast OPT passes.
+
+2.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.21. Executing OPT pass (performing simple optimizations).
+
+2.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 157 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \csa_fused..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+2.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \csa_fused.
+    Consolidated identical input bits for $mux cell $ternary$csa_fused.sv:45$20:
+      Old ports: A={ \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17] \d1 [17:1] 1'0 }, B=0, Y=\e1
+      New ports: A=\d1 [17:1], B=17'00000000000000000, Y=\e1 [17:1]
+      New connections: { \e1 [31:18] \e1 [0] } = { \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] \e1 [17] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$csa_fused.sv:44$19:
+      Old ports: A={ \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16] \t1 [16:0] }, B=0, Y=\e0
+      New ports: A=\t1 [16:0], B=17'00000000000000000, Y=\e0 [16:0]
+      New connections: \e0 [31:17] = { \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] \e0 [16] }
+  Optimizing cells in module \csa_fused.
+Performed a total of 2 changes.
+
+2.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 157 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.21.6. Executing OPT_SHARE pass.
+
+2.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+<suppressed ~58 debug messages>
+
+2.21.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.21.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \csa_fused..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+2.21.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \csa_fused.
+Performed a total of 0 changes.
+
+2.21.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 157 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.21.14. Executing OPT_SHARE pass.
+
+2.21.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+Removed 0 unused cells and 16 unused wires.
+<suppressed ~1 debug messages>
+
+2.21.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.21.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.21.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \csa_fused..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+2.21.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \csa_fused.
+Performed a total of 0 changes.
+
+2.21.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 157 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Removed a total of 0 cells.
+
+2.21.22. Executing OPT_SHARE pass.
+
+2.21.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+
+2.21.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+
+2.21.26. Finished fast OPT passes. (There is nothing left to do.)
+
+2.22. Executing TECHMAP pass (map to technology primitives).
+
+2.22.1. Executing Verilog-2005 frontend: /home/jade/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/jade/tools/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$ebf89ea36a793f0f77858f212141d47c833068ad\_90_alu for cells of type $alu.
+Using template $paramod$403d07c18de10cda2ac652a859c56aea81aaf9b5\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \MUL[1].x * \w [15:8] (8x8 bits, signed)
+  add \MUL[3].x * \w [31:24] (8x8 bits, signed)
+  add \MUL[2].x * \w [23:16] (8x8 bits, signed)
+  add \MUL[6].x * \w [55:48] (8x8 bits, signed)
+  add \MUL[7].x * \w [63:56] (8x8 bits, signed)
+  add \MUL[4].x * \w [39:32] (8x8 bits, signed)
+  add \MUL[5].x * \w [47:40] (8x8 bits, signed)
+  add \MUL[0].x * \w [7:0] (8x8 bits, signed)
+  add \w [76] (1 bits, unsigned)
+  add \w [79] (1 bits, unsigned)
+  add \w [78] (1 bits, unsigned)
+  add \w [77] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \w [64] (1 bits, unsigned)
+  add \w [67] (1 bits, unsigned)
+  add \w [66] (1 bits, unsigned)
+  add \w [65] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \w [68] (1 bits, unsigned)
+  add \w [71] (1 bits, unsigned)
+  add \w [70] (1 bits, unsigned)
+  add \w [69] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \w [72] (1 bits, unsigned)
+  add \w [75] (1 bits, unsigned)
+  add \w [74] (1 bits, unsigned)
+  add \w [73] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000011110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000011111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~2283 debug messages>
+
+2.23. Executing OPT pass (performing simple optimizations).
+
+2.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module csa_fused.
+<suppressed ~2828 debug messages>
+
+2.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\csa_fused'.
+Computing hashes of 6928 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Computing hashes of 6636 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Computing hashes of 6452 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Computing hashes of 6372 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Computing hashes of 6324 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Computing hashes of 6268 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Computing hashes of 6220 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+Computing hashes of 6196 cells of `\csa_fused'.
+Finding duplicate cells in `\csa_fused'.
+<suppressed ~2196 debug messages>
+Removed a total of 732 cells.
+
+2.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \csa_fused..
+Removed 366 unused cells and 1376 unused wires.
+<suppressed ~367 debug messages>
+
+2.23.5. Finished fast OPT passes.
+
+2.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `csa_fused'. Setting top module to csa_fused.
+
+2.24.1. Analyzing design hierarchy..
+Top module:  \csa_fused
+
+2.24.2. Analyzing design hierarchy..
+Top module:  \csa_fused
+Removed 0 unused modules.
+
+2.25. Printing statistics.
+
+=== csa_fused ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1055 wires
+    11181 wire bits
+      157 public wires
+     3155 public wire bits
+        6 ports
+      275 port bits
+     5830 cells
+     2688   $_AND_
+      194   $_MUX_
+       76   $_NOT_
+     1149   $_OR_
+     1723   $_XOR_
+
+2.26. Executing CHECK pass (checking for obvious problems).
+Checking module csa_fused...
+Found and reported 0 problems.
+
+3. Executing ABC pass (technology mapping using ABC).
+
+3.1. Extracting gate netlist of module `\csa_fused' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/nix-shell.C3N9v6/yosys-liberty-scl-cache/yosys_merged_fdc38559.scl (1 files)
+
+3.1.1. Executed ABC.
+Extracted 5830 gates and 6041 wires to a netlist network with 210 inputs and 65 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Jul 28 2026 14:07:14)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/nix-shell.C3N9v6/yosys-liberty-scl-cache/yosys_merged_fdc38559.scl 
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      287
+ABC RESULTS:           AND3_X1 cells:      141
+ABC RESULTS:           AND4_X1 cells:       18
+ABC RESULTS:         AOI211_X1 cells:       10
+ABC RESULTS:          AOI21_X1 cells:      431
+ABC RESULTS:         AOI221_X1 cells:        4
+ABC RESULTS:         AOI222_X1 cells:        4
+ABC RESULTS:          AOI22_X1 cells:       60
+ABC RESULTS:            INV_X1 cells:      296
+ABC RESULTS:           MUX2_X1 cells:       23
+ABC RESULTS:          NAND2_X1 cells:      754
+ABC RESULTS:          NAND3_X1 cells:      195
+ABC RESULTS:          NAND4_X1 cells:       14
+ABC RESULTS:           NOR2_X1 cells:      583
+ABC RESULTS:           NOR3_X1 cells:       96
+ABC RESULTS:           NOR4_X1 cells:        8
+ABC RESULTS:         OAI211_X1 cells:       44
+ABC RESULTS:          OAI21_X1 cells:      393
+ABC RESULTS:          OAI22_X1 cells:       32
+ABC RESULTS:          OAI33_X1 cells:       12
+ABC RESULTS:            OR2_X1 cells:      188
+ABC RESULTS:            OR3_X1 cells:       77
+ABC RESULTS:            OR4_X1 cells:        4
+ABC RESULTS:          XNOR2_X1 cells:      749
+ABC RESULTS:           XOR2_X1 cells:      498
+ABC RESULTS:        internal signals:     5766
+ABC RESULTS:           input signals:      210
+ABC RESULTS:          output signals:       65
+Removing temp directory.
+Removing global temp directory.
+Removed 0 unused cells and 1214 unused wires.
+
+4. Printing statistics.
+
+=== csa_fused ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     4972        - wires
+     7355        - wire bits
+      116        - public wires
+     2499        - public wire bits
+        6        - ports
+      275        - port bits
+     4921 5.53E+03 cells
+      287  305.368   AND2_X1
+      141   187.53   AND3_X1
+       18   28.728   AND4_X1
+       10     13.3   AOI211_X1
+      431  458.584   AOI21_X1
+        4    6.384   AOI221_X1
+        4    8.512   AOI222_X1
+       60     79.8   AOI22_X1
+      296  157.472   INV_X1
+       23   42.826   MUX2_X1
+      754  601.692   NAND2_X1
+      195   207.48   NAND3_X1
+       14    18.62   NAND4_X1
+      583  465.234   NOR2_X1
+       96  102.144   NOR3_X1
+        8    10.64   NOR4_X1
+       44    58.52   OAI211_X1
+      393  418.152   OAI21_X1
+       32    42.56   OAI22_X1
+       12   22.344   OAI33_X1
+      188  200.032   OR2_X1
+       77   102.41   OR3_X1
+        4    6.384   OR4_X1
+      749  1.2E+03   XNOR2_X1
+      498  794.808   XOR2_X1
+
+   Chip area for module '\csa_fused': 5534.928000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+5. Executing Verilog backend.
+
+5.1. Executing BMUXMAP pass.
+
+5.2. Executing DEMUXMAP pass.
+Dumping module `\csa_fused'.
+
+End of script. Logfile hash: c21ae87de6, time: 1.11s, user: 0.52s, system: 0.02s, MEM: 44.10 MB peak
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 57% 1x abc (0 sec), 7% 24x opt_expr (0 sec), ...

@@ -1,0 +1,20 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-stories260k-rvvquant/build/vdot-stories260k-rvvquant-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+QUANT EXACT PASS k=64 kp=64 cases=24
+QUANT PERF k=64 round=0 calls=16 scalar=42878 rvv=5756
+QUANT PERF k=64 round=1 calls=16 scalar=27555 rvv=5687
+QUANT PERF k=64 round=2 calls=16 scalar=21193 rvv=5674
+QUANT EXACT PASS k=172 kp=176 cases=24
+QUANT PERF k=172 round=0 calls=16 scalar=136391 rvv=15045
+QUANT PERF k=172 round=1 calls=16 scalar=114152 rvv=14997
+QUANT PERF k=172 round=2 calls=16 scalar=104317 rvv=15051
+RVV QUANT ALL PASS
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 800,731, cycleCnt = 892,794, IPC = 0.896882
+[0m[34mSeed=0 Guest cycle spent: 892,814 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 1,734,233ms
+[0m

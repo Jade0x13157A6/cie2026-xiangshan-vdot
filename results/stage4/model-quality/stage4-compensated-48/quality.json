@@ -1,0 +1,7693 @@
+{
+  "scope": "FP32-generated continuation traces, not corpus PPL; calibration includes prompt positions for reconstruction, excludes them from quality scoring",
+  "damping": 0.01,
+  "steps": 48,
+  "cal_prompts": [
+    "Once upon a time",
+    "A little girl had a dog",
+    "One day, a boy went to the park",
+    "A rabbit lived in a garden",
+    "Lucy found a little red ball",
+    "Two friends went to school",
+    "Ben was afraid of the dark",
+    "The little bird wanted to fly",
+    "Mia helped her mother",
+    "A frog jumped into the water",
+    "Sam had a birthday party",
+    "It was raining in the morning"
+  ],
+  "test_prompts": [
+    "A little bear lost his hat",
+    "Emma saw a butterfly",
+    "The puppy was hungry",
+    "Jack found a big tree",
+    "Lily wanted to make a cake",
+    "A little fish swam in the river",
+    "The children heard a strange noise",
+    "Grandpa gave her a present"
+  ],
+  "dense_cal": {
+    "positions": 427,
+    "top1": 0.9882903981264637,
+    "rmse": 0.1192823396452084,
+    "cosine": 0.9999292812572131,
+    "trace_nll": 0.6570476746373922,
+    "fp32_trace_nll": 0.6554555277595192,
+    "nll_delta": 0.0015921468778729985,
+    "per_prompt": [
+      {
+        "prompt": "Once upon a time",
+        "positions": 44,
+        "top1": 1.0
+      },
+      {
+        "prompt": "A little girl had a dog",
+        "positions": 38,
+        "top1": 1.0
+      },
+      {
+        "prompt": "One day, a boy went to the park",
+        "positions": 34,
+        "top1": 1.0
+      },
+      {
+        "prompt": "A rabbit lived in a garden",
+        "positions": 33,
+        "top1": 1.0
+      },
+      {
+        "prompt": "Lucy found a little red ball",
+        "positions": 35,
+        "top1": 1.0
+      },
+      {
+        "prompt": "Two friends went to school",
+        "positions": 36,
+        "top1": 0.9722222222222222
+      },
+      {
+        "prompt": "Ben was afraid of the dark",
+        "positions": 35,
+        "top1": 0.9714285714285714
+      },
+      {
+        "prompt": "The little bird wanted to fly",
+        "positions": 37,
+        "top1": 1.0
+      },
+      {
+        "prompt": "Mia helped her mother",
+        "positions": 37,
+        "top1": 1.0
+      },
+      {
+        "prompt": "A frog jumped into the water",
+        "positions": 29,
+        "top1": 0.9655172413793104
+      },
+      {
+        "prompt": "Sam had a birthday party",
+        "positions": 34,
+        "top1": 0.9411764705882353
+      },
+      {
+        "prompt": "It was raining in the morning",
+        "positions": 35,
+        "top1": 1.0
+      }
+    ]
+  },
+  "dense_test": {
+    "positions": 277,
+    "top1": 0.9963898916967509,
+    "rmse": 0.11364047444886033,
+    "cosine": 0.9999500442372024,
+    "trace_nll": 0.6362784871245213,
+    "fp32_trace_nll": 0.6383017165157902,
+    "nll_delta": -0.0020232293912688134,
+    "per_prompt": [
+      {
+        "prompt": "A little bear lost his hat",
+        "positions": 38,
+        "top1": 1.0
+      },
+      {
+        "prompt": "Emma saw a butterfly",
+        "positions": 35,
+        "top1": 1.0
+      },
+      {
+        "prompt": "The puppy was hungry",
+        "positions": 37,
+        "top1": 1.0
+      },
+      {
+        "prompt": "Jack found a big tree",
+        "positions": 36,
+        "top1": 1.0
+      },
+      {
+        "prompt": "Lily wanted to make a cake",
+        "positions": 37,
+        "top1": 1.0
+      },
+      {
+        "prompt": "A little fish swam in the river",
+        "positions": 34,
+        "top1": 1.0
+      },
+      {
+        "prompt": "The children heard a strange noise",
+        "positions": 28,
+        "top1": 0.9642857142857143
+      },
+      {
+        "prompt": "Grandpa gave her a present",
+        "positions": 32,
+        "top1": 1.0
+      }
+    ]
+  },
+  "selected": {
+    "method": "hessian-refit",
+    "name": "add_w3_L0",
+    "keys": [
+      [
+        "w2",
+        0
+      ],
+      [
+        "w2",
+        1
+      ],
+      [
+        "w2",
+        2
+      ],
+      [
+        "w2",
+        3
+      ],
+      [
+        "w2",
+        4
+      ],
+      [
+        "w3",
+        0
+      ]
+    ],
+    "cal": {
+      "positions": 427,
+      "top1": 0.9086651053864169,
+      "rmse": 0.9803478182450829,
+      "cosine": 0.9962234454908867,
+      "trace_nll": 0.7537085769806882,
+      "fp32_trace_nll": 0.6554555277595192,
+      "nll_delta": 0.09825304922116891,
+      "per_prompt": [
+        {
+          "prompt": "Once upon a time",
+          "positions": 44,
+          "top1": 0.9772727272727273
+        },
+        {
+          "prompt": "A little girl had a dog",
+          "positions": 38,
+          "top1": 0.8947368421052632
+        },
+        {
+          "prompt": "One day, a boy went to the park",
+          "positions": 34,
+          "top1": 0.7941176470588235
+        },
+        {
+          "prompt": "A rabbit lived in a garden",
+          "positions": 33,
+          "top1": 0.8787878787878788
+        },
+        {
+          "prompt": "Lucy found a little red ball",
+          "positions": 35,
+          "top1": 1.0
+        },
+        {
+          "prompt": "Two friends went to school",
+          "positions": 36,
+          "top1": 0.9166666666666666
+        },
+        {
+          "prompt": "Ben was afraid of the dark",
+          "positions": 35,
+          "top1": 0.9142857142857143
+        },
+        {
+          "prompt": "The little bird wanted to fly",
+          "positions": 37,
+          "top1": 0.8918918918918919
+        },
+        {
+          "prompt": "Mia helped her mother",
+          "positions": 37,
+          "top1": 0.8648648648648649
+        },
+        {
+          "prompt": "A frog jumped into the water",
+          "positions": 29,
+          "top1": 0.9310344827586207
+        },
+        {
+          "prompt": "Sam had a birthday party",
+          "positions": 34,
+          "top1": 0.8823529411764706
+        },
+        {
+          "prompt": "It was raining in the morning",
+          "positions": 35,
+          "top1": 0.9428571428571428
+        }
+      ]
+    },
+    "storage": {
+      "dense_padded_linear_weight_bytes": 263168,
+      "compact_linear_weight_bytes": 237824,
+      "saved_bytes": 25344,
+      "saved_percent": 9.630350194552529,
+      "sparse_matrices": 6
+    },
+    "pass": true
+  },
+  "selected_test": {
+    "positions": 277,
+    "top1": 0.8231046931407943,
+    "rmse": 1.323124999363714,
+    "cosine": 0.9953231215503002,
+    "trace_nll": 0.9214884687341597,
+    "fp32_trace_nll": 0.6383017165157902,
+    "nll_delta": 0.2831867522183696,
+    "per_prompt": [
+      {
+        "prompt": "A little bear lost his hat",
+        "positions": 38,
+        "top1": 0.7894736842105263
+      },
+      {
+        "prompt": "Emma saw a butterfly",
+        "positions": 35,
+        "top1": 0.9714285714285714
+      },
+      {
+        "prompt": "The puppy was hungry",
+        "positions": 37,
+        "top1": 0.7027027027027027
+      },
+      {
+        "prompt": "Jack found a big tree",
+        "positions": 36,
+        "top1": 0.9166666666666666
+      },
+      {
+        "prompt": "Lily wanted to make a cake",
+        "positions": 37,
+        "top1": 0.9459459459459459
+      },
+      {
+        "prompt": "A little fish swam in the river",
+        "positions": 34,
+        "top1": 0.7941176470588235
+      },
+      {
+        "prompt": "The children heard a strange noise",
+        "positions": 28,
+        "top1": 0.5
+      },
+      {
+        "prompt": "Grandpa gave her a present",
+        "positions": 32,
+        "top1": 0.90625
+      }
+    ]
+  },
+  "independent_screen_pass": false,
+  "deployment": "dense",
+  "reconstruction": {
+    "wanda-refit": {
+      "w1_0": {
+        "samples": 576,
+        "ridge": 0.003047828880181635,
+        "mask_only_nmse": 0.07450295964543462,
+        "refit_float_nmse": 0.036869915105014736,
+        "refit_int8_nmse": 0.03688038098913287
+      },
+      "w1_1": {
+        "samples": 576,
+        "ridge": 0.00498297023917952,
+        "mask_only_nmse": 0.12147063565207852,
+        "refit_float_nmse": 0.06783070652796079,
+        "refit_int8_nmse": 0.06785093373154256
+      },
+      "w1_2": {
+        "samples": 576,
+        "ridge": 0.005794229370072566,
+        "mask_only_nmse": 0.12081534375704911,
+        "refit_float_nmse": 0.0664410268433231,
+        "refit_int8_nmse": 0.0664630070255107
+      },
+      "w1_3": {
+        "samples": 576,
+        "ridge": 0.007388472274751383,
+        "mask_only_nmse": 0.1118201970485776,
+        "refit_float_nmse": 0.058658110448465146,
+        "refit_int8_nmse": 0.05868006854617238
+      },
+      "w1_4": {
+        "samples": 576,
+        "ridge": 0.009389112293676704,
+        "mask_only_nmse": 0.11346437464300364,
+        "refit_float_nmse": 0.0593021145248217,
+        "refit_int8_nmse": 0.059322988623411274
+      },
+      "w2_0": {
+        "samples": 576,
+        "ridge": 0.00043359314596389176,
+        "mask_only_nmse": 0.10913626088264937,
+        "refit_float_nmse": 0.02818073571535434,
+        "refit_int8_nmse": 0.02823461221511379
+      },
+      "w2_1": {
+        "samples": 576,
+        "ridge": 0.0005620190794976386,
+        "mask_only_nmse": 0.1630015816853127,
+        "refit_float_nmse": 0.05481605144904818,
+        "refit_int8_nmse": 0.0548661866150193
+      },
+      "w2_2": {
+        "samples": 576,
+        "ridge": 0.000723972131807571,
+        "mask_only_nmse": 0.15506749051776914,
+        "refit_float_nmse": 0.06081817590061147,
+        "refit_int8_nmse": 0.06086651895102748
+      },
+      "w2_3": {
+        "samples": 576,
+        "ridge": 0.0015733634890278613,
+        "mask_only_nmse": 0.17329791810654474,
+        "refit_float_nmse": 0.06350490302183708,
+        "refit_int8_nmse": 0.06356075567857068
+      },
+      "w2_4": {
+        "samples": 576,
+        "ridge": 0.00335931670858194,
+        "mask_only_nmse": 0.17668850298222816,
+        "refit_float_nmse": 0.06502267946690915,
+        "refit_int8_nmse": 0.06507392217103043
+      },
+      "w3_0": {
+        "samples": 576,
+        "ridge": 0.003047828880181635,
+        "mask_only_nmse": 0.09334110904157626,
+        "refit_float_nmse": 0.04517738912126357,
+        "refit_int8_nmse": 0.045191471688814086
+      },
+      "w3_1": {
+        "samples": 576,
+        "ridge": 0.00498297023917952,
+        "mask_only_nmse": 0.11897267110981719,
+        "refit_float_nmse": 0.06659684207163372,
+        "refit_int8_nmse": 0.06661672348505951
+      },
+      "w3_2": {
+        "samples": 576,
+        "ridge": 0.005794229370072566,
+        "mask_only_nmse": 0.11643674411285931,
+        "refit_float_nmse": 0.06233468532328058,
+        "refit_int8_nmse": 0.062355833444947564
+      },
+      "w3_3": {
+        "samples": 576,
+        "ridge": 0.007388472274751383,
+        "mask_only_nmse": 0.11510902192240648,
+        "refit_float_nmse": 0.05916130228492553,
+        "refit_int8_nmse": 0.05918126189109593
+      },
+      "w3_4": {
+        "samples": 576,
+        "ridge": 0.009389112293676704,
+        "mask_only_nmse": 0.11086926912587797,
+        "refit_float_nmse": 0.05980859906931811,
+        "refit_int8_nmse": 0.05982722079732235
+      }
+    },
+    "hessian-refit": {
+      "w1_0": {
+        "samples": 576,
+        "ridge": 0.003047828880181635,
+        "mask_only_nmse": 0.08528082855949387,
+        "refit_float_nmse": 0.03660824260968322,
+        "refit_int8_nmse": 0.03661911514822089
+      },
+      "w1_1": {
+        "samples": 576,
+        "ridge": 0.00498297023917952,
+        "mask_only_nmse": 0.1270953929573609,
+        "refit_float_nmse": 0.06722933520437793,
+        "refit_int8_nmse": 0.06724817576832985
+      },
+      "w1_2": {
+        "samples": 576,
+        "ridge": 0.005794229370072566,
+        "mask_only_nmse": 0.1280286094137727,
+        "refit_float_nmse": 0.06540487655070004,
+        "refit_int8_nmse": 0.06542377144715968
+      },
+      "w1_3": {
+        "samples": 576,
+        "ridge": 0.007388472274751383,
+        "mask_only_nmse": 0.12332639284953525,
+        "refit_float_nmse": 0.056484352202525845,
+        "refit_int8_nmse": 0.056504931720658506
+      },
+      "w1_4": {
+        "samples": 576,
+        "ridge": 0.009389112293676704,
+        "mask_only_nmse": 0.11893755944482914,
+        "refit_float_nmse": 0.058314820775944444,
+        "refit_int8_nmse": 0.05833462920984967
+      },
+      "w2_0": {
+        "samples": 576,
+        "ridge": 0.00043359314596389176,
+        "mask_only_nmse": 0.12036490929010704,
+        "refit_float_nmse": 0.028810576740207233,
+        "refit_int8_nmse": 0.028857769926986562
+      },
+      "w2_1": {
+        "samples": 576,
+        "ridge": 0.0005620190794976386,
+        "mask_only_nmse": 0.1698702038335939,
+        "refit_float_nmse": 0.05420954809700296,
+        "refit_int8_nmse": 0.05425697393518276
+      },
+      "w2_2": {
+        "samples": 576,
+        "ridge": 0.000723972131807571,
+        "mask_only_nmse": 0.1638138819771007,
+        "refit_float_nmse": 0.06205205567373913,
+        "refit_int8_nmse": 0.062099840152569044
+      },
+      "w2_3": {
+        "samples": 576,
+        "ridge": 0.0015733634890278613,
+        "mask_only_nmse": 0.1919058837060607,
+        "refit_float_nmse": 0.06431175621452889,
+        "refit_int8_nmse": 0.06436429636891679
+      },
+      "w2_4": {
+        "samples": 576,
+        "ridge": 0.00335931670858194,
+        "mask_only_nmse": 0.17732493406650043,
+        "refit_float_nmse": 0.06366039032765143,
+        "refit_int8_nmse": 0.06371093013205625
+      },
+      "w3_0": {
+        "samples": 576,
+        "ridge": 0.003047828880181635,
+        "mask_only_nmse": 0.10276000003328327,
+        "refit_float_nmse": 0.043922383829523445,
+        "refit_int8_nmse": 0.04393585676276392
+      },
+      "w3_1": {
+        "samples": 576,
+        "ridge": 0.00498297023917952,
+        "mask_only_nmse": 0.12416322937461391,
+        "refit_float_nmse": 0.06610188502146037,
+        "refit_int8_nmse": 0.0661215294730019
+      },
+      "w3_2": {
+        "samples": 576,
+        "ridge": 0.005794229370072566,
+        "mask_only_nmse": 0.11975759575626642,
+        "refit_float_nmse": 0.060406564364283016,
+        "refit_int8_nmse": 0.06042658828818752
+      },
+      "w3_3": {
+        "samples": 576,
+        "ridge": 0.007388472274751383,
+        "mask_only_nmse": 0.12107743944615972,
+        "refit_float_nmse": 0.058196407955519815,
+        "refit_int8_nmse": 0.05821553967635188
+      },
+      "w3_4": {
+        "samples": 576,
+        "ridge": 0.009389112293676704,
+        "mask_only_nmse": 0.11640829132964449,
+        "refit_float_nmse": 0.05847164431919563,
+        "refit_int8_nmse": 0.05849051867288993
+      }
+    }
+  },
+  "candidates": [
+    {
+      "method": "wanda-refit",
+      "name": "all_ffn",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          1
+        ],
+        [
+          "w1",
+          2
+        ],
+        [
+          "w1",
+          3
+        ],
+        [
+          "w1",
+          4
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          1
+        ],
+        [
+          "w3",
+          2
+        ],
+        [
+          "w3",
+          3
+        ],
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.6744730679156908,
+        "rmse": 1.9901672010421423,
+        "cosine": 0.9859415375505421,
+        "trace_nll": 1.258906726550212,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.6034511987906931,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.7045454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.631578947368421
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.6764705882352942
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.6060606060606061
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.7714285714285715
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.75
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.6
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.6486486486486487
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.5675675675675675
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.7586206896551724
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.5714285714285714
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 199808,
+        "saved_bytes": 63360,
+        "saved_percent": 24.075875486381324,
+        "sparse_matrices": 15
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "w1",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          1
+        ],
+        [
+          "w1",
+          2
+        ],
+        [
+          "w1",
+          3
+        ],
+        [
+          "w1",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8548009367681498,
+        "rmse": 1.207529475126183,
+        "cosine": 0.9947432106838165,
+        "trace_nll": 0.7984687327992085,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.14301320503968928,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.8409090909090909
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8947368421052632
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8484848484848485
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 242048,
+        "saved_bytes": 21120,
+        "saved_percent": 8.025291828793774,
+        "sparse_matrices": 5
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "w2",
+      "keys": [
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9086651053864169,
+        "rmse": 0.9313583647926889,
+        "cosine": 0.9961925530467288,
+        "trace_nll": 0.7402125447737692,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.08475701701425012,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9210526315789473
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 242048,
+        "saved_bytes": 21120,
+        "saved_percent": 8.025291828793774,
+        "sparse_matrices": 5
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "w3",
+      "keys": [
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          1
+        ],
+        [
+          "w3",
+          2
+        ],
+        [
+          "w3",
+          3
+        ],
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8126463700234192,
+        "rmse": 1.262722553172029,
+        "cosine": 0.9933175772251013,
+        "trace_nll": 0.8343807319372631,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.17892520417774402,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8421052631578947
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8333333333333334
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.6216216216216216
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.7586206896551724
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.6764705882352942
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 242048,
+        "saved_bytes": 21120,
+        "saved_percent": 8.025291828793774,
+        "sparse_matrices": 5
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "first_two",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          1
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8735362997658079,
+        "rmse": 1.120629521911572,
+        "cosine": 0.9945809340109831,
+        "trace_nll": 0.7769924940693947,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.12153696630987554,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8157894736842105
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8620689655172413
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 237824,
+        "saved_bytes": 25344,
+        "saved_percent": 9.630350194552529,
+        "sparse_matrices": 6
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "last_two",
+      "keys": [
+        [
+          "w1",
+          3
+        ],
+        [
+          "w1",
+          4
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          3
+        ],
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8173302107728337,
+        "rmse": 1.2381342954552321,
+        "cosine": 0.9942337436098871,
+        "trace_nll": 0.8539852310202738,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.19852970326075461,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.8409090909090909
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8157894736842105
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.6470588235294118
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7567567567567568
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 237824,
+        "saved_bytes": 25344,
+        "saved_percent": 9.630350194552529,
+        "sparse_matrices": 6
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w1_L0",
+      "keys": [
+        [
+          "w1",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9648711943793911,
+        "rmse": 0.4639833062528757,
+        "cosine": 0.9990096840401773,
+        "trace_nll": 0.6544717047216442,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": -0.0009838230378749432,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 1.0
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w1_L1",
+      "keys": [
+        [
+          "w1",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9414519906323185,
+        "rmse": 0.4938844650371513,
+        "cosine": 0.9989349380087962,
+        "trace_nll": 0.6810024693869776,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.02554694162745835,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w1_L2",
+      "keys": [
+        [
+          "w1",
+          2
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9344262295081968,
+        "rmse": 0.527579903414356,
+        "cosine": 0.9982897019194681,
+        "trace_nll": 0.7004610021671872,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.04500547440766805,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9210526315789473
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 1.0
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w1_L3",
+      "keys": [
+        [
+          "w1",
+          3
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9344262295081968,
+        "rmse": 0.5416314375830287,
+        "cosine": 0.9986328662987922,
+        "trace_nll": 0.6788893104493446,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.023433782689825516,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.8863636363636364
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9210526315789473
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w1_L4",
+      "keys": [
+        [
+          "w1",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.927400468384075,
+        "rmse": 0.6299885421397051,
+        "cosine": 0.9985483485676927,
+        "trace_nll": 0.6925136046314573,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.03705807687193816,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w2_L0",
+      "keys": [
+        [
+          "w2",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.955503512880562,
+        "rmse": 0.3072304436921596,
+        "cosine": 0.9994324399743703,
+        "trace_nll": 0.6565535829774676,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.0010980552179483364,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9210526315789473
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w2_L1",
+      "keys": [
+        [
+          "w2",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9484777517564403,
+        "rmse": 0.32836828447503585,
+        "cosine": 0.9994936170228663,
+        "trace_nll": 0.6606118353709052,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.005156307611385896,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9393939393939394
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 1.0
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w2_L2",
+      "keys": [
+        [
+          "w2",
+          2
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9508196721311475,
+        "rmse": 0.3576855902193404,
+        "cosine": 0.9992476791508125,
+        "trace_nll": 0.6764377039509436,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.02098217619142446,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9393939393939394
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w2_L3",
+      "keys": [
+        [
+          "w2",
+          3
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9695550351288056,
+        "rmse": 0.4198218038845018,
+        "cosine": 0.9992111680685971,
+        "trace_nll": 0.6689105758662598,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.01345504810674065,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 1.0
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w2_L4",
+      "keys": [
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9203747072599532,
+        "rmse": 0.5248399329887347,
+        "cosine": 0.9989053372843768,
+        "trace_nll": 0.6792891404043537,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.023833612644834537,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8947368421052632
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w3_L0",
+      "keys": [
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9461358313817331,
+        "rmse": 0.44528590749713315,
+        "cosine": 0.9991898886690282,
+        "trace_nll": 0.671097665349066,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.015642137589546738,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w3_L1",
+      "keys": [
+        [
+          "w3",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9180327868852459,
+        "rmse": 0.5277497313015642,
+        "cosine": 0.9987084185215791,
+        "trace_nll": 0.6931264671447103,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.03767093938519103,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9393939393939394
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w3_L2",
+      "keys": [
+        [
+          "w3",
+          2
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9437939110070258,
+        "rmse": 0.4761120791830587,
+        "cosine": 0.9989605134406695,
+        "trace_nll": 0.6773864249743944,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.021930897214875147,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w3_L3",
+      "keys": [
+        [
+          "w3",
+          3
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9250585480093677,
+        "rmse": 0.5830689678837221,
+        "cosine": 0.9986016133956404,
+        "trace_nll": 0.6875097886459265,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.032054260886407254,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "single_w3_L4",
+      "keys": [
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8852459016393442,
+        "rmse": 0.6565179962958214,
+        "cosine": 0.9984077154053285,
+        "trace_nll": 0.7153992409993118,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.05994371323979272,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8611111111111112
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w1_L0",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9039812646370023,
+        "rmse": 1.0368239123011114,
+        "cosine": 0.9958583429041602,
+        "trace_nll": 0.7592075468848489,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.1037520191253298,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 237824,
+        "saved_bytes": 25344,
+        "saved_percent": 9.630350194552529,
+        "sparse_matrices": 6
+      },
+      "pass": true
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w3_L0",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8688524590163934,
+        "rmse": 1.1355212173905143,
+        "cosine": 0.9950631856301843,
+        "trace_nll": 0.7970261992324291,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.14157067147291003,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.7894736842105263
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w3_L2",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          2
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8805620608899297,
+        "rmse": 1.1319530979387016,
+        "cosine": 0.9952583588058217,
+        "trace_nll": 0.7946331464523001,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.13917761869278092,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8484848484848485
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7567567567567568
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w1_L3",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          3
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8688524590163934,
+        "rmse": 1.200899523291489,
+        "cosine": 0.9946325052367638,
+        "trace_nll": 0.7961159577689146,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.14066043000939546,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8421052631578947
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w1_L1",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          1
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8641686182669789,
+        "rmse": 1.1444440050579643,
+        "cosine": 0.9948342594342051,
+        "trace_nll": 0.8026573915277577,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.14720186376823857,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.7894736842105263
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8620689655172413
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w3_L3",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          3
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8501170960187353,
+        "rmse": 1.129383172057021,
+        "cosine": 0.9939384574237446,
+        "trace_nll": 0.8137826482522857,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.15832712049276665,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.7631578947368421
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7352941176470589
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9393939393939394
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8611111111111112
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7352941176470589
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w1_L4",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          4
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8548009367681498,
+        "rmse": 1.1738318136471348,
+        "cosine": 0.9943544479933069,
+        "trace_nll": 0.7976722444977722,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.14221671673825295,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.8863636363636364
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8157894736842105
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8181818181818182
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7027027027027027
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w3_L1",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8688524590163934,
+        "rmse": 1.2116800209502558,
+        "cosine": 0.993916295968896,
+        "trace_nll": 0.8120314838046486,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.1565759560451295,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8181818181818182
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7297297297297297
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w1_L2",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          2
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8501170960187353,
+        "rmse": 1.1707010540689484,
+        "cosine": 0.994782298414132,
+        "trace_nll": 0.8226955436980058,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.16724001593848659,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8157894736842105
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7352941176470589
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8055555555555556
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7567567567567568
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "wanda-refit",
+      "name": "add_w3_L4",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8477751756440282,
+        "rmse": 1.172007856798481,
+        "cosine": 0.9948093843941852,
+        "trace_nll": 0.8098109412204386,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.1543554134609194,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.7894736842105263
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8484848484848485
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "all_ffn",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          1
+        ],
+        [
+          "w1",
+          2
+        ],
+        [
+          "w1",
+          3
+        ],
+        [
+          "w1",
+          4
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          1
+        ],
+        [
+          "w3",
+          2
+        ],
+        [
+          "w3",
+          3
+        ],
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.711943793911007,
+        "rmse": 1.7901814415752981,
+        "cosine": 0.9856971102907043,
+        "trace_nll": 1.1995732768040253,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.5441177490445059,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.7954545454545454
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.7368421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.6176470588235294
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.5757575757575758
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8333333333333334
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.6857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.7027027027027027
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.5945945945945946
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.6896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.6764705882352942
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.7428571428571429
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 199808,
+        "saved_bytes": 63360,
+        "saved_percent": 24.075875486381324,
+        "sparse_matrices": 15
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "w1",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          1
+        ],
+        [
+          "w1",
+          2
+        ],
+        [
+          "w1",
+          3
+        ],
+        [
+          "w1",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8501170960187353,
+        "rmse": 1.1460706240409886,
+        "cosine": 0.9953567922403761,
+        "trace_nll": 0.8012415906829261,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.14578606292340698,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.7954545454545454
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7352941176470589
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7297297297297297
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.7931034482758621
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 242048,
+        "saved_bytes": 21120,
+        "saved_percent": 8.025291828793774,
+        "sparse_matrices": 5
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "w2",
+      "keys": [
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8899297423887588,
+        "rmse": 0.9014580699349571,
+        "cosine": 0.9962293624283094,
+        "trace_nll": 0.7424869684039582,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.08703144064443918,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8947368421052632
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 242048,
+        "saved_bytes": 21120,
+        "saved_percent": 8.025291828793774,
+        "sparse_matrices": 5
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "w3",
+      "keys": [
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          1
+        ],
+        [
+          "w3",
+          2
+        ],
+        [
+          "w3",
+          3
+        ],
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8032786885245902,
+        "rmse": 1.2669486357603446,
+        "cosine": 0.9927683539418963,
+        "trace_nll": 0.8562003021827095,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.2007447744231903,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8421052631578947
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8484848484848485
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.7428571428571429
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.6486486486486487
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.7586206896551724
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.6764705882352942
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 242048,
+        "saved_bytes": 21120,
+        "saved_percent": 8.025291828793774,
+        "sparse_matrices": 5
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "first_two",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w1",
+          1
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8688524590163934,
+        "rmse": 1.1253988241707886,
+        "cosine": 0.994503148055158,
+        "trace_nll": 0.7725635138627646,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.11710798610324548,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8484848484848485
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7058823529411765
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 237824,
+        "saved_bytes": 25344,
+        "saved_percent": 9.630350194552529,
+        "sparse_matrices": 6
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "last_two",
+      "keys": [
+        [
+          "w1",
+          3
+        ],
+        [
+          "w1",
+          4
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          3
+        ],
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8173302107728337,
+        "rmse": 1.1522883740063163,
+        "cosine": 0.9940731782008725,
+        "trace_nll": 0.8613291206112903,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.20587359285177112,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.8636363636363636
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8421052631578947
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7058823529411765
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.7575757575757576
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.7714285714285715
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7352941176470589
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 237824,
+        "saved_bytes": 25344,
+        "saved_percent": 9.630350194552529,
+        "sparse_matrices": 6
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w1_L0",
+      "keys": [
+        [
+          "w1",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9625292740046838,
+        "rmse": 0.44503127169284057,
+        "cosine": 0.9992207212761349,
+        "trace_nll": 0.6729948638278015,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.01753933606828232,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8620689655172413
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 1.0
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w1_L1",
+      "keys": [
+        [
+          "w1",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9391100702576113,
+        "rmse": 0.5047865787037424,
+        "cosine": 0.9990076273492944,
+        "trace_nll": 0.6878966360560025,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.03244110829648328,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9393939393939394
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w1_L2",
+      "keys": [
+        [
+          "w1",
+          2
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9156908665105387,
+        "rmse": 0.4879154554128661,
+        "cosine": 0.9987632784440322,
+        "trace_nll": 0.6996478612702706,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.044192333510751365,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9210526315789473
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w1_L3",
+      "keys": [
+        [
+          "w1",
+          3
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9391100702576113,
+        "rmse": 0.5412316001306138,
+        "cosine": 0.9988550372612119,
+        "trace_nll": 0.67178657364931,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.01633104588979089,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8947368421052632
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w1_L4",
+      "keys": [
+        [
+          "w1",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9180327868852459,
+        "rmse": 0.6104240472902274,
+        "cosine": 0.9985749925079829,
+        "trace_nll": 0.6923344099328775,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.03687888217335839,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.8863636363636364
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w2_L0",
+      "keys": [
+        [
+          "w2",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9648711943793911,
+        "rmse": 0.30454183617590547,
+        "cosine": 0.9994773393750569,
+        "trace_nll": 0.6555713925400259,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.00011586478050678658,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w2_L1",
+      "keys": [
+        [
+          "w2",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9695550351288056,
+        "rmse": 0.33538656822793605,
+        "cosine": 0.9994987849106567,
+        "trace_nll": 0.66169842054625,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.006242892786730926,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 1.0
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9393939393939394
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 1.0
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w2_L2",
+      "keys": [
+        [
+          "w2",
+          2
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9601873536299765,
+        "rmse": 0.37763386988446646,
+        "cosine": 0.9993332726013733,
+        "trace_nll": 0.6813772689027926,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.025921741143273273,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w2_L3",
+      "keys": [
+        [
+          "w2",
+          3
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9695550351288056,
+        "rmse": 0.42558833490809805,
+        "cosine": 0.999228022945808,
+        "trace_nll": 0.6717739227899865,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.016318395030467316,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9393939393939394
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9722222222222222
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 1.0
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w2_L4",
+      "keys": [
+        [
+          "w2",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9344262295081968,
+        "rmse": 0.5198569265070673,
+        "cosine": 0.9989687557736071,
+        "trace_nll": 0.6836525630434623,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.028197035283943205,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w3_L0",
+      "keys": [
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9414519906323185,
+        "rmse": 0.44539337952135694,
+        "cosine": 0.9991635331801103,
+        "trace_nll": 0.6692618365181301,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.013806308758611012,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9210526315789473
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.972972972972973
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8620689655172413
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w3_L1",
+      "keys": [
+        [
+          "w3",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9297423887587822,
+        "rmse": 0.5159153296079129,
+        "cosine": 0.9986216811931097,
+        "trace_nll": 0.6971585943090546,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.04170306654953542,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 1.0
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9473684210526315
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w3_L2",
+      "keys": [
+        [
+          "w3",
+          2
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9414519906323185,
+        "rmse": 0.45865807885325943,
+        "cosine": 0.9989451570559995,
+        "trace_nll": 0.6751772693617587,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.019721741602239502,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9736842105263158
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.9459459459459459
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w3_L3",
+      "keys": [
+        [
+          "w3",
+          3
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9250585480093677,
+        "rmse": 0.5548166249423241,
+        "cosine": 0.9986986628175658,
+        "trace_nll": 0.6892068198292667,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.03375129206974754,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 1.0
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9411764705882353
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9696969696969697
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9655172413793104
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "single_w3_L4",
+      "keys": [
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9110070257611241,
+        "rmse": 0.620928533192079,
+        "cosine": 0.9983022389256616,
+        "trace_nll": 0.7128351691559761,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.057379641396457036,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.9210526315789473
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.9117647058823529
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9393939393939394
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8611111111111112
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.9705882352941176
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 258944,
+        "saved_bytes": 4224,
+        "saved_percent": 1.605058365758755,
+        "sparse_matrices": 1
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w3_L0",
+      "keys": [
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.9086651053864169,
+        "rmse": 0.9803478182450829,
+        "cosine": 0.9962234454908867,
+        "trace_nll": 0.7537085769806882,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.09825304922116891,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9772727272727273
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8947368421052632
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 237824,
+        "saved_bytes": 25344,
+        "saved_percent": 9.630350194552529,
+        "sparse_matrices": 6
+      },
+      "pass": true
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w1_L3",
+      "keys": [
+        [
+          "w1",
+          3
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8711943793911007,
+        "rmse": 1.1371255065801231,
+        "cosine": 0.9949560176939336,
+        "trace_nll": 0.7756743918999758,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.12021886414045672,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8947368421052632
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7058823529411765
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9444444444444444
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w1_L0",
+      "keys": [
+        [
+          "w1",
+          0
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8735362997658079,
+        "rmse": 1.1059839427322447,
+        "cosine": 0.9951761597369593,
+        "trace_nll": 0.7867327070051482,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.13127717924562904,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8157894736842105
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8484848484848485
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8620689655172413
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w3_L2",
+      "keys": [
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          2
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8852459016393442,
+        "rmse": 1.096801276350877,
+        "cosine": 0.9952796414698066,
+        "trace_nll": 0.7778254076824443,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.12236987992292529,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8787878787878788
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w1_L1",
+      "keys": [
+        [
+          "w1",
+          1
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8594847775175644,
+        "rmse": 1.155452370815278,
+        "cosine": 0.9949733982029639,
+        "trace_nll": 0.8151532932610436,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.15969776550152437,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8333333333333334
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7567567567567568
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w3_L3",
+      "keys": [
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          3
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8758782201405152,
+        "rmse": 1.1114328796477213,
+        "cosine": 0.9949032468737345,
+        "trace_nll": 0.7999176335367062,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.144462105777187,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7647058823529411
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8571428571428571
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w1_L4",
+      "keys": [
+        [
+          "w1",
+          4
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8594847775175644,
+        "rmse": 1.1421552093140837,
+        "cosine": 0.994857118405161,
+        "trace_nll": 0.7947349590872507,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.1392794313277316,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9090909090909091
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.7058823529411765
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8181818181818182
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 1.0
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8918918918918919
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7567567567567568
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.7941176470588235
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w3_L1",
+      "keys": [
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          1
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8665105386416861,
+        "rmse": 1.1737728440153752,
+        "cosine": 0.9944668377188703,
+        "trace_nll": 0.8164878615482977,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.16103233378877843,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9545454545454546
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8421052631578947
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8181818181818182
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9714285714285714
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.9166666666666666
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8285714285714286
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7297297297297297
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.8275862068965517
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8823529411764706
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w1_L2",
+      "keys": [
+        [
+          "w1",
+          2
+        ],
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8782201405152225,
+        "rmse": 1.1053926013292918,
+        "cosine": 0.9950102904460699,
+        "trace_nll": 0.7962405954135942,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.14078506765407495,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.8947368421052632
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8529411764705882
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.8181818181818182
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8333333333333334
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8648648648648649
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.8108108108108109
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.9310344827586207
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.9142857142857143
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    },
+    {
+      "method": "hessian-refit",
+      "name": "add_w3_L4",
+      "keys": [
+        [
+          "w2",
+          0
+        ],
+        [
+          "w2",
+          1
+        ],
+        [
+          "w2",
+          2
+        ],
+        [
+          "w2",
+          3
+        ],
+        [
+          "w2",
+          4
+        ],
+        [
+          "w3",
+          0
+        ],
+        [
+          "w3",
+          4
+        ]
+      ],
+      "cal": {
+        "positions": 427,
+        "top1": 0.8594847775175644,
+        "rmse": 1.0975117882266554,
+        "cosine": 0.9947392868972144,
+        "trace_nll": 0.8091445133846545,
+        "fp32_trace_nll": 0.6554555277595192,
+        "nll_delta": 0.1536889856251354,
+        "per_prompt": [
+          {
+            "prompt": "Once upon a time",
+            "positions": 44,
+            "top1": 0.9318181818181818
+          },
+          {
+            "prompt": "A little girl had a dog",
+            "positions": 38,
+            "top1": 0.868421052631579
+          },
+          {
+            "prompt": "One day, a boy went to the park",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "A rabbit lived in a garden",
+            "positions": 33,
+            "top1": 0.7272727272727273
+          },
+          {
+            "prompt": "Lucy found a little red ball",
+            "positions": 35,
+            "top1": 0.9428571428571428
+          },
+          {
+            "prompt": "Two friends went to school",
+            "positions": 36,
+            "top1": 0.8888888888888888
+          },
+          {
+            "prompt": "Ben was afraid of the dark",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          },
+          {
+            "prompt": "The little bird wanted to fly",
+            "positions": 37,
+            "top1": 0.8378378378378378
+          },
+          {
+            "prompt": "Mia helped her mother",
+            "positions": 37,
+            "top1": 0.7837837837837838
+          },
+          {
+            "prompt": "A frog jumped into the water",
+            "positions": 29,
+            "top1": 0.896551724137931
+          },
+          {
+            "prompt": "Sam had a birthday party",
+            "positions": 34,
+            "top1": 0.8235294117647058
+          },
+          {
+            "prompt": "It was raining in the morning",
+            "positions": 35,
+            "top1": 0.8857142857142857
+          }
+        ]
+      },
+      "storage": {
+        "dense_padded_linear_weight_bytes": 263168,
+        "compact_linear_weight_bytes": 233600,
+        "saved_bytes": 29568,
+        "saved_percent": 11.235408560311283,
+        "sparse_matrices": 7
+      },
+      "pass": false
+    }
+  ],
+  "dense_text": [
+    {
+      "prompt": "A little bear lost his hat",
+      "ids": [
+        1,
+        410,
+        447,
+        376,
+        329,
+        295,
+        401,
+        356,
+        345,
+        270,
+        294,
+        426,
+        346,
+        397,
+        355,
+        267,
+        337,
+        335,
+        345,
+        267,
+        422,
+        419,
+        269,
+        352,
+        379,
+        261,
+        420,
+        277,
+        264,
+        265,
+        270,
+        277,
+        372,
+        426,
+        346,
+        394,
+        261,
+        370,
+        268,
+        414,
+        444,
+        335,
+        261,
+        370,
+        268,
+        414,
+        444,
+        426,
+        346
+      ],
+      "text": "A little bear lost his hat. He liked to play with his toys and run around the house. He saw a big box with a big box. He"
+    },
+    {
+      "prompt": "Emma saw a butterfly",
+      "ids": [
+        1,
+        410,
+        459,
+        423,
+        423,
+        412,
+        394,
+        261,
+        398,
+        413,
+        285,
+        431,
+        421,
+        422,
+        426,
+        338,
+        286,
+        399,
+        262,
+        429,
+        295,
+        266,
+        426,
+        338,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419,
+        292,
+        411,
+        426,
+        338,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294
+      ],
+      "text": "Emma saw a butterfly. She was very scared. She wanted to see what was inside. She wanted to see what"
+    },
+    {
+      "prompt": "The puppy was hungry",
+      "ids": [
+        1,
+        291,
+        282,
+        425,
+        339,
+        422,
+        286,
+        270,
+        379,
+        428,
+        420,
+        422,
+        426,
+        346,
+        391,
+        266,
+        267,
+        262,
+        415,
+        327,
+        345,
+        374,
+        419,
+        265,
+        282,
+        425,
+        339,
+        422,
+        426,
+        346,
+        391,
+        266,
+        267,
+        337,
+        335,
+        345,
+        374,
+        419,
+        426,
+        346,
+        391,
+        266,
+        267,
+        337,
+        335,
+        265,
+        282,
+        425,
+        339
+      ],
+      "text": "The puppy was hungry. He wanted to show his friends the puppy. He wanted to play with his friends. He wanted to play with the pupp"
+    },
+    {
+      "prompt": "Jack found a big tree",
+      "ids": [
+        1,
+        410,
+        454,
+        412,
+        340,
+        272,
+        277,
+        264,
+        261,
+        370,
+        259,
+        276,
+        411,
+        426,
+        346,
+        286,
+        399,
+        393,
+        426,
+        346,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419,
+        292,
+        411,
+        426,
+        346,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419,
+        292
+      ],
+      "text": "Jack found a big tree. He was very happy. He wanted to see what was inside. He wanted to see what was insid"
+    },
+    {
+      "prompt": "Lily wanted to make a cake",
+      "ids": [
+        1,
+        317,
+        391,
+        266,
+        267,
+        284,
+        412,
+        354,
+        261,
+        280,
+        412,
+        354,
+        426,
+        338,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419,
+        292,
+        411,
+        426,
+        338,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419,
+        292,
+        411,
+        426,
+        338,
+        391,
+        266,
+        267
+      ],
+      "text": "Lily wanted to make a cake. She wanted to see what was inside. She wanted to see what was inside. She wanted to"
+    },
+    {
+      "prompt": "A little fish swam in the river",
+      "ids": [
+        1,
+        410,
+        447,
+        376,
+        272,
+        293,
+        415,
+        262,
+        424,
+        314,
+        322,
+        265,
+        410,
+        325,
+        330,
+        426,
+        346,
+        397,
+        355,
+        267,
+        262,
+        424,
+        288,
+        322,
+        265,
+        262,
+        411,
+        412,
+        426,
+        346,
+        394,
+        261,
+        370,
+        268,
+        414,
+        444,
+        426,
+        346,
+        391,
+        266,
+        267,
+        262,
+        424,
+        288,
+        322,
+        265,
+        262,
+        433,
+        422
+      ],
+      "text": "A little fish swam in the river. He liked to swim in the sea. He saw a big box. He wanted to swim in the sky"
+    },
+    {
+      "prompt": "The children heard a strange noise",
+      "ids": [
+        1,
+        291,
+        280,
+        415,
+        290,
+        418,
+        276,
+        416,
+        281,
+        295,
+        418,
+        261,
+        349,
+        420,
+        303,
+        428,
+        411,
+        297,
+        414,
+        293,
+        411,
+        426,
+        346,
+        410,
+        293,
+        261,
+        416,
+        428,
+        420,
+        422,
+        269,
+        262,
+        429,
+        295,
+        266,
+        426,
+        346,
+        410,
+        293,
+        261,
+        416,
+        428,
+        420,
+        422,
+        269,
+        262,
+        429,
+        295,
+        266
+      ],
+      "text": "The children heard a strange noise. He is angry and scared. He is angry and scared"
+    },
+    {
+      "prompt": "Grandpa gave her a present",
+      "ids": [
+        1,
+        410,
+        463,
+        420,
+        412,
+        264,
+        427,
+        412,
+        298,
+        412,
+        360,
+        311,
+        261,
+        282,
+        276,
+        419,
+        377,
+        426,
+        338,
+        286,
+        399,
+        344,
+        444,
+        429,
+        275,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419,
+        292,
+        411,
+        426,
+        338,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294
+      ],
+      "text": "Grandpa gave her a present. She was very excited to see what was inside. She wanted to see what"
+    }
+  ],
+  "selected_text": [
+    {
+      "prompt": "A little bear lost his hat",
+      "ids": [
+        1,
+        410,
+        447,
+        376,
+        329,
+        295,
+        401,
+        356,
+        345,
+        270,
+        294,
+        426,
+        346,
+        381,
+        261,
+        370,
+        268,
+        414,
+        444,
+        373,
+        268,
+        414,
+        444,
+        406,
+        269,
+        261,
+        268,
+        414,
+        444,
+        426,
+        346,
+        397,
+        355,
+        267,
+        337,
+        335,
+        345,
+        268,
+        388,
+        426,
+        346,
+        381,
+        261,
+        370,
+        268,
+        414,
+        444,
+        373,
+        268
+      ],
+      "text": "A little bear lost his hat. He had a big box of boxes and a box. He liked to play with his ball. He had a big box of b"
+    },
+    {
+      "prompt": "Emma saw a butterfly",
+      "ids": [
+        1,
+        410,
+        459,
+        423,
+        423,
+        412,
+        394,
+        261,
+        398,
+        413,
+        285,
+        431,
+        421,
+        422,
+        426,
+        338,
+        286,
+        399,
+        262,
+        423,
+        295,
+        413,
+        269,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419,
+        292,
+        411,
+        426,
+        338,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286
+      ],
+      "text": "Emma saw a butterfly. She was very smart and wanted to see what was inside. She wanted to see what was"
+    },
+    {
+      "prompt": "The puppy was hungry",
+      "ids": [
+        1,
+        291,
+        282,
+        425,
+        339,
+        422,
+        286,
+        270,
+        379,
+        428,
+        420,
+        422,
+        269,
+        262,
+        421,
+        292,
+        411,
+        426,
+        346,
+        286,
+        399,
+        393,
+        426,
+        346,
+        381,
+        261,
+        370,
+        268,
+        414,
+        444,
+        373,
+        284,
+        414,
+        411,
+        269,
+        261,
+        262,
+        423,
+        388,
+        268,
+        414,
+        422,
+        395,
+        274,
+        287,
+        426,
+        274,
+        287,
+        286
+      ],
+      "text": "The puppy was hungry and slide. He was very happy. He had a big box of moe and a small boy named Tom. Tom was"
+    },
+    {
+      "prompt": "Jack found a big tree",
+      "ids": [
+        1,
+        410,
+        454,
+        412,
+        340,
+        272,
+        277,
+        264,
+        261,
+        370,
+        259,
+        276,
+        411,
+        426,
+        346,
+        286,
+        399,
+        393,
+        426,
+        346,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        261,
+        370,
+        432,
+        262,
+        415,
+        271,
+        422,
+        268,
+        388,
+        426,
+        346,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419
+      ],
+      "text": "Jack found a big tree. He was very happy. He wanted to see a big, shiny ball. He wanted to see what was ins"
+    },
+    {
+      "prompt": "Lily wanted to make a cake",
+      "ids": [
+        1,
+        317,
+        391,
+        266,
+        267,
+        284,
+        412,
+        354,
+        261,
+        280,
+        412,
+        354,
+        426,
+        338,
+        397,
+        355,
+        267,
+        262,
+        411,
+        411,
+        261,
+        370,
+        268,
+        414,
+        444,
+        426,
+        338,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411,
+        263,
+        415,
+        294,
+        286,
+        322,
+        419,
+        292,
+        411,
+        426,
+        338,
+        391,
+        266,
+        267,
+        262,
+        411,
+        411
+      ],
+      "text": "Lily wanted to make a cake. She liked to see a big box. She wanted to see what was inside. She wanted to see"
+    },
+    {
+      "prompt": "A little fish swam in the river",
+      "ids": [
+        1,
+        410,
+        447,
+        376,
+        272,
+        293,
+        415,
+        262,
+        424,
+        314,
+        322,
+        265,
+        410,
+        325,
+        330,
+        426,
+        346,
+        286,
+        399,
+        262,
+        423,
+        295,
+        413,
+        269,
+        261,
+        419,
+        423,
+        412,
+        290,
+        426,
+        346,
+        397,
+        355,
+        267,
+        262,
+        424,
+        295,
+        261,
+        413,
+        413,
+        413,
+        411,
+        380,
+        373,
+        265,
+        262,
+        415,
+        414,
+        427
+      ],
+      "text": "A little fish swam in the river. He was very smart and asmail. He liked to swar atttead of the shop"
+    },
+    {
+      "prompt": "The children heard a strange noise",
+      "ids": [
+        1,
+        291,
+        280,
+        415,
+        290,
+        418,
+        276,
+        416,
+        281,
+        295,
+        418,
+        261,
+        349,
+        420,
+        303,
+        428,
+        411,
+        297,
+        414,
+        293,
+        411,
+        426,
+        359,
+        413,
+        286,
+        261,
+        370,
+        432,
+        262,
+        415,
+        271,
+        422,
+        268,
+        388,
+        426,
+        291,
+        268,
+        388,
+        286,
+        399,
+        393,
+        426,
+        291,
+        268,
+        388,
+        286,
+        399,
+        393,
+        426
+      ],
+      "text": "The children heard a strange noise. It was a big, shiny ball. The ball was very happy. The ball was very happy."
+    },
+    {
+      "prompt": "Grandpa gave her a present",
+      "ids": [
+        1,
+        410,
+        463,
+        420,
+        412,
+        264,
+        427,
+        412,
+        298,
+        412,
+        360,
+        311,
+        261,
+        282,
+        276,
+        419,
+        377,
+        426,
+        338,
+        286,
+        261,
+        416,
+        334,
+        430,
+        430,
+        265,
+        272,
+        414,
+        341,
+        432,
+        262,
+        415,
+        271,
+        422,
+        282,
+        417,
+        429,
+        413,
+        425,
+        276,
+        419,
+        426,
+        338,
+        286,
+        399,
+        393,
+        426,
+        338,
+        391
+      ],
+      "text": "Grandpa gave her a present. She was an obb the fold, shiny pictures. She was very happy. She want"
+    }
+  ]
+}

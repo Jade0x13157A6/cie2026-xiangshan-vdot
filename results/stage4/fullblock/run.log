@@ -1,0 +1,29 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-real-int8-fullblock/build/vdot-real-int8-fullblock-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+S24-FULLBLOCK VERIFY PASS mode=fullblock samples=32 correct=31 reference=python-int8
+S24-FULLBLOCK VERIFY PASS mode=fusedacc samples=32 correct=31 reference=python-int8
+S24-FULLBLOCK ROUND round=0 warmup fullblock=20697 fusedacc=20672
+S24-FULLBLOCK ROUND round=1 warmup fullblock=16006 fusedacc=17134
+S24-FULLBLOCK ROUND round=2 warmup fullblock=15124 fusedacc=14859
+S24-FULLBLOCK ROUND round=3 measured fullblock=14168 fusedacc=14827
+S24-FULLBLOCK ROUND round=4 measured fullblock=14428 fusedacc=14453
+S24-FULLBLOCK ROUND round=5 measured fullblock=14087 fusedacc=14602
+S24-FULLBLOCK ROUND round=6 measured fullblock=14383 fusedacc=14273
+S24-FULLBLOCK ROUND round=7 measured fullblock=14065 fusedacc=14596
+S24-FULLBLOCK MEDIAN samples=32 rounds=5 warmup=3 fullblock=14168 fusedacc=14596
+S24-FULLBLOCK PROFILE mode=fullblock round=0 layer0=7911 quant=10977 layer1=1759 argmax=3445
+S24-FULLBLOCK PROFILE mode=fullblock round=1 layer0=7777 quant=6293 layer1=1776 argmax=3100
+S24-FULLBLOCK PROFILE mode=fullblock round=2 layer0=7763 quant=4377 layer1=1786 argmax=2307
+S24-FULLBLOCK PROFILE mode=fusedacc round=0 layer0=7744 quant=8177 layer1=1792 argmax=2821
+S24-FULLBLOCK PROFILE mode=fusedacc round=1 layer0=7687 quant=4837 layer1=1774 argmax=2283
+S24-FULLBLOCK PROFILE mode=fusedacc round=2 layer0=7713 quant=3885 layer1=1714 argmax=1952
+S24-FULLBLOCK ALL PASS reference_predictions_match=yes layer0_dots_match=yes hidden_match=yes layer1_dots_match=yes
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 1,028,273, cycleCnt = 668,207, IPC = 1.538854
+[0m[34mSeed=0 Guest cycle spent: 668,227 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 1,030,787ms
+[0m

@@ -1,0 +1,2 @@
+GATE PILOT PASS stage3 cases=24 (held inputs; not pipeline timing)
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage4/final-ppa-matched/gate-pilot/stage3.tb.sv:2174: $finish called at 510000 (1ps)

@@ -1,0 +1,15 @@
+{
+  "model_sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696",
+  "tokens": [
+    1,
+    403
+  ],
+  "python_predictions": [
+    403,
+    407
+  ],
+  "mode0": "denseacc original quant per matrix",
+  "mode1": "denseacc reuse QKV and W1/W3 input quant",
+  "scope": "A/B same dense weights, fixed tokens, validation hash included in measured forward",
+  "profile": true
+}

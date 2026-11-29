@@ -1,0 +1,40 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/xs-env/nexus-am/apps/vdot-stories260k-final-6-r2/build/vdot-stories260k-final-6-r2-riscv64-xs.bin
+FINAL TOKEN round=0 mode=0 pos=0 token=1 pred=403 cycles=404860
+FINAL TOKEN round=0 mode=0 pos=1 token=403 pred=407 cycles=388675
+FINAL TOKEN round=0 mode=0 pos=2 token=407 pred=261 cycles=391120
+FINAL TOKEN round=0 mode=0 pos=3 token=261 pred=378 cycles=394412
+FINAL TOKEN round=0 mode=0 pos=4 token=378 pred=432 cycles=399777
+FINAL TOKEN round=0 mode=0 pos=5 token=432 pred=383 cycles=401629
+FINAL TOTAL round=0 mode=0 positions=6 cycles=2380473
+FINAL TOKEN round=0 mode=1 pos=0 token=1 pred=403 cycles=239226
+FINAL TOKEN round=0 mode=1 pos=1 token=403 pred=407 cycles=239854
+FINAL TOKEN round=0 mode=1 pos=2 token=407 pred=261 cycles=242214
+FINAL TOKEN round=0 mode=1 pos=3 token=261 pred=378 cycles=246553
+FINAL TOKEN round=0 mode=1 pos=4 token=378 pred=432 cycles=251272
+FINAL TOKEN round=0 mode=1 pos=5 token=432 pred=383 cycles=251621
+FINAL TOTAL round=0 mode=1 positions=6 cycles=1470740
+FINAL TOKEN round=1 mode=1 pos=0 token=1 pred=403 cycles=232001
+FINAL TOKEN round=1 mode=1 pos=1 token=403 pred=407 cycles=232335
+FINAL TOKEN round=1 mode=1 pos=2 token=407 pred=261 cycles=237581
+FINAL TOKEN round=1 mode=1 pos=3 token=261 pred=378 cycles=241979
+FINAL TOKEN round=1 mode=1 pos=4 token=378 pred=432 cycles=247104
+FINAL TOKEN round=1 mode=1 pos=5 token=432 pred=383 cycles=249673
+FINAL TOTAL round=1 mode=1 positions=6 cycles=1440673
+FINAL TOKEN round=1 mode=0 pos=0 token=1 pred=403 cycles=375296
+FINAL TOKEN round=1 mode=0 pos=1 token=403 pred=407 cycles=376162
+FINAL TOKEN round=1 mode=0 pos=2 token=407 pred=261 cycles=383070
+FINAL TOKEN round=1 mode=0 pos=3 token=261 pred=378 cycles=387485
+FINAL TOKEN round=1 mode=0 pos=4 token=378 pred=432 cycles=390480
+FINAL TOKEN round=1 mode=0 pos=5 token=432 pred=383 cycles=393248
+FINAL TOTAL round=1 mode=0 positions=6 cycles=2305741
+FINAL MEAN mode=0 rounds=2 positions=6 cycles=2343107
+FINAL MEAN mode=1 rounds=2 positions=6 cycles=1455706
+STORIES FINAL ALL PASS positions=6 modes=2 rounds=2
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 11,054,941, cycleCnt = 7,946,127, IPC = 1.391236
+[0m[34mSeed=0 Guest cycle spent: 7,946,147 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 14,400,936ms
+[0m

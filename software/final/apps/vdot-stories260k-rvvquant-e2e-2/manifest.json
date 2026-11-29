@@ -1,0 +1,14 @@
+{
+  "model_sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696",
+  "tokens": [
+    1,
+    403
+  ],
+  "python_predictions": [
+    403,
+    407
+  ],
+  "mode0": "RVVOut + RVV quantization reuse",
+  "mode1": "DenseACC + RVV quantization reuse",
+  "scope": "two fixed token positions; integer hash included in timing; host uses scalar quant fallback; target checks previous integer hashes; preliminary integration, not final performance benchmark"
+}

@@ -1,0 +1,17 @@
+VIAluFix; Nangate45 typical; pre-layout mapped cell area and constrained STA.
+Global 10-slack includes sequential timing requirements; not pure combinational delay or whole-core Fmax.
+VDOT endpoint slack only when mapped result flops are identified; check endpoint list.
+Power not measured.
+
+Version         Cells      Area/um2     WNS/ns    10-WNS/ns    VDOT slack/ns
+current         39236     50014.650     2.8383       7.1617           6.2457
+hybrid          39326     50260.700     2.2721       7.7279           6.5124
+
+Hybrid area change: +0.492%
+Hybrid global worst slack change: -0.5662 ns
+Hybrid global 10-WNS change: +7.906%
+Hybrid VDOT endpoint slack change: +0.2667 ns
+
+Historical Stage 3 FastSel VIAluFix area: 49354.172 um2 (previous run; verify tool/constraint consistency before claiming overhead).
+Current vs historical area: +1.338%
+Hybrid vs historical area: +1.837%

@@ -1,5 +1,29 @@
 # 2026 CIE 全国 RISC-V 高水平创新及应用大赛——XiangShan VDOT 指令扩展
 
+
+<!-- final-selection-start -->
+## 选拔赛迭代成果
+
+在 Dense VDOT 与 2:4 Sparse VDOT 基础上新增 Dense VDOTACC 和 Sparse VDOTACC，复用八路 INT8 乘法器与分组归约资源，将旧目的寄存器的 INT32 累加值直接并入点积结果。进一步完成寄存器分块、量化复用及标准 RVV 动态量化，在 Stories260K 预训练模型上完成完整 Transformer 前向计算与参考验证。
+
+| 指标 | 实测结果 |
+|---|---:|
+| 完整前向及 Argmax（最终三轮中位数，固定两位置） | **1.94×**，周期减少 48.38% |
+| 真实稠密 FFN 三组 GEMV | 2.87× |
+| 真实稀疏 FFN 三组 GEMV（同剪枝权重，对齐布局） | 4.15× |
+| 合成 GEMV 单形状峰值 | 5.64× |
+| RVV 动态量化（独立内核） | 最高 7.59× |
+| VIAluFix 模块映射面积增量（统一条件） | 1.246% |
+| Dense / Sparse 链式累加任务估算能耗降幅 | 56.11% / 56.48% |
+
+性能对照采用已测试的标准 RVV 内核；最终完整模型两种模式使用统一量化策略。模型部署采用 Dense INT8，稀疏结果为相同剪枝权重上的内核比较，不代表等质量完整模型加速。面积及能耗为布局布线前执行单元级评估，不是整核测量。
+
+- 正式报告：[Stage 1 PDF](submission/pdf/STAGE1_REPORT.pdf) · [Stage 2 PDF](submission/pdf/STAGE2_REPORT.pdf) · [Stage 3 PDF](submission/pdf/STAGE3_REPORT.pdf)
+- 最终源码及复现说明：[software/final/](software/final/README.md) · [完整补丁](patches/final/) · [实验脚本](scripts/final/) · [实验记录](results/stage4/)
+
+以下保留初赛版本的历史数据与复现说明；选拔赛迭代使用上述独立补丁和应用源码。原视频为初赛演示。
+<!-- final-selection-end -->
+
 ## 项目简介
 
 本项目基于 XiangShan 昆明湖 V2，在向量整数执行单元 `VIAluFix` 中实现 **INT8 Dense VDOT 与 2:4 结构化稀疏 VDOT**。两种指令共享 8 个有符号 INT8 乘法器；稀疏运算采用 FastSel 选择逻辑与 CSA 归约网络。项目覆盖指令译码、RTL、NEMU 参考模型、差分测试、应用性能与标准单元综合。

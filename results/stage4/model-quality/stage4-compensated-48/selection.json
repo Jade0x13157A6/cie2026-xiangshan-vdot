@@ -1,0 +1,75 @@
+{
+  "method": "hessian-refit",
+  "sparse_keys": [
+    [
+      "w2",
+      0
+    ],
+    [
+      "w2",
+      1
+    ],
+    [
+      "w2",
+      2
+    ],
+    [
+      "w2",
+      3
+    ],
+    [
+      "w2",
+      4
+    ],
+    [
+      "w3",
+      0
+    ]
+  ],
+  "storage": {
+    "dense_padded_linear_weight_bytes": 263168,
+    "compact_linear_weight_bytes": 237824,
+    "saved_bytes": 25344,
+    "saved_percent": 9.630350194552529,
+    "sparse_matrices": 6
+  },
+  "dense_cal": {
+    "positions": 427,
+    "top1": 0.9882903981264637,
+    "rmse": 0.1192823396452084,
+    "cosine": 0.9999292812572131,
+    "trace_nll": 0.6570476746373922,
+    "fp32_trace_nll": 0.6554555277595192,
+    "nll_delta": 0.0015921468778729985
+  },
+  "selected_cal": {
+    "positions": 427,
+    "top1": 0.9086651053864169,
+    "rmse": 0.9803478182450829,
+    "cosine": 0.9962234454908867,
+    "trace_nll": 0.7537085769806882,
+    "fp32_trace_nll": 0.6554555277595192,
+    "nll_delta": 0.09825304922116891
+  },
+  "dense_test": {
+    "positions": 277,
+    "top1": 0.9963898916967509,
+    "rmse": 0.11364047444886033,
+    "cosine": 0.9999500442372024,
+    "trace_nll": 0.6362784871245213,
+    "fp32_trace_nll": 0.6383017165157902,
+    "nll_delta": -0.0020232293912688134
+  },
+  "selected_test": {
+    "positions": 277,
+    "top1": 0.8231046931407943,
+    "rmse": 1.323124999363714,
+    "cosine": 0.9953231215503002,
+    "trace_nll": 0.9214884687341597,
+    "fp32_trace_nll": 0.6383017165157902,
+    "nll_delta": 0.2831867522183696
+  },
+  "independent_screen_pass": false,
+  "deployment": "dense",
+  "deployment_sparse_keys": []
+}
