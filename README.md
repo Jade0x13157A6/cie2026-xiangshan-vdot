@@ -1,80 +1,100 @@
-# 2026 CIE 全国 RISC-V 高水平创新及应用大赛——XiangShan VDOT 指令扩展
-
-
-<!-- final-selection-start -->
-## 选拔赛迭代成果
-
-在 Dense VDOT 与 2:4 Sparse VDOT 基础上新增 Dense VDOTACC 和 Sparse VDOTACC，复用八路 INT8 乘法器与分组归约资源，将旧目的寄存器的 INT32 累加值直接并入点积结果。进一步完成寄存器分块、量化复用及标准 RVV 动态量化，在 Stories260K 预训练模型上完成完整 Transformer 前向计算与参考验证。
-
-| 指标 | 实测结果 |
-|---|---:|
-| 完整前向及 Argmax（最终三轮中位数，固定两位置） | **1.94×**，周期减少 48.38% |
-| 真实稠密 FFN 三组 GEMV | 2.87× |
-| 真实稀疏 FFN 三组 GEMV（同剪枝权重，对齐布局） | 4.15× |
-| 合成 GEMV 单形状峰值 | 5.64× |
-| RVV 动态量化（独立内核） | 最高 7.59× |
-| VIAluFix 模块映射面积增量（统一条件） | 1.246% |
-| Dense / Sparse 链式累加任务估算能耗降幅 | 56.11% / 56.48% |
-
-性能对照采用已测试的标准 RVV 内核；最终完整模型两种模式使用统一量化策略。模型部署采用 Dense INT8，稀疏结果为相同剪枝权重上的内核比较，不代表等质量完整模型加速。面积及能耗为布局布线前执行单元级评估，不是整核测量。
-
-- 正式报告：[Stage 1 PDF](submission/pdf/STAGE1_REPORT.pdf) · [Stage 2 PDF](submission/pdf/STAGE2_REPORT.pdf) · [Stage 3 PDF](submission/pdf/STAGE3_REPORT.pdf)
-- 最终源码及复现说明：[software/final/](software/final/README.md) · [完整补丁](patches/final/) · [实验脚本](scripts/final/) · [实验记录](results/stage4/)
-
-以下保留初赛版本的历史数据与复现说明；选拔赛迭代使用上述独立补丁和应用源码。原视频为初赛演示。
-<!-- final-selection-end -->
+# XiangShan VDOT：INT8 向量点积与 Transformer 推理加速
 
 ## 项目简介
 
-本项目基于 XiangShan 昆明湖 V2，在向量整数执行单元 `VIAluFix` 中实现 **INT8 Dense VDOT 与 2:4 结构化稀疏 VDOT**。两种指令共享 8 个有符号 INT8 乘法器；稀疏运算采用 FastSel 选择逻辑与 CSA 归约网络。项目覆盖指令译码、RTL、NEMU 参考模型、差分测试、应用性能与标准单元综合。
+本项目基于香山昆明湖 V2，在向量整数执行单元 `VIAluFix` 中实现 INT8 稠密点积、2:4 结构化稀疏点积及融合累加指令，面向边缘端语言模型推理中的矩阵向量乘法（GEMV）。硬件采用共享乘法器、FastSel 激活选择逻辑与 CSA 归约网络，软件结合寄存器分块、稀疏权重布局、量化复用及 RVV 动态量化，实现真实预训练 Transformer 模型的完整前向计算。
 
-## 技术报告
+## 性能概览
 
-[环境与 VADD 验证](docs/STAGE1_REPORT.md) · [VDOT 设计与功能测试](docs/STAGE2_REPORT.md) · [NEMU 协同仿真及性能分析](docs/STAGE3_REPORT.md)
-
-## 指令与硬件实现
-
-| 功能 | 说明 |
-|---|---|
-| Dense VDOT | `vdot.vv` 对 8 对 INT8 元素求点积，输出 32 位结果。 |
-| 2:4 Sparse VDOT | `VDOT_S24_VV` 每组 4 个权重保留 2 个非零值；4 组计算产生两个 32 位部分和。 |
-| 共享计算单元 | 根据操作类型选择激活值，复用乘法器和 CSA 网络，结果经原有流水线写回。 |
-| 软件支持 | NEMU 参考实现、nexus-am 测试以及 PairAcc INT8 MLP 应用。 |
-
-实现涉及 XiangShan、Yunsuan、Rocket Chip、NEMU 和 nexus-am，完整补丁位于 [`patches/s24/`](patches/s24/)。指令格式、数据通路与异常处理见 [`docs/S24.md`](docs/S24.md)。
-
-## 测试与性能
-
-XiangShan + NEMU Difftest 验证了指令执行：Dense 回归 **76/76 PASS**，全零边界测试 **2/2 PASS**。应用采用 2:4 稀疏权重的 **64→32→10 INT8 MLP**，测试 32 个样本：预测结果与 Python INT8 参考模型 **32/32 一致**，分类结果 **31/32 正确**，仿真以 `HIT GOOD TRAP` 结束。
-
-标准 RVV 点积内核为 **13.349 cycles/dot**，自定义 Dense VDOT 为 **9.015 cycles/dot**，测得 **1.480×** 加速（五轮取最小周期数）。详见 [性能分析](docs/STAGE3_REPORT.md)。
-
-| 应用实现 | 32 个样本的周期数（5 轮测量中位数） |
+| 指标 | 实测结果 |
 |---|---:|
-| Specialized | 19,387 |
-| **PairAcc** | **19,308** |
+| **完整 Transformer 前向计算及 Argmax** | **1.94×，周期减少 48.38%** |
+| 真实稠密 FFN GEMV | 2.87× |
+| 真实稀疏 FFN GEMV（紧凑布局） | 3.59× |
+| 真实稀疏 FFN GEMV（对齐布局） | 4.15× |
+| 合成 GEMV 单形状峰值 | 5.64× |
+| RVV 动态量化内核 | 最高 7.59× |
+| VIAluFix 融合累加功能映射面积增量 | 1.246% |
+| Dense / Sparse 链式累加任务估算能耗降幅 | 56.11% / 56.48% |
 
-PairAcc 相比 Specialized 减少约 **0.41%** 周期。两者在同一次测试中比较；该指标不是 LLM 推理吞吐率。应用代码和运行记录见 [`software/VDOT_Real_INT8_PAIRACC/`](software/VDOT_Real_INT8_PAIRACC/) 与 [`results/vdot-s24/real-int8-pairacc/summary.txt`](results/vdot-s24/real-int8-pairacc/summary.txt)。
+GEMV 加速以对应实验中较快的已测试标准 RVV 内核为基准。完整模型使用统一量化策略，以两个固定 Token 位置、三轮交替测试的周期中位数计算加速比。稀疏结果为相同剪枝权重上的内核比较，完整模型采用稠密 INT8。面积及能耗为布局布线前的执行单元级评估。
 
-## 综合与时序
+## 指令与微架构
 
-基于 Chisel 生成的 `VIAluFix`，使用 Yosys/ABC 和 Nangate45 标准单元库完成映射与 STA：
+| 指令 | funct6 | 运算 |
+|---|---|---|
+| Dense VDOT | `111001` | 八对有符号 INT8 元素点积，输出一路 INT32 结果 |
+| Sparse VDOT | `111010` | 2:4 结构化稀疏点积，输出两路 INT32 结果 |
+| Dense VDOTACC | `110010` | 稠密点积与旧目的寄存器低 32 位融合累加 |
+| Sparse VDOTACC | `111011` | 两路稀疏点积与旧目的寄存器对应部分独立融合累加 |
 
-| 配置 | 标准单元数 | 映射面积（μm²） | 最差 Setup Slack（ns） |
+四条指令共享八路 INT8 乘法器及分组归约网络。融合累加采用 32 位模运算，不饱和且无跨通道进位；译码显式处理旧目的寄存器依赖。两条累加指令支持 SEW=8、LMUL=1、VL=8、vstart=0、vm=1，稀疏指令另检查元数据。
+
+硬件实现涉及 XiangShan、Yunsuan 和 Rocket Chip；NEMU 使用独立 C 参考实现。完整补丁见 [patches/final/](patches/final/)，指令定义及数据通路见 [设计报告](docs/STAGE2_REPORT.md)。
+
+## 功能验证
+
+| 验证项目 | 结果 |
+|---|---|
+| 独立 Dense / Sparse RTL | 6,010 组测试向量通过 |
+| 指令 Difftest | Dense 76/76 通过，全零边界测试通过 |
+| 融合累加 | DenseACC 64 组输入；已测试的连续依赖、回绕、寄存器重叠及向量策略组合通过 |
+| 候选累加架构 | 16,384 组算术测试向量通过 |
+| INT8 MLP | 32/32 预测与参考一致，31/32 分类正确 |
+| 真实 FFN | 24 项内核检查通过 |
+| RVV 动态量化 | 48 组输入与标量参考精确一致 |
+| 完整 Transformer | 两位置参考检查及 NEMU Difftest 通过，三轮交替性能测试通过 |
+| 门级网表 | Dense / Sparse 链式累加任务参考检查通过 |
+
+测试范围及原始记录见 [功能验证](docs/STAGE2_REPORT.md)、[性能评估](docs/STAGE3_REPORT.md) 和 [实验记录](results/stage4/)。
+
+## GEMV 与 Transformer 推理
+
+在 64→32→10 INT8 MLP 中，融合累加内核相对 PairAcc 减少 26.00% 的执行周期。GEMV 实现包含标准 RVV Dot、RVV Out 与自定义 DenseACC、Sparse10、Sparse16 内核。Sparse10 使用 10 字节紧凑记录，减少 37.5% 的权重记录空间（保护区另计）；Sparse16 使用 16 字节对齐记录，降低访存及指令开销，但不减少记录字节数。
+
+完整模型采用 Stories260K（5 层 Transformer，模型维度 64，FFN 隐藏维度 172，词表大小 512）。线性层使用逐输出通道 INT8 权重量化、动态激活量化及 INT32 累加，非线性计算保留 FP32。共享输入量化复用将每位置量化调用从 36 次减少至 21 次，并使用标准 RVV 加速动态量化。
+
+### 完整模型性能
+
+| 轮次 | RVV Out 周期 | DenseACC 周期 | 加速比 |
 |---|---:|---:|---:|
-| 禁用稀疏功能 | 38,136 | 48,587.028 | 1.62 |
-| FastSel 优化前 | 38,789 | 49,517.496 | 2.99 |
-| **FastSel** | **38,724** | **49,354.172** | **2.71** |
+| 0 | 608,350 | 301,968 | 2.015× |
+| 1 | 570,560 | 294,537 | 1.937× |
+| 2 | 570,098 | 292,409 | 1.950× |
+| **中位数** | **570,560** | **294,537** | **1.937×** |
 
-稀疏功能相对未启用时的 `VIAluFix` **增加 1.579% 映射面积**；FastSel 相对优化前**减少 0.330% 面积**。STA 使用 10 ns 理想时钟约束；FastSel 的全模块最差 Slack 未优于优化前。上述面积与时序结果为布局布线前的 `VIAluFix` 模块评估。详见 [`docs/S24_PPA.md`](docs/S24_PPA.md)。
+两种模式采用统一软件优化条件，交替执行，每组处理两个固定 Token 位置。计时包含完整前向计算及 Argmax，不包含 Tokenizer、参考校验及日志输出。性能测试关闭 Difftest，另有独立完整模型差分验证：[性能日志](results/stage4/rvvquant-final/run.log) · [Difftest 日志](results/stage4/rvvquant-e2e/run.log)。
+
+### 模型质量
+
+比较幅值剪枝、激活感知剪枝及 Hessian 辅助权重补偿。在独立提示词的 277 个 FP32 参考轨迹位置上，Dense INT8 的 Top-1 一致率为 99.64%，补偿稀疏候选为 82.31%。稀疏候选未达到质量筛选目标，因此完整模型采用 Dense INT8，稀疏指令通过同权重 GEMV 实验独立评估。
+
+## PPA 与架构探索
+
+使用 Yosys/ABC、Nangate45 typical 工艺库与 OpenSTA 比较 Current ACC、Fused CSA、Hybrid Shared、Hybrid Split 四种架构。Hybrid Shared 在独立算术模块中具有较低的时序需求，但集成到完整 VIAluFix 后面积和全局时序需求均有所增加，因此采用 Current ACC。
+
+| 指标 | FastSel（无融合累加） | Current ACC |
+|---|---:|---:|
+| 标准单元数 | 42,752 | 43,198 |
+| 映射面积（μm²） | 52,685.822 | 53,342.044 |
+| 最差 Setup Slack（ns） | 6.2282 | 6.3264 |
+| 10 − Slack（ns） | 3.7718 | 3.6736 |
+| VDOT 相关 Slack（ns） | 7.8870 | 7.0977 |
+
+统一映射条件下，融合累加功能的模块面积增量为 1.246%，全局时序需求下降 2.604%。STA 使用 10 ns 理想时钟约束；VDOT 相关端点集合随新增指令变化，不直接等同于原指令组合延迟变化。
+
+| 模式 | VDOT + VADD（pJ/任务） | VDOTACC（pJ/任务） | 降幅 |
+|---|---:|---:|---:|
+| Dense | 122.04 | 53.57 | 56.11% |
+| Sparse | 132.12 | 57.50 | 56.48% |
+
+能耗根据 128 个相同链式任务、100 MHz 理想时钟、零延迟门级仿真及 VCD 活动标注估算，不包含整核调度、布线寄生及时钟树。
+
+实验记录：[架构筛选](results/stage4/csa-hybrid/summary.txt) · [面积及时序](results/stage4/final-ppa-matched/summary.txt) · [能耗统计](results/stage4/final-ppa-matched/workload-energy-128/summary.txt)。
 
 ## 复现方法
 
-本项目使用 `xs-env`（包含 XiangShan、NEMU 和 nexus-am）及本仓库的补丁和应用源码。构建时使用 Nix 开发环境。下列命令在**已具备对应基础 Git 提交的工作区**中执行；基础提交版本见本节末尾。
-
-### 1. 准备工作区
-
-目录结构如下，`xs-env` 与参赛仓库必须位于同一级目录：
+需要 Linux、Git、启用 flakes 的 Nix 及足够的内存和磁盘空间。工作区结构如下：
 
 ```text
 workspace/
@@ -82,64 +102,54 @@ workspace/
 └── cie2026-jade-vdot/
 ```
 
-参赛仓库可以通过 `git clone https://github.com/Jade0x13157A6/cie2026-xiangshan-vdot.git` 获取。`xs-env` 官方地址为 `https://github.com/OpenXiangShan/xs-env.git`，但还必须具有 [`patches/s24/`](patches/s24/) 中记录的基础提交及已初始化的子模块，不能直接使用未固定版本的上游 `HEAD`。
+使用 [xs-env](https://github.com/OpenXiangShan/xs-env) 管理上游工程，在独立干净的工作区使用 [patches/final/](patches/final/) 记录的基础 Git 提交及对应子模块版本，不直接使用上游最新 HEAD。工具环境见 [环境配置](docs/STAGE1_ENVIRONMENT_AND_VADD.md)。
 
-环境依赖：Git、Nix（启用 flakes）、具备足够内存和磁盘空间的 Linux 主机。开发时的工具版本参见 [`docs/STAGE1_ENVIRONMENT_AND_VADD.md`](docs/STAGE1_ENVIRONMENT_AND_VADD.md)。
-
-### 2. 应用补丁
-
-从上述 `workspace/` 目录执行：
+从 workspace 目录应用完整补丁（无需叠加 `patches/s24/`）：
 
 ```bash
-bash cie2026-jade-vdot/scripts/apply-s24-patches.sh "$(pwd)/xs-env"
+bash cie2026-jade-vdot/scripts/apply-final-patches.sh "$PWD/xs-env"
 ```
 
-脚本检查 `xs-env` 和五个子仓库的基础提交、补丁 SHA256 与适用状态；如果补丁已存在则跳过。如果基础版本不匹配，脚本会报错停止，不应强制应用。
-
-### 3. 构建处理器及 NEMU
+将 [software/final/apps/](software/final/apps/) 中所需应用目录复制到 `xs-env/nexus-am/apps/`，避免覆盖已有的不同版本。随后构建处理器及 NEMU：
 
 ```bash
 cd xs-env
 nix develop -c bash -c 'source ./env.sh && bash ../cie2026-jade-vdot/scripts/build.sh "$PWD"'
 ```
 
-`build.sh` 会配置并编译 NEMU、生成和编译 Kunminghu V2 的 Verilator 仿真器，同时构建 Dense 指令验证程序。处理器构建资源消耗较大。
-
-### 4. 执行 INT8 MLP 测试
-
-继续在 `xs-env/` 目录执行：
+在 Nix 开发环境中，从 workspace 目录执行完整模型性能测试：
 
 ```bash
-export VDOT_WORKSPACE="$(cd .. && pwd)"
-nix develop -c bash ../cie2026-jade-vdot/software/VDOT_Real_INT8_PAIRACC/run.sh
+APP="$PWD/xs-env/nexus-am/apps/vdot-stories260k-rvvquant-final-2-r3"
+make -C "$APP" ARCH=riscv64-xs -j2
+"$PWD/xs-env/XiangShan/build/emu" --no-diff -C 150000000 \
+  -i "$APP/build/vdot-stories260k-rvvquant-final-2-r3-riscv64-xs.bin"
 ```
 
-`run.sh` 编译 PairAcc 应用并在 XiangShan + NEMU 上运行 Difftest，完成 3 次预热和 5 轮性能测量。结果保存在 `results/vdot-s24/real-int8-pairacc/`：
+预期结束标志为 `STORIES RVVQUANT FINAL ALL PASS` 和 `HIT GOOD TRAP`。其他应用及差分验证说明见 [应用复现指南](software/final/README.md)。PPA 实验需准备 Yosys/ABC、OpenSTA、Nangate45 工艺库等工具；大型映射网表和 VCD 需重新生成。
 
-- `run.log` 应包含 `S24-PAIRACC ALL PASS` 与 `HIT GOOD TRAP`；
-- `summary.txt` 给出 Specialized 与 PairAcc 的周期数。
-
-### 源码基线
-
-补丁对应的源码提交记录在 [`patches/s24/*-base.txt`](patches/s24/) 中。构建前需确保 `xs-env` 及其子仓库处于这些提交；本仓库保存对应的修改补丁，不包含完整的上游处理器源码。
-
-## 目录说明
+## 目录结构
 
 | 路径 | 内容 |
 |---|---|
-| [`patches/s24/`](patches/s24/) | 指令及软件补丁、基础版本 |
-| [`docs/S24.md`](docs/S24.md) | 指令定义与 RTL 实现 |
-| [`docs/S24_PPA.md`](docs/S24_PPA.md) | 面积、逻辑综合与 STA |
-| [`software/VDOT_Real_INT8_PAIRACC/`](software/VDOT_Real_INT8_PAIRACC/) | INT8 MLP 应用与测试脚本 |
-| [`results/vdot-s24/`](results/vdot-s24/) | 综合和仿真记录 |
-| [`docs/STAGE1_ENVIRONMENT_AND_VADD.md`](docs/STAGE1_ENVIRONMENT_AND_VADD.md) | 环境与 VADD 验证 |
+| [patches/final/](patches/final/) | 完整硬件及 NEMU 补丁、基础版本和校验和 |
+| [software/final/](software/final/) | 应用源码、模型数据及复现说明 |
+| [scripts/final/](scripts/final/) | 应用生成、模型质量评估与 PPA 脚本 |
+| [results/stage4/](results/stage4/) | 主要实验日志、统计、配置及验证源码 |
+| [results/stage2/](results/stage2/) · [results/stage3/](results/stage3/) | 功能验证与性能评估截图 |
+| [docs/](docs/) | 技术报告 |
+| [experiments/](experiments/) · [patches/s24/](patches/s24/) · [results/vdot-s24/](results/vdot-s24/) | 基础点积、归约结构及对照实验 |
 
-Dense 归约结构的 Balanced Tree、Hybrid CSA、Fused Booth 等对比实验保留在 [`docs/DESIGN.md`](docs/DESIGN.md)、[`docs/RESULTS.md`](docs/RESULTS.md) 和 [`experiments/`](experiments/fused_booth/)。`source/` 与 Dense 实验脚本仅供结构对比参考。
+## 技术文档与演示
 
-参考项目：[XiangShan](https://github.com/OpenXiangShan/XiangShan) · [xs-env](https://github.com/OpenXiangShan/xs-env) · [NEMU](https://github.com/OpenXiangShan/NEMU)
+| 内容 | Markdown | PDF | 视频 |
+|---|---|---|---|
+| 环境配置与 VADD 验证 | [MD](docs/STAGE1_REPORT.md) | [PDF](submission/pdf/STAGE1_REPORT.pdf) | [视频](submission/videos/STAGE1_VIDEO.mp4) |
+| VDOT 指令设计与功能验证 | [MD](docs/STAGE2_REPORT.md) | [PDF](submission/pdf/STAGE2_REPORT.pdf) | [视频](submission/videos/STAGE2_VIDEO.mp4) |
+| 协同仿真、性能与 PPA 评估 | [MD](docs/STAGE3_REPORT.md) | [PDF](submission/pdf/STAGE3_REPORT.pdf) | [视频](submission/videos/STAGE3_VIDEO.mp4) |
 
-## 项目演示视频
+## 参考项目
 
-- [第一阶段：环境部署与验证](submission/videos/STAGE1_VIDEO.mp4)
-- [第二阶段：VDOT 设计与实现](submission/videos/STAGE2_VIDEO.mp4)
-- [第三阶段：协同仿真与性能评估](submission/videos/STAGE3_VIDEO.mp4)
+[XiangShan](https://github.com/OpenXiangShan/XiangShan) · [xs-env](https://github.com/OpenXiangShan/xs-env) · [NEMU](https://github.com/OpenXiangShan/NEMU) · [llama2.c](https://github.com/karpathy/llama2.c) · [Stories260K](https://huggingface.co/karpathy/tinyllamas/tree/main/stories260K)
+
+第三方组件来源及许可见 [THIRD_PARTY.md](software/final/THIRD_PARTY.md)。
