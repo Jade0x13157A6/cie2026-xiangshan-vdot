@@ -1,0 +1,3 @@
+CONTEXT CHECKPOINT length=16 positions=16 segment_cycles=3112009 mean_cycles=194500 segment_gemv=1481353 cumulative_cycles=3112009 python_top1=16 host_hash_matches=16 host_top1=16
+CONTEXT CHECKPOINT length=64 positions=48 segment_cycles=14084672 mean_cycles=293430 segment_gemv=4400866 cumulative_cycles=17196681 python_top1=64 host_hash_matches=64 host_top1=64
+CONTEXT CHECKPOINT length=128 positions=64 segment_cycles=29570422 mean_cycles=462037 segment_gemv=5877063 cumulative_cycles=46767103 python_top1=128 host_hash_matches=128 host_top1=128

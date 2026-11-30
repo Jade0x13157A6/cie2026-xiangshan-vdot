@@ -44,6 +44,7 @@ GEMV 加速以对应实验中较快的已测试标准 RVV 内核为基准。完�
 | 真实 FFN | 24 项内核检查通过 |
 | RVV 动态量化 | 48 组输入与标量参考精确一致 |
 | 完整 Transformer | 两位置参考检查及 NEMU Difftest 通过，三轮交替性能测试通过 |
+| 长上下文连续前向 | 128/128 累计参考一致，实际 148 个位置通过（无 Difftest） |
 | 门级网表 | Dense / Sparse 链式累加任务参考检查通过 |
 
 测试范围及原始记录见 [功能验证](docs/STAGE2_REPORT.md)、[性能评估](docs/STAGE3_REPORT.md) 和 [实验记录](results/stage4/)。
@@ -64,6 +65,12 @@ GEMV 加速以对应实验中较快的已测试标准 RVV 内核为基准。完�
 | **中位数** | **570,560** | **294,537** | **1.937×** |
 
 两种模式采用统一软件优化条件，交替执行，每组处理两个固定 Token 位置。计时包含完整前向计算及 Argmax，不包含 Tokenizer、参考校验及日志输出。性能测试关闭 Difftest，另有独立完整模型差分验证：[性能日志](results/stage4/rvvquant-final/run.log) · [Difftest 日志](results/stage4/rvvquant-e2e/run.log)。
+
+### 长上下文连续前向验证
+
+在 512 Token 容量配置的 Stories260K 模型中，前 128 个连续位置的 Python Top-1、Host Top-1 与 Host Hash 均达到 128/128 一致。实际运行共通过 148 个连续位置，随后主动终止；未完成 512 位置测试。该实验关闭 Difftest，属于 RTL 应用级参考验证，不用于计算新的加速比。
+
+[检查点与统计](results/stage4/stories260k-context-512/summary.md) · [完整原始日志](results/stage4/stories260k-context-512/run.log) · [测试源码](software/final/apps/vdot-stories260k-context-512/)
 
 ### 模型质量
 
