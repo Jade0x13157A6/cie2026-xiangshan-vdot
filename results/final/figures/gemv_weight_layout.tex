@@ -1,0 +1,15 @@
+\documentclass[11pt,tikz,border=2mm]{standalone}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1.65cm,y=1cm,every node/.style={align=center,font=\normalsize},b/.style={draw,minimum width=14.5mm,minimum height=7mm,inner sep=2pt}]
+\foreach \i in {0,...,7}{
+  \pgfmathtruncatemacro{\r}{2*\i}\pgfmathtruncatemacro{\s}{2*\i+1}\pgfmathtruncatemacro{\v}{16+\i}
+  \node[b] (even\i) at (\i,1.55) {$r_{\r}$: 8 B};
+  \node[b] (odd\i) at (\i,.85) {$r_{\s}$: 8 B};
+  \node at (\i,.35) {$v_{\v}$};
+  \draw[-{Stealth[length=1.8mm]},line width=.6pt] (\i,-.65)--(\i,.02);
+}
+\node[draw,minimum width=130mm,minimum height=7mm] at (3.5,-1) {Shared activation: $a[k{:}k+7]$};
+\draw[<->](-.44,2.1)--node[above]{128 contiguous weight bytes}(7.44,2.1);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,46 @@
+% Compile with pdfLaTeX on Overleaf. Standalone vector figure; caption belongs in the report.
+\documentclass[11pt,tikz,border=2mm]{standalone}
+\usetikzlibrary{arrows.meta,positioning}
+\begin{document}
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  every node/.style={font=\normalsize,align=center,text=black},
+  block/.style={draw=black,line width=.65pt,fill=white,minimum height=9.5mm,minimum width=24mm,inner sep=2pt},
+  input/.style={draw=black,line width=.65pt,fill=white,minimum height=7mm,minimum width=24mm,inner sep=2pt},
+  flow/.style={-{Stealth[length=2.1mm,width=1.5mm]},line width=.7pt,black},
+  wire/.style={line width=.7pt,black}
+]
+% Shared activation vector and the two independent weight/accumulator inputs.
+\node[input,minimum width=23mm] (act) at (0,0) {$\mathrm{vs1}[63{:}0]$};
+\node[input] (wlo) at (3.3,2.45) {$\mathrm{vs2}[63{:}0]$};
+\node[input] (whi) at (3.3,-2.45) {$\mathrm{vs2}[127{:}64]$};
+\node[input,minimum width=28mm] (oldlo) at (9.3,2.45) {$\mathrm{vd}_{\mathrm{old}}[31{:}0]$};
+\node[input,minimum width=28mm] (oldhi) at (9.3,-2.45) {$\mathrm{vd}_{\mathrm{old}}[63{:}32]$};
+
+% Upper and lower lanes have separate reductions and 32-bit modular accumulation.
+\node[block] (mlo) at (3.3,1.05) {$8\times\mathrm{INT8}$\\MUL};
+\node[block] (mhi) at (3.3,-1.05) {$8\times\mathrm{INT8}$\\MUL};
+\node[block] (slo) at (6.3,1.05) {CSA\\Reduction};
+\node[block] (shi) at (6.3,-1.05) {CSA\\Reduction};
+\node[block] (alo) at (9.3,1.05) {INT32 ADD\\$\bmod 2^{32}$};
+\node[block] (ahi) at (9.3,-1.05) {INT32 ADD\\$\bmod 2^{32}$};
+\node[block,minimum width=27mm,minimum height=15mm] (out) at (12.65,0) {$\mathrm{vd}[127{:}0]$\\$\{64'\mathrm{b}0,r_1,r_0\}$};
+
+% All lines are black; only connectivity encodes the two computation paths.
+\coordinate (split) at (1.75,0);
+\draw[wire] (act.east) -- (split);
+\draw[flow] (split) |- (mlo.west);
+\draw[flow] (split) |- (mhi.west);
+\fill[black] (split) circle[radius=1.15pt];
+\draw[flow] (wlo.south) -- (mlo.north);
+\draw[flow] (whi.north) -- (mhi.south);
+\draw[flow] (oldlo.south) -- (alo.north);
+\draw[flow] (oldhi.north) -- (ahi.south);
+\draw[flow] (mlo.east) -- (slo.west);
+\draw[flow] (mhi.east) -- (shi.west);
+\draw[flow] (slo.east) -- (alo.west);
+\draw[flow] (shi.east) -- (ahi.west);
+\draw[flow] (alo.east) -- node[above,pos=.42] {$r_0$} (11.0,1.05) |- ([yshift=3mm]out.west);
+\draw[flow] (ahi.east) -- node[below,pos=.42] {$r_1$} (11.0,-1.05) |- ([yshift=-3mm]out.west);
+\end{tikzpicture}
+\end{document}

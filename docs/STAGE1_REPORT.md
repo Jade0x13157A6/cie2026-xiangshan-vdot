@@ -22,7 +22,19 @@ IP 地址是 Hello 程序中的测试标识。仿真启用了 RTL–NEMU Difftes
 
 开发环境通过 `xs-env` 和 Nix 统一管理，构建 XiangShan Verilator 仿真器、NEMU 参考模型及 `nexus-am` 测试程序。测试程序在 RTL–NEMU Difftest 模式下运行；VADD 同时采集执行单元全波形，用于分析操作数、控制信号和计算结果。
 
-开发环境配置见 [工具与系统记录](../results/environment.txt)，测试过程分别记录在 [Hello XiangShan](../results/stage1/hello-xiangshan.log) 和 [VADD](../results/vadd-wave-full.log) 日志中。编译及运行命令见根目录 [README](../README.md#复现方法)。
+开发环境配置见 [工具与系统记录](../results/environment.txt)，测试过程分别记录在 [Hello XiangShan](../results/stage1/hello-xiangshan.log) 和 [VADD](../results/vadd-wave-full.log) 日志中。基础环境与测试命令见 [环境与 VADD 记录](STAGE1_ENVIRONMENT_AND_VADD.md)。后续点积验证沿用相同的处理器配置与差分方法，按硬件版本分别保存模拟器和参考模型。
+
+### 从基础环境到部署快照
+
+部署采用 `KunminghuV2Config`、VLEN=128。主仓基准为 `c9ea86b`，实际环境由[依赖版本锁](../experiments/finals/round5/dependencies.json)、补丁和镜像共同确定。公开上游源树依次应用基础点积、四指令扩展和精确异常修复，得到八乘版本。再同步更新 Rocket Chip、YunSuan、XiangShan 和 NEMU，得到五指令双八版本。
+
+| 核对对象 | 验证方法与证据 |
+|---|---|
+| 源码 | 从本地 Git 对象独立导出公开祖先版本，八乘与双八分别应用 11、15 份补丁，各核对 20 个相关文件，见[应用记录](../experiments/finals/round5/evidence/public.log) |
+| 应用程序 | `ARCH=riscv64-xs` 下分别固定 AM 运行库与应用编译参数，9 份 RAM 镜像逐字节一致。带调试路径的 ELF 单独记录，见[重建日志](../experiments/finals/round5/evidence/rebuild.log) |
+| 整核运行 | 双八模拟器在原 SimTop FIR 中增量替换 6 个 DecodeUnit、2 个 VIAluFix 和 1 个 CSR，搭配五指令 NEMU，保留 CSR 差分比较，见[冻结说明](../experiments/finals/round5/README.md) |
+
+源码与镜像的复现范围分别限于补丁应用和软件构建。第三阶段的计时与自主生成使用已验证的增量整核快照，具体入口见 [README](../README.md#复现方法)。
 
 ## 1.3 VADD.VV 指令在香山中的执行过程
 
@@ -53,3 +65,5 @@ vsetivli / vle8.v    →   vadd.vv 译码   →   向量整数执行单元 VIAlu
 ![VADD 执行单元输入与输出](../results/waveforms/vadd_execution.png)
 
 测试程序：[vadd_wave.c](../source/nexus-am/apps/vadd-wave-jade/vadd_wave.c)；运行日志：[功能验证](../results/vadd-wave-verification.log)与[全波形模式](../results/vadd-wave-full.log)。
+
+从 VADD 波形可确定两个向量源进入执行单元及结果写回的位置。第二阶段沿用这些观察点，将逐字节相加扩展到跨元素归约。融合累加还需读取旧目的寄存器，因此另以连续依赖、源目的重叠和异常时目的寄存器保持测试验证写回行为，见[指令设计与验证](STAGE2_REPORT.md#26-融合累加微架构与工程集成)。

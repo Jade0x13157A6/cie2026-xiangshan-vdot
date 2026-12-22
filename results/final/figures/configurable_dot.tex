@@ -1,0 +1,19 @@
+\documentclass[11pt,tikz,border=2mm]{standalone}
+\usetikzlibrary{arrows.meta,positioning}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={align=center,font=\normalsize}, b/.style={draw,minimum height=11mm,minimum width=25mm,inner sep=3pt}, a/.style={-{Stealth[length=2mm]},line width=.7pt}]
+\node[b] (lo) at (0,1.15) {$X[63{:}0]$\\$W[63{:}0]$};
+\node[b] (hi) at (0,-1.15) {B: $X[127{:}64]$\\C: $X[63{:}0]$\\$W[127{:}64]$};
+\node[b] (ml) at (3.15,1.15) {$8\times\mathrm{INT8}$\\MUL};
+\node[b] (mh) at (3.15,-1.15) {$8\times\mathrm{INT8}$\\MUL};
+\node[b] (sl) at (6.05,1.15) {CSA\\$L$};
+\node[b] (sh) at (6.05,-1.15) {CSA\\$H$};
+\node[b,minimum width=38mm,minimum height=19mm] (sel) at (9.55,0) {A: $L$\\B: $L+H$\\C: $L+\mathrm{old}_0$\\\phantom{A: }$H+\mathrm{old}_1$};
+\node[b,minimum width=23mm] (out) at (13.05,0) {128-bit\\output};
+\draw[a] (lo)--(ml);\draw[a] (hi)--(mh);\draw[a] (ml)--(sl);\draw[a] (mh)--(sh);
+\draw[a] (sl.east)--++(.25,0)|-([yshift=4mm]sel.west);
+\draw[a] (sh.east)--++(.25,0)|-([yshift=-4mm]sel.west);
+\draw[a] (sel)--(out);
+\node[font=\small] at (6.5,-2.5) {A: DOT8\quad B: DOT16\quad C: Dual DOT8 + ACC};
+\end{tikzpicture}
+\end{document}

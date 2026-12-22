@@ -1,0 +1,20 @@
+\documentclass[11pt,tikz,border=2mm]{standalone}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={align=center,font=\normalsize}, b/.style={draw,minimum height=10mm,inner sep=4pt}, a/.style={-{Stealth[length=2mm]},line width=.7pt}]
+\node[b] (x) at (0,1.05) {$X_{\mathrm{lo}}$: unsigned\\$X_{\mathrm{hi}}$: signed};
+\node[b] (w) at (0,-1.05) {Beat 0: $W_{\mathrm{lo}}$ (unsigned)\\Beat 1: $W_{\mathrm{hi}}$ (signed)};
+\node[b,minimum width=30mm,minimum height=16mm] (mul) at (4.45,0) {Shared MUL\\and CSA\\bank sums $L,H$};
+\node[b] (comb) at (7.5,0) {$L+(H\ll8)$};
+\node[b] (p0) at (10.05,1.05) {$P_0$};
+\node[b] (p1) at (10.05,-1.05) {$P_1$};
+\node[b,minimum height=15mm] (out) at (13.05,0) {$P_0+(P_1\ll8)+b$\\$\bmod 2^{64}$};
+\draw[a] (x.east)--++(.25,0)|-([yshift=3mm]mul.west);
+\draw[a] (w.east)--++(.25,0)|-([yshift=-3mm]mul.west);
+\draw[a] (mul)--(comb);
+\draw[a] (comb.east)--++(.25,0)|-(p0.west);
+\draw[a] (comb.east)--++(.25,0)|-(p1.west);
+\draw[a] (p0.east)--++(.25,0)|-([yshift=3mm]out.west);
+\draw[a] (p1.east)--++(.25,0)|-([yshift=-3mm]out.west);
+\end{tikzpicture}
+\end{document}
