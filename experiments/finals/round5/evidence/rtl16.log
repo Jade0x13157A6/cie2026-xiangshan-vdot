@@ -1,0 +1,28 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using seed = 0
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv16/zero.bin
+The reference model is /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+mode=9 pos=0 token=403 cycles=93364 ins=41507
+mode=9 pos=1 token=407 cycles=73750 ins=43440
+mode=9 pos=2 token=261 cycles=74130 ins=43734
+mode=9 pos=3 token=378 cycles=74802 ins=44259
+mode=9 pos=4 token=432 cycles=75786 ins=44728
+mode=9 pos=5 token=383 cycles=76895 ins=45099
+mode=9 pos=6 token=286 cycles=77665 ins=45435
+mode=9 pos=7 token=261 cycles=78273 ins=45834
+mode=9 pos=8 token=376 cycles=87376 ins=53019
+mode=9 pos=9 token=298 cycles=87308 ins=53209
+mode=9 pos=10 token=315 cycles=87920 ins=53483
+mode=9 pos=11 token=421 cycles=88102 ins=53834
+mode=9 pos=12 token=395 cycles=88290 ins=54073
+mode=9 pos=13 token=317 cycles=88308 ins=54263
+mode=9 pos=14 token=426 cycles=88643 ins=54621
+mode=9 pos=15 token=338 cycles=85905 ins=54364
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 934690, cycleCnt = 1456733, IPC = 0.641634
+[0m[34mSeed=0 Guest cycle spent: 1456753 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 4972715ms
+[0m

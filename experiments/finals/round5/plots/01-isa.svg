@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="530" viewBox="0 0 1120 530"><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="28" fill="#15314A" font-weight="bold">01    Five vector operations</text>
+<text x="32" y="79" text-anchor="start" font-size="16" fill="#275DAB" font-weight="normal">OPIVV  •  vm = 1  •  SEW 8  •  LMUL 1  •  signed INT8 operands  •  128-bit vd</text>
+<rect x="32" y="112" width="240" height="46" rx="5" fill="#15314A"/>
+<text x="152.0" y="140.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">Instruction</text>
+<rect x="277" y="112" width="206" height="46" rx="5" fill="#15314A"/>
+<text x="380.0" y="140.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">Match</text>
+<rect x="488" y="112" width="179" height="46" rx="5" fill="#15314A"/>
+<text x="577.5" y="140.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">Products</text>
+<rect x="672" y="112" width="193" height="46" rx="5" fill="#15314A"/>
+<text x="768.5" y="140.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">old vd</text>
+<rect x="870" y="112" width="215" height="46" rx="5" fill="#15314A"/>
+<text x="977.5" y="140.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">Result</text>
+<rect x="32" y="163" width="240" height="46" rx="5" fill="#E9F0F6"/>
+<text x="152.0" y="191.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">VDOT</text>
+<rect x="277" y="163" width="206" height="46" rx="5" fill="#E9F0F6"/>
+<text x="380.0" y="191.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">E6000057</text>
+<rect x="488" y="163" width="179" height="46" rx="5" fill="#E9F0F6"/>
+<text x="577.5" y="191.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">8</text>
+<rect x="672" y="163" width="193" height="46" rx="5" fill="#E9F0F6"/>
+<text x="768.5" y="191.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">—</text>
+<rect x="870" y="163" width="215" height="46" rx="5" fill="#E9F0F6"/>
+<text x="977.5" y="191.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">1 × INT32</text>
+<rect x="32" y="214" width="240" height="46" rx="5" fill="#E9F0F6"/>
+<text x="152.0" y="242.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">VDOT.S24</text>
+<rect x="277" y="214" width="206" height="46" rx="5" fill="#E9F0F6"/>
+<text x="380.0" y="242.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">EA000057</text>
+<rect x="488" y="214" width="179" height="46" rx="5" fill="#E9F0F6"/>
+<text x="577.5" y="242.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">2 × 4</text>
+<rect x="672" y="214" width="193" height="46" rx="5" fill="#E9F0F6"/>
+<text x="768.5" y="242.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">—</text>
+<rect x="870" y="214" width="215" height="46" rx="5" fill="#E9F0F6"/>
+<text x="977.5" y="242.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">2 × INT32</text>
+<rect x="32" y="265" width="240" height="46" rx="5" fill="#E9F0F6"/>
+<text x="152.0" y="293.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">VDOTACC</text>
+<rect x="277" y="265" width="206" height="46" rx="5" fill="#E9F0F6"/>
+<text x="380.0" y="293.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">CA000057</text>
+<rect x="488" y="265" width="179" height="46" rx="5" fill="#E9F0F6"/>
+<text x="577.5" y="293.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">8</text>
+<rect x="672" y="265" width="193" height="46" rx="5" fill="#E9F0F6"/>
+<text x="768.5" y="293.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">word 0</text>
+<rect x="870" y="265" width="215" height="46" rx="5" fill="#E9F0F6"/>
+<text x="977.5" y="293.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">1 × INT32</text>
+<rect x="32" y="316" width="240" height="46" rx="5" fill="#E9F0F6"/>
+<text x="152.0" y="344.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">VDOT.S24.ACC</text>
+<rect x="277" y="316" width="206" height="46" rx="5" fill="#E9F0F6"/>
+<text x="380.0" y="344.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">EE000057</text>
+<rect x="488" y="316" width="179" height="46" rx="5" fill="#E9F0F6"/>
+<text x="577.5" y="344.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">2 × 4</text>
+<rect x="672" y="316" width="193" height="46" rx="5" fill="#E9F0F6"/>
+<text x="768.5" y="344.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">words 0,1</text>
+<rect x="870" y="316" width="215" height="46" rx="5" fill="#E9F0F6"/>
+<text x="977.5" y="344.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">2 × INT32</text>
+<rect x="32" y="367" width="240" height="46" rx="5" fill="#00776D"/>
+<text x="152.0" y="395.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">VDOT2ACC</text>
+<rect x="277" y="367" width="206" height="46" rx="5" fill="#00776D"/>
+<text x="380.0" y="395.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">CE000057</text>
+<rect x="488" y="367" width="179" height="46" rx="5" fill="#00776D"/>
+<text x="577.5" y="395.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">2 × 8</text>
+<rect x="672" y="367" width="193" height="46" rx="5" fill="#00776D"/>
+<text x="768.5" y="395.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">words 0,1</text>
+<rect x="870" y="367" width="215" height="46" rx="5" fill="#00776D"/>
+<text x="977.5" y="395.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">2 × INT32</text>
+<text x="32" y="461" text-anchor="start" font-size="17" fill="#15314A" font-weight="normal">Mask FE00707F.  VDOT keeps vd for vstart ≥ vl.  Other forms require VL 8 and vstart 0.</text>
+<text x="32" y="493" text-anchor="start" font-size="17" fill="#15314A" font-weight="normal">Active results clear unused upper bits.  S24 consumes four 2-of-4 masks in vs2[79:64].</text>
+</g></svg>

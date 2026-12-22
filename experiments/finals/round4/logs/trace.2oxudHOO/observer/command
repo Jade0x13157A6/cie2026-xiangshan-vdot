@@ -1,0 +1,1 @@
+cd /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals && nice -n 10 bash round4/trace.sh

@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="998" viewBox="0 0 1120 998"><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="28" fill="#15314A" font-weight="bold">11    Evidence by instruction</text>
+<text x="32" y="79" text-anchor="start" font-size="16" fill="#275DAB" font-weight="normal">P   passed in cited scope      N   standalone NEMU only      U   unverified here      —   not applicable</text>
+<text x="416" y="126" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">Dense</text>
+<text x="562" y="126" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">Sparse</text>
+<text x="708" y="126" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">DenseACC</text>
+<text x="854" y="126" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">SparseACC</text>
+<text x="1000" y="126" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">VDOT2ACC</text>
+<text x="32" y="161" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Signed INT8</text>
+<rect x="347" y="140" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="160.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="140" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="160.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="140" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="160.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="140" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="160.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="140" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="160.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="198" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Accumulator wrap</text>
+<rect x="347" y="177" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="416.0" y="197.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="493" y="177" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="562.0" y="197.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="639" y="177" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="708.0" y="197.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="785" y="177" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="854.0" y="197.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="931" y="177" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="1000.0" y="197.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<text x="32" y="235" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Two independent outputs</text>
+<rect x="347" y="214" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="416.0" y="234.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="493" y="214" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="234.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="214" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="708.0" y="234.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="785" y="214" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="234.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="214" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="234.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="272" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Zero VL, illegal form</text>
+<rect x="347" y="251" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="271.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="251" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="271.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="251" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="271.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="251" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="271.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="251" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="271.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="309" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Dense VL=0 legal keep</text>
+<rect x="347" y="288" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="416.0" y="308.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="493" y="288" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="562.0" y="308.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="639" y="288" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="708.0" y="308.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="785" y="288" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="854.0" y="308.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="931" y="288" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="1000.0" y="308.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<text x="32" y="346" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">SEW, LMUL</text>
+<rect x="347" y="325" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="345.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="325" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="345.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="325" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="345.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="325" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="345.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="325" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="345.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="383" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">VL / vstart traps</text>
+<rect x="347" y="362" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="416.0" y="382.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="493" y="362" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="382.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="362" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="382.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="362" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="382.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="362" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="382.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="420" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Bad mask vm=0</text>
+<rect x="347" y="399" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="419.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="399" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="419.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="399" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="419.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="399" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="419.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="399" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="419.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="457" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Tail clear, active write</text>
+<rect x="347" y="436" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="456.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="436" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="456.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="436" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="456.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="436" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="456.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="436" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="456.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="494" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Both ta/ma and tu/mu</text>
+<rect x="347" y="473" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="416.0" y="493.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="493" y="473" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="562.0" y="493.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="639" y="473" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="708.0" y="493.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="785" y="473" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="854.0" y="493.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="931" y="473" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="1000.0" y="493.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<text x="32" y="531" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Bad 2:4 metadata</text>
+<rect x="347" y="510" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="416.0" y="530.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="493" y="510" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="530.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="510" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="708.0" y="530.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="785" y="510" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="530.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="510" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="1000.0" y="530.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<text x="32" y="568" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">All masks, NEMU only</text>
+<rect x="347" y="547" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="416.0" y="567.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="493" y="547" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="562.0" y="567.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="639" y="547" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="708.0" y="567.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<rect x="785" y="547" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="854.0" y="567.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<rect x="931" y="547" width="138" height="31" rx="5" fill="#E9F0F6"/>
+<text x="1000.0" y="567.45" text-anchor="middle" font-size="15" fill="#15314A" font-weight="bold">—</text>
+<text x="32" y="605" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Register aliases</text>
+<rect x="347" y="584" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="604.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="584" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="604.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="584" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="604.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="584" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="604.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="584" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="604.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="642" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">RAW / back to back</text>
+<rect x="347" y="621" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="641.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="621" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="641.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="621" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="641.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="621" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="641.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="621" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="641.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="679" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">mcause/mepc/mtval</text>
+<rect x="347" y="658" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="678.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="658" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="678.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="658" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="678.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="658" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="678.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="658" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="678.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="716" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">CSR and vd on trap</text>
+<rect x="347" y="695" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="715.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="695" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="715.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="695" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="715.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="695" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="715.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="695" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="715.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="753" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Branch mode switch</text>
+<rect x="347" y="732" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="752.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="732" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="752.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="732" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="752.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="732" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="752.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="732" width="138" height="31" rx="5" fill="#275DAB"/>
+<text x="1000.0" y="752.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">N</text>
+<text x="32" y="790" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Measured mispredict count</text>
+<rect x="347" y="769" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="416.0" y="789.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="493" y="769" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="562.0" y="789.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="639" y="769" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="708.0" y="789.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="785" y="769" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="854.0" y="789.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="931" y="769" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="1000.0" y="789.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<text x="32" y="827" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Standard RVV mix</text>
+<rect x="347" y="806" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="416.0" y="826.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="493" y="806" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="562.0" y="826.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="639" y="806" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="826.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="806" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="826.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="806" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="826.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="864" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Real GEMV on final DUT</text>
+<rect x="347" y="843" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="416.0" y="863.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="493" y="843" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="562.0" y="863.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="639" y="843" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="863.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="843" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="854.0" y="863.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="931" y="843" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="863.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="901" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">Full model on final DUT</text>
+<rect x="347" y="880" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="416.0" y="900.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="493" y="880" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="562.0" y="900.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="639" y="880" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="708.0" y="900.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<rect x="785" y="880" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="854.0" y="900.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="931" y="880" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="900.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+<text x="32" y="938" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">16-token feedback + KV</text>
+<rect x="347" y="917" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="416.0" y="937.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="493" y="917" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="562.0" y="937.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="639" y="917" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="708.0" y="937.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="785" y="917" width="138" height="31" rx="5" fill="#B14526"/>
+<text x="854.0" y="937.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">U</text>
+<rect x="931" y="917" width="138" height="31" rx="5" fill="#00776D"/>
+<text x="1000.0" y="937.45" text-anchor="middle" font-size="15" fill="white" font-weight="bold">P</text>
+</g></svg>

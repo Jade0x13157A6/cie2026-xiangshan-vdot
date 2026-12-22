@@ -1,0 +1,25 @@
+{"time": "2026-12-20T20:04:53+01:00", "event": "preflight", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7007, "temp": 94.0}
+{"time": "2026-12-20T20:04:53+01:00", "event": "deferred", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7007, "temp": 94.0}
+{"time": "2026-12-20T20:04:56+01:00", "event": "started", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 6964, "temp": 68.0, "pid": 199060}
+{"time": "2026-12-20T20:04:56+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 6964, "temp": 68.0}
+{"time": "2026-12-20T20:05:42+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7067, "temp": 84.0}
+{"time": "2026-12-20T20:06:23+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7067, "temp": 94.0}
+{"time": "2026-12-20T20:06:30+01:00", "event": "waiting", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7059, "temp": 88.0}
+{"time": "2026-12-20T20:07:15+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7060, "temp": 66.0}
+{"time": "2026-12-20T20:07:23+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7058, "temp": 95.0}
+{"time": "2026-12-20T20:08:01+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7064, "temp": 86.0}
+{"time": "2026-12-20T20:08:13+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7057, "temp": 94.0}
+{"time": "2026-12-20T20:08:48+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7039, "temp": 88.0}
+{"time": "2026-12-20T20:08:53+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7041, "temp": 94.0}
+{"time": "2026-12-20T20:09:23+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7038, "temp": 95.0}
+{"time": "2026-12-20T20:09:33+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7047, "temp": 84.0}
+{"time": "2026-12-20T20:10:19+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7046, "temp": 87.0}
+{"time": "2026-12-20T20:10:46+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 6987, "temp": 94.0}
+{"time": "2026-12-20T20:11:05+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7066, "temp": 84.0}
+{"time": "2026-12-20T20:11:43+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7059, "temp": 94.0}
+{"time": "2026-12-20T20:11:50+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7049, "temp": 94.0}
+{"time": "2026-12-20T20:11:55+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7048, "temp": 82.0}
+{"time": "2026-12-20T20:12:13+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7057, "temp": 95.0}
+{"time": "2026-12-20T20:12:40+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7062, "temp": 67.0}
+{"time": "2026-12-20T20:12:53+01:00", "event": "pause", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7056, "temp": 92.0}
+{"time": "2026-12-20T20:13:23+01:00", "event": "exit", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7076, "temp": 71.0, "code": 0}

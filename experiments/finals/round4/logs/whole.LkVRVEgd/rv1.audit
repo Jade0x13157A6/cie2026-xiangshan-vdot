@@ -1,0 +1,4 @@
+rv1 b07cd5ac7a8c1fb3ca753dd92f64974e26d02f2ec8be04b62665ba7a3b54165a 0x80001b7c 0x80001de2
+position 0 {"gemv": 63840, "steps": 79605, "vload": 2278, "vset": 666, "vstore": 222}
+position 1 {"gemv": 63840, "pair": 20, "steps": 84505, "vload": 2278, "vset": 666, "vstore": 222}
+PASS all logits, KV, greedy sequence [403, 407]

@@ -1,0 +1,6 @@
+old e3bd96c4d74907cd01d364faa086698fadbea478b812e2c318c9b495e3672468 0x80000ee0 0x8000116a
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round3/replay.py", line 28, in <module>
+    assert state[82]==0x80000000,hex(state[82])
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0x10000000

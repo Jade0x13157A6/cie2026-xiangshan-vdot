@@ -1,0 +1,6 @@
+2026-12-20T20:35:41+01:00 python3 -B round4/replay.py round4/logs/freeze.ktOOGuGh/perf2 swg
+2026-12-20T20:35:42+01:00 python3 -B round4/replay.py round4/logs/freeze.ktOOGuGh/perf2 old
+2026-12-20T20:35:43+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/controls.HhoniIDX/01-swg
+2026-12-20T20:48:38+01:00 01-swg cycles, minstret 249221 229739
+2026-12-20T20:48:38+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/controls.HhoniIDX/02-old
+2026-12-20T21:02:35+01:00 02-old cycles, minstret 269957 311979

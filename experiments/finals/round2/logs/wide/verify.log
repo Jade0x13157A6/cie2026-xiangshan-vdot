@@ -1,0 +1,5 @@
+CSA HYBRID ALL PASS count=      16384 seed=20261220 invalid flag only
+- tb.sv:24: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.051 devel
+- Verilator: $finish at 16ns; walltime 0.132 s; speed 124.347 ns/s
+- Verilator: cpu 0.132 s on 1 threads; allocated 7 MB

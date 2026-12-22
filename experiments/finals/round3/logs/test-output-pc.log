@@ -1,0 +1,3 @@
+pipe16 1bf7474065ec4a57c1d36144e0b197d0d5953d9d8504a981fa618b241ec49402 0x80000ee0 0x8000116a
+pos 0 AM_steps 57668 {'rms.constprop.0': 11, 'vset': 1297, 'vload': 5633, 'vstore': 2455, 'pipe16': 222, 'dot': 16448, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 63748 {'rms.constprop.0': 11, 'vset': 1417, 'vload': 6073, 'vstore': 2575, 'pipe16': 222, 'dot': 16448, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}

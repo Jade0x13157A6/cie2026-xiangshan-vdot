@@ -1,0 +1,21 @@
+/home/jade/work/xiangshan-vdot/r2run.OlgXa1jk
+/home/jade/work/xiangshan-vdot/xs-env/XiangShan/build/emu round2/forward.py mixed 2
+d0ccab2df82337b60ae918dcb55baf86a0c7403c760e705771b126d451da0aff  /home/jade/work/xiangshan-vdot/xs-env/XiangShan/build/emu
+148d5aade556b6d5441ec38a8d3b04534fa721bb364015de4890b647b8227bae  /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+3e9fea99c4f6a933fe9123946e8e32a04b14eea0f72f7f5c7f4a4e9f77d57495  build/pilot-riscv64-xs.bin
+emu compiled at Jan  1 1980, 00:00:00
+Using seed = 0
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is build/pilot-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+mode=0 pos=0 token=403 cycles=299470 ins=154312
+mode=0 pos=1 token=407 cycles=260458 ins=160359
+mode=1 pos=0 token=403 cycles=146646 ins=181952
+mode=1 pos=1 token=407 cycles=158475 ins=188019
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 713290, cycleCnt = 899516, IPC = 0.792971
+[0m[34mSeed=0 Guest cycle spent: 899536 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 6092109ms
+[0m

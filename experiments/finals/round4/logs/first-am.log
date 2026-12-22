@@ -1,0 +1,7 @@
+adapt 524e020cdd147906f073bbb5bd2a57553479f24756620adee5f2777eac55459f 0x8000145a 0x800016c0
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/replay.py", line 10, in <module>
+    exec(src[:src.index('mode=sys.argv')]+src[src.index("ref=Path("):src.index("if mode=='swg':images")]+src[src.index('dis=subprocess'):src.index('start=None')])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 20, in <module>
+NameError: name 'ws' is not defined

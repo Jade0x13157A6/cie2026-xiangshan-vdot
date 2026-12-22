@@ -1,0 +1,4 @@
+loop d2505bc69e3495707094c140583eb793f62f1dfb580e39e6ee77ee6839149061 0x80001f66 0x80002196
+position 0 {"dot": 16448, "gemv": 33386, "steps": 47298, "vload": 4334, "vset": 666, "vstore": 222}
+position 1 {"dot": 16448, "gemv": 33386, "steps": 49203, "vload": 4334, "vset": 666, "vstore": 222}
+PASS all logits, KV, greedy sequence [403, 407]

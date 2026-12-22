@@ -1,0 +1,30 @@
+c9ea86b0604b302fc23fd098736c9d8732d1e6cb
+2026-12-22T20:32:45+01:00
+Icarus Verilog version 14.0 (devel) (s20260301-328-geda9fdcd1-dirty)
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+2.7.0
+c148966d16ea09d94f4799eac0fa9c363489ca618690a82478146d8e7af3d39f  round6/rtl/byte_core.sv
+8692d06b61770e1a1e2fb3f4b297854ee22a04ce79271ed796d823e455ddb936  round6/rtl/multi.sv
+5005da7cec8e975cc666337be79fa7873df72af123ae2d2c4ad71a3e748a1952  round6/rtl/span.sv
+126d521c8f08481c522a6003ff8f522038c77b785a2402bff5f96cbb464876a1  round6/tests/gen.py
+f42078375e2805c3e0131699878061b3fc27885814858d15c2e863ae20fcea4e  round6/tests/span.py
+15babca226a413022e0b713b229ad040e45bb0e0bf3b7e820e8b488954f86d87  round6/tests/span_tb.sv
+93b975b0119fc8659f77566d6408127f8c586f5d9a61b5f8a6804feca75cf686  round6/tests/tb.sv
+4f1cca24d2c6f1bee0f2e1f4d35369632ca40afe2b6bfae631abf02f2f3472e0  round6/emit.py
+976b7a1b7066d523bb664e690af50123a2d374ca3128395fdf48dc3aa0370851  round6/guard.py
+b781010e58cca747fe046c1f19b99bc8021e53cf4e9db54f1023f518fcffd95f  round6/ppa.py
+137f94c3a4a4b71e746ee621a2ea861950b063a57810fcd39cd8a53cc09185ea  round6/launch.sh
+6d26445f77e88669cbcc9399d48f253165138b8f731d4e10403328501b46b0fe  round6/span.sh
+313b15b303fe437c0509a6bf38a63f8ba134290146b702f7ea593ad75adfdaf8  round6/stage.sh
+eb1d1f5dc9a442891242e9187d875fbc03924ad2b9c82ad4914f1eff8a385690  round6/test.sh
+e5d4c4c71c491cfa02826f2c6715d3170d6495bdafe9c108123c3da235e85b4c  round6/constraints.tcl
+KIND=3
+seed=20261222 randomized= 2048 requests= 2293 {'mode0': 287, 'mode1': 271, 'mode2': 286, 'mode3': 271, 'mode4': 288, 'mode5': 288, 'mode6': 286, 'mode7': 286, 'error': 30}
+PASS cycles=2315
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/tb.sv:21: $finish called at 9264 (1s)
+KIND=4
+seed=20261222 randomized= 2048 requests= 2293 {'mode0': 287, 'mode1': 271, 'mode2': 286, 'mode3': 271, 'mode4': 288, 'mode5': 288, 'mode6': 286, 'mode7': 286, 'error': 30}
+PASS cycles=2887
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/tb.sv:21: $finish called at 11552 (1s)
+KIND 3 rtl 8692d06b61770e1a1e2fb3f4b297854ee22a04ce79271ed796d823e455ddb936 lib 8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1 sdc e5d4c4c71c491cfa02826f2c6715d3170d6495bdafe9c108123c3da235e85b4c
+yosys -m slang -Q -s map.ys map.log

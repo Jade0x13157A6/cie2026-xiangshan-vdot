@@ -1,0 +1,1 @@
+cd /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/profile.oxDRM8zM/u16 && nice -n 10 /home/jade/work/xiangshan-vdot/r4trace.uWiU58ME/emu -s 0 -C 900000 --diff /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so -i /home/jade/work/xiangshan-vdot/r3images.78j3xhem/u16.bin

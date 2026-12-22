@@ -1,0 +1,45 @@
+/home/jade/work/xiangshan-vdot/r3guest.rm4ghsoj
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 4224 bd523cdcf5a97e2cc5ee8c1c7077aa51df631df82479b3ed664efa4be63166a1
+NEMU PASS ['round3/writeback.py', '1']
+minstret 307 303 295 291 265 291 323 323 291 265 291 295 303 307
+/home/jade/work/xiangshan-vdot/r3guest.5ccdmrlx
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 13952 ee113302d9f5564380b4ac92234c7e36649cec1d09e6d1881816e23bdc3ee068
+NEMU PASS ['round3/writeback.py', '4']
+minstret 1612 1590 1546 1524 1381 1524 1700 1700 1524 1381 1524 1546 1590 1612
+/home/jade/work/xiangshan-vdot/r3guest.k8ps46ec
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 13696 af650f1b416fabed6b0877fabac520108a32bd1db972572646e4205e81d95613
+NEMU PASS ['round3/writeback.py', '6']
+minstret 1325 1317 1301 1293 1241 1293 1469 1469 1293 1241 1293 1301 1317 1325
+/home/jade/work/xiangshan-vdot/r3guest.iov6dvvo
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 6400 8a5040e37a6755a3b772aad9e286924bb830e2b24f8e794e6eddee537664026c
+NEMU PASS ['round3/writeback.py', '0']
+minstret 597 589 573 565 513 565 629 629 565 513 565 573 589 597
+/home/jade/work/xiangshan-vdot/r3guest.qdutwyzq
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 36864 c74d7acf39eb3ea8ef8d588488d6010b92e1e532efa2abbddcf16de30a8a09ee
+NEMU PASS ['round3/writeback.py', '7']
+minstret 4657 4593 4465 4401 3985 4401 4913 4913 4401 3985 4401 4465 4593 4657

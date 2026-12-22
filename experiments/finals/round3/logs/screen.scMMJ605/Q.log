@@ -1,0 +1,23 @@
+/home/jade/work/xiangshan-vdot/r3run.5lPn08qu
+/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu round3/supply.py 0
+seed=0 limit=1600 cycles=300000
+5bb7ad60d1077b075c6e33d5743f404ebdcae80e623e110d0d23b7cfb11bc00b  /home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+f95632398ac10d7d5a38938f1663779c1ed13e4e9984f27ec37c72c2ea3411d7  build/pilot-riscv64-xs.bin
+8 780 668
+9 799 656
+10 578 598
+11 684 633
+12 657 659
+13 662 693
+14 790 1109
+15 1023 992
+16 1302 1551
+17 1573 1941
+18 1666 2190
+19 2579 1624
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 64169, cycleCnt = 73042, IPC = 0.878522
+[0m[34mSeed=0 Guest cycle spent: 73062 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 196206ms
+[0m

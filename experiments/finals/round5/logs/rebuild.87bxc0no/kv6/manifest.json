@@ -1,0 +1,13 @@
+{
+  "elf": "pilot.elf",
+  "elf_sha": "8c0484259888aa0f3331efcfcec847606a84acbfca41560fa4ba73575363de73",
+  "options": "rg2,sw4,peak,pair,align,identity,n4,heads8",
+  "steps": 6,
+  "check_kv": true,
+  "constant": "25423c629a696d201cc52156a18a94fa84be6d34a35fcbfcc5fb2c8b05780e25",
+  "binaries": {
+    "zero": "dbf34ed3d3971b5729b1e2cfbb63fd658953bef6cbcbdcd0ce3cc29af6c16ff3",
+    "rv2": "55b0607a3aac45fad88d62ba87036051fc25831072f3295df5ded72e588e1c61"
+  },
+  "source_sha": "2f0b3a1b836344dbf59274317bed8853fd5bebdfa924e2de6442742c941b5ade"
+}

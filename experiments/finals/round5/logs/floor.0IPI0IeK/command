@@ -1,0 +1,1 @@
+env OPENROAD=/nix/store/6qbn5zjnnnyna6md4rsmiqw4y26y8556-openroad-26Q3/bin/openroad PDK=/home/jade/work/xiangshan-vdot/r2pdk.99sW1T4L DUTY=.16 python3 -B round5/guard.py bash round5/physical.sh floor fixed 

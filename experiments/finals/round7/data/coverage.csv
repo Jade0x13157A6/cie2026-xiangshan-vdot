@@ -1,0 +1,12 @@
+scope,item,evidence,state
+source,8 patched inputs and outputs,logs/light2.4pHCJ6wA/log,PASS
+source,849 Rocket BitPat and OPIVV local table vm=0/1,data/encode.log,PASS
+host,new C branch 32 signed vectors incl vd alias and 8 invalid states with mocked I/O,logs/light2.4pHCJ6wA/log,PASS
+standalone,control model + R6 byte core same 40 inputs plus vm=0 and six modes,logs/light2.4pHCJ6wA/log,PASS
+guest,17 complete vector checks plus 9 traps compiled to relocatable object,logs/light2.4pHCJ6wA/log,COMPILE_ONLY
+NEMU,incremental reference build,logs/compile.WunvAki5/BLOCK,STOPPED
+NEMU,guest instruction execution and precise CSR checks,,NOT_RUN
+XiangShan,Scala and CHIRRTL and generated VIAluFix,,NOT_RUN
+Difftest,alias RAW all six modes RVV branch path precise traps,,NOT_RUN
+Difftest,perf2 zero cycles minstret logits tokens,,NOT_RUN
+PPA,complete candidate VIAluFix mapping and STA,,NOT_RUN

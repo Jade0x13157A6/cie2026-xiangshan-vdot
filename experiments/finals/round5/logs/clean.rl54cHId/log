@@ -1,0 +1,87 @@
+/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5
+nemu-base.txt: OK
+nemu.patch: OK
+nexus-am-base.txt: OK
+nexus-am.patch: OK
+rocket-chip-base.txt: OK
+rocket-chip.patch: OK
+xiangshan-base.txt: OK
+xiangshan.patch: OK
+xs-env-base.txt: OK
+yunsuan-base.txt: OK
+yunsuan.patch: OK
+git archive /home/jade/work/xiangshan-vdot/xs-env 8ef5238fa7a7205270f85f5e43e36093b7a6a246
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan 0255614d43bd9b141475792e12ae7638ede86291
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan/rocket-chip f97c8d0351b96e72022bf9c94aa8407b9c612240
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan/yunsuan 92806d16e0ef9d08a278f748f48ac31b973d15d6
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU 8d313955ab3f2262c88fa1b1324f3bf2e792b181
+git archive /home/jade/work/xiangshan-vdot/xs-env/nexus-am 8540f6641aeacda8068ffa63c24f700b4d46b2c5
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU/resource/softfloat/repo a0c6494cdc11865811dec815d5c0049fba9d82a8
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU/resource/nanopb e49c19c5ca9e933f3acbcb9b80dfd1d448630b79
+git apply xiangshan /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/xiangshan.patch
+git apply rocket-chip /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/rocket-chip.patch
+git apply yunsuan /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/yunsuan.patch
+git apply nemu /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/nemu.patch
+git apply nexus-am /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/nexus-am.patch
+git apply xiangshan /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/precision.patch
+git apply rocket-chip /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/dual/rocket-chip.patch
+git apply yunsuan /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/dual/yunsuan.patch
+git apply xiangshan /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/dual/xs.patch
+git apply nemu /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/dual/pair-nemu.patch
+{
+  "NEMU/src/isa/riscv64/instr/rvv/decode.h": "81af782dbce1db7f4f5f0de0efac5de24089dfe4dcffc0a2c76c6dc6eb6f4ee5",
+  "NEMU/src/isa/riscv64/instr/rvv/vcompute.h": "5228d293c8a633b035058cde57d96e2ea02104a67195a963a282bdd372e4cf04",
+  "XiangShan/rocket-chip/src/main/scala/rocket/Instructions.scala": "461bd24504ec6b73a8310c86df0b10379bd99124c0ae2caaf174ea878e327900",
+  "XiangShan/src/main/scala/top/VdotCsaMain.scala": "54cb816bf0ed4a786868cd9de01d0eef10b92d653ac06908fa885028e441f613",
+  "XiangShan/src/main/scala/xiangshan/backend/decode/DecodeUnit.scala": "eeb12e79621c111e10940a3c094097d31245d90edab262aaec06b0a81be1d6ff",
+  "XiangShan/src/main/scala/xiangshan/backend/decode/VecDecoder.scala": "8fb0df98556a740c22b68b039ccc40e9f1fac090cdf7781fc5f24c42cbaf8864",
+  "XiangShan/src/main/scala/xiangshan/backend/fu/wrapper/CSR.scala": "a7229c5d61ed59ff9f1967122f40dd9622fe6a4c429fcbf3ebc33e553388fe86",
+  "XiangShan/src/main/scala/xiangshan/backend/fu/wrapper/VIAluFix.scala": "3d5ab27ca80e5d16e5c7cc416b4674ac09a0e5a22e81e0c57edf5a3ce7d081b2",
+  "XiangShan/yunsuan/src/main/scala/yunsuan/encoding/Opcode/VialuOpcode.scala": "a1d97a41fc951b3183a5f6bbd50cc6ae4b87946b051df5de79e6fd0783406242",
+  "XiangShan/yunsuan/src/main/scala/yunsuan/package.scala": "743fe0e8a955f14033df9fc4a9f559bb62bbd1041f0c9b9a0734672f8a12ecb0",
+  "nexus-am/apps/vadd-wave-jade/Makefile": "8bbb0f2c6d589f4d499f5037a5606174d5fb712915dd18bf28edadaef9372c69",
+  "nexus-am/apps/vadd-wave-jade/vadd_wave.c": "d7d53768037c18279cd730af49fd161f05c85ecc95948a5916e71489b6083db1",
+  "nexus-am/apps/vdot-bench-jade/vdot_bench.c": "5dfafa2b2176282ce8ce173cc7074fc0b4b364f3f88c24c4bfef6c3e3fcf88c0"
+}
+PASS pair 13 source files /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/pair
+nemu-base.txt: OK
+nemu.patch: OK
+nexus-am-base.txt: OK
+nexus-am.patch: OK
+rocket-chip-base.txt: OK
+rocket-chip.patch: OK
+xiangshan-base.txt: OK
+xiangshan.patch: OK
+xs-env-base.txt: OK
+yunsuan-base.txt: OK
+yunsuan.patch: OK
+git archive /home/jade/work/xiangshan-vdot/xs-env 8ef5238fa7a7205270f85f5e43e36093b7a6a246
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan 0255614d43bd9b141475792e12ae7638ede86291
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan/rocket-chip f97c8d0351b96e72022bf9c94aa8407b9c612240
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan/yunsuan 92806d16e0ef9d08a278f748f48ac31b973d15d6
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU 8d313955ab3f2262c88fa1b1324f3bf2e792b181
+git archive /home/jade/work/xiangshan-vdot/xs-env/nexus-am 8540f6641aeacda8068ffa63c24f700b4d46b2c5
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU/resource/softfloat/repo a0c6494cdc11865811dec815d5c0049fba9d82a8
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU/resource/nanopb e49c19c5ca9e933f3acbcb9b80dfd1d448630b79
+git apply xiangshan /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/xiangshan.patch
+git apply rocket-chip /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/rocket-chip.patch
+git apply yunsuan /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/yunsuan.patch
+git apply nemu /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/nemu.patch
+git apply nexus-am /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/base/nexus-am.patch
+git apply xiangshan /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/patches/precision.patch
+{
+  "NEMU/src/isa/riscv64/instr/rvv/decode.h": "a050282ad10223dfd0491dbf18a04e4c4f61f5c2c2af9c5f344088a8aa1b344f",
+  "NEMU/src/isa/riscv64/instr/rvv/vcompute.h": "4bcad9b23fc2ffa80b515c9f62c20cd068b9f45b5554c6873a3f58c86d86ed13",
+  "XiangShan/rocket-chip/src/main/scala/rocket/Instructions.scala": "0862077563bf2f7247bf1a60317d312473d0197f5be7e7c1f11e8814bd918203",
+  "XiangShan/src/main/scala/top/VdotCsaMain.scala": "54cb816bf0ed4a786868cd9de01d0eef10b92d653ac06908fa885028e441f613",
+  "XiangShan/src/main/scala/xiangshan/backend/decode/DecodeUnit.scala": "0bbd827e6beaaa9539844e945085567b7d6980efdaa751de48a1987db4036e85",
+  "XiangShan/src/main/scala/xiangshan/backend/decode/VecDecoder.scala": "96f1626c44613ec1611fec261c6d87a4195a1c13dd797dc75ce3a9ad6dcc3708",
+  "XiangShan/src/main/scala/xiangshan/backend/fu/wrapper/CSR.scala": "3f5d48a61dbb24123c5607f96398b7ad2031443dcd8c5ddcfe2fb051d56088ba",
+  "XiangShan/src/main/scala/xiangshan/backend/fu/wrapper/VIAluFix.scala": "e6f53283d5332727ce6ad19d8cda4d9d938145f43f0db329887f130d257ca09e",
+  "XiangShan/yunsuan/src/main/scala/yunsuan/encoding/Opcode/VialuOpcode.scala": "4c3af470f419eb4aeb11345e9cdb4629a0fbc29850bcf075c155f00f57e63e6f",
+  "XiangShan/yunsuan/src/main/scala/yunsuan/package.scala": "50c7c74f37206a7ae96aa587e7839eaa3551fdb9e1d06a0045e9cc7a53aa4faa",
+  "nexus-am/apps/vadd-wave-jade/Makefile": "8bbb0f2c6d589f4d499f5037a5606174d5fb712915dd18bf28edadaef9372c69",
+  "nexus-am/apps/vadd-wave-jade/vadd_wave.c": "d7d53768037c18279cd730af49fd161f05c85ecc95948a5916e71489b6083db1",
+  "nexus-am/apps/vdot-bench-jade/vdot_bench.c": "5dfafa2b2176282ce8ce173cc7074fc0b4b364f3f88c24c4bfef6c3e3fcf88c0"
+}
+PASS fixed 13 source files /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="521" viewBox="0 0 1120 521"><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="28" fill="#15314A" font-weight="bold">08    System throughput and module cost</text>
+<text x="32" y="79" text-anchor="start" font-size="16" fill="#275DAB" font-weight="normal">Two greedy steps at a common clock  •  fixed eight-multiply core vs dual-eight core  •  RVV omitted from area ratio</text>
+<text x="34" y="156" text-anchor="start" font-size="18" fill="#15314A" font-weight="bold">VIAluFix area</text>
+<rect x="344" y="137" width="415" height="26" rx="5" fill="#275DAB"/>
+<text x="773" y="156" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">1.000×</text>
+<rect x="344" y="168" width="450.90388009246595" height="26" rx="5" fill="#00776D"/>
+<text x="808.9038800924659" y="187" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">1.087×</text>
+<text x="34" y="266" text-anchor="start" font-size="18" fill="#15314A" font-weight="bold">Forward throughput</text>
+<rect x="344" y="247" width="415" height="26" rx="5" fill="#275DAB"/>
+<text x="773" y="266" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">1.000×</text>
+<rect x="344" y="278" width="621.8163590452715" height="26" rx="5" fill="#00776D"/>
+<text x="979.8163590452715" y="297" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">1.498×</text>
+<text x="34" y="376" text-anchor="start" font-size="18" fill="#15314A" font-weight="bold">Throughput / module area</text>
+<rect x="344" y="357" width="415" height="26" rx="5" fill="#275DAB"/>
+<text x="773" y="376" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">1.000×</text>
+<rect x="344" y="388" width="572.3033231625088" height="26" rx="5" fill="#00776D"/>
+<text x="930.3033231625088" y="407" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">1.379×</text>
+<text x="34" y="480" text-anchor="start" font-size="17" fill="#15314A" font-weight="normal">Blue = fixed + swg.  Green = pair + zero.  Proxy includes software changes and excludes the rest of the core.</text>
+</g></svg>

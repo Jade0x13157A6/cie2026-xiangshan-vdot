@@ -1,0 +1,9 @@
+/home/jade/work/xiangshan-vdot/r3guest.6xmb7k1p
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 38004 39451700bddf087d453843526670634f8aff04361e097bb26f1012291c2897c8
+NEMU PASS ['round4/short.py']
+minstret 1431 624 624 1431 1535 792 792 1535 1639 960 960 1639 1743 1128 1128 1743

@@ -1,0 +1,8 @@
+/home/jade/work/xiangshan-vdot/r4oracle.suuqz2_7
+gcc -O2 -DORIGINAL -DHOST_TEST -ffp-contract=off -fno-fast-math oracle.c -lm -o oracle
+[403, 407, 261, 378, 432, 383, 286, 261, 376, 298, 315, 421, 395, 317, 426, 338]
+oracle.c d5c23fbce97c622731f395852e15ac5bd11e7ce08a3911deea3e4b4b8da1fa42
+kv 7d1bb4a257ad4dfd78c0cf8489125ce5276b7a52b2a9036d7248bcbf510ce763
+logits 31565a91c92a9d68ff69dbe76f2b621556ab3ccff183dfc81f2079410f706a5a
+tokens 670d684baa1493729fef9cb08c7b3d676e5c8313d7a5decab6feaf022b22d899
+PASS 128 greedy positions

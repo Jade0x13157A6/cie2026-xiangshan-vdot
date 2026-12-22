@@ -1,0 +1,23 @@
+SET XS_PROJECT_ROOT: /home/jade/work/xiangshan-vdot/xs-env
+SET NOOP_HOME (XiangShan RTL Home): /home/jade/work/xiangshan-vdot/xs-env/XiangShan
+SET NEMU_HOME: /home/jade/work/xiangshan-vdot/xs-env/NEMU
+SET AM_HOME: /home/jade/work/xiangshan-vdot/xs-env/nexus-am
+SET DRAMSIM3_HOME: /home/jade/work/xiangshan-vdot/xs-env/DRAMsim3
+/home/jade/work/xiangshan-vdot/core-pilot.0LlQhG
+e36c27a8de944d006880b9aa9645d54949f3f93ceb5d8a88f1ef2186629ed3af  /home/jade/work/xiangshan-vdot/core-pilot.0LlQhG/main.c
+812ec86075b39a29607541df69384ee97489ac26919fbf1d270eabfd01015496  round2/gemv.py
+riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+make: Entering directory '/home/jade/work/xiangshan-vdot/core-pilot.0LlQhG'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/core-pilot.0LlQhG/amhome}
++ CC main.c
+# Building lib-am [riscv64-xs]
+# Building lib-klib [riscv64-xs]
+# Creating binary image [riscv64-xs]
++ LD -> build/pilot-riscv64-xs.elf
+/nix/store/41mz0ydznri9g7c5pm1b9r4axnv1n5cm-riscv64-unknown-linux-gnu-binutils-2.46/bin/riscv64-unknown-linux-gnu-ld.bfd: warning: /home/jade/work/xiangshan-vdot/core-pilot.0LlQhG/build/pilot-riscv64-xs.elf has a LOAD segment with RWX permissions
++ OBJCOPY -> build/pilot-riscv64-xs.bin
+make: Leaving directory '/home/jade/work/xiangshan-vdot/core-pilot.0LlQhG'

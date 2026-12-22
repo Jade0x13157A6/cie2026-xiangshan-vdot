@@ -1,0 +1,7 @@
+{"time": "2026-12-20T23:59:55+01:00", "event": "start", "ac": 1, "bat": 100, "state": "Full", "temp": 95.0, "mem": 7130}
+{"time": "2026-12-20T23:59:55+01:00", "event": "run", "ac": 1, "bat": 100, "state": "Full", "temp": 96.0, "mem": 7122}
+{"time": "2026-12-20T23:59:55+01:00", "event": "hold", "ac": 1, "bat": 100, "state": "Full", "temp": 96.0, "mem": 7123}
+{"time": "2026-12-21T00:00:20+01:00", "event": "hold", "ac": 1, "bat": 100, "state": "Full", "temp": 95.0, "mem": 7115}
+{"time": "2026-12-21T00:00:26+01:00", "event": "hold", "ac": 1, "bat": 100, "state": "Full", "temp": 96.0, "mem": 7073}
+{"time": "2026-12-21T00:00:26+01:00", "event": "blocked", "ac": 1, "bat": 100, "state": "Full", "temp": 96.0, "mem": 7073}
+{"time": "2026-12-21T00:00:42+01:00", "event": "finished", "ac": 1, "bat": 100, "state": "Full", "temp": 60.0, "mem": 6996}

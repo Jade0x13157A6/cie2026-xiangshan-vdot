@@ -1,0 +1,4 @@
+BUILD_ONLY=1 bash core.sh round4/resident.py 4
+2026-12-20T19:31:43+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/mats.f4Ag7MCq/resident4
+BUILD_ONLY=1 bash core.sh round4/resident.py 6
+2026-12-20T19:35:01+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/mats.f4Ag7MCq/resident6

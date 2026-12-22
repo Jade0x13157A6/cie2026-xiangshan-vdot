@@ -1,0 +1,15 @@
+/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e
+848 patterns ['VDOT2_ACC_VV']
+rocket-chip/src/main/scala/rocket/Instructions.scala:1645: warning: Passing an explicit array value to a Scala varargs method is deprecated (since 2.13.0) and will result in a defensive copy; Use the more efficient non-copying ArraySeq.unsafeWrapArray or an explicit toIndexedSeq call
+    val res = collection.mutable.ArrayBuffer(all:_*)
+                                             ^
+1 warning
+numBytes: 16, byteWidth: 4
+elemIdxWidth: 8
+[warn] src/main/scala/xiangshan/backend/fu/wrapper/VIAluFix.scala 338:47: [W004] Dynamic index with width 7 is too wide for Vec of size 8 (expected index width 3).
+[warn]   private val maskUsed = splitMask(maskDataVec(maskIdx), Mux(eewVd_is_1b, eewVs1, eewVd))
+[warn]                                               ^
+[warn] src/main/scala/xiangshan/backend/fu/wrapper/VIAluFix.scala 340:79: [W004] Dynamic index with width 7 is too wide for Vec of size 8 (expected index width 3).
+[warn]   private val oldVdUsed = splitMask(VecDataToMaskDataVec(oldVd, vs1Type(1, 0))(vuopIdx), eewVs1)
+[warn]                                                                               ^
+[warn] There were 2 warning(s) during hardware elaboration.

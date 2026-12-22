@@ -1,0 +1,153 @@
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../ppa.0C3Znm
+ABC: 5 fF; STA: 5 Liberty units
+=== stage3-map ===
+stage3: mapped cells=42752 area=52685.822; VDOT D pins=57
+=== stage3-sta ===
+=== stage4-map ===
+stage4: mapped cells=43198 area=53342.044; VDOT D pins=96
+=== stage4-sta ===
+=== original-map ===
+original: mapped cells=38120 area=47406.520; VDOT D pins=0
+=== original-sta ===
+=== dense-map ===
+emplate $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010011 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~16971 debug messages>
+
+3.23. Executing OPT pass (performing simple optimizations).
+
+3.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VIAluFix.
+<suppressed ~22038 debug messages>
+
+3.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VIAluFix'.
+Computing hashes of 61893 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 58146 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 56394 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 54965 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 54066 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 53461 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 53133 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 52859 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 52759 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 52613 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 52586 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 52570 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 52558 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 52550 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+Computing hashes of 52548 cells of `\VIAluFix'.
+Finding duplicate cells in `\VIAluFix'.
+<suppressed ~28035 debug messages>
+Removed a total of 9345 cells.
+
+3.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VIAluFix..
+Removed 1680 unused cells and 15540 unused wires.
+<suppressed ~1699 debug messages>
+
+3.23.5. Finished fast OPT passes.
+
+3.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `VIAluFix'. Setting top module to VIAluFix.
+
+3.24.1. Analyzing design hierarchy..
+Top module:  \VIAluFix
+
+3.24.2. Analyzing design hierarchy..
+Top module:  \VIAluFix
+Removed 0 unused modules.
+
+3.25. Printing statistics.
+
+=== VIAluFix ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     8368 wires
+    82084 wire bits
+     2335 public wires
+    38829 public wire bits
+      331 ports
+     4710 port bits
+    50868 cells
+     5150   $_AND_
+     1294   $_DFFE_PP_
+    29686   $_MUX_
+     1304   $_NOT_
+    10515   $_OR_
+        1   $_SDFF_PP0_
+     2918   $_XOR_
+
+3.26. Executing CHECK pass (checking for obvious problems).
+Checking module VIAluFix...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\VIAluFix':
+  mapped 1295 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\VIAluFix' to `<abc-temp-dir>/input.blif'..
+
+FAILED: /home/jade/work/xiangshan-vdot/ppa.0C3Znm/map/dense-map.log

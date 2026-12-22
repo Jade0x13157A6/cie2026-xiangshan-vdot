@@ -1,0 +1,14 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using seed = 0
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2/rv2.bin
+The reference model is /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+mode=12 pos=0 token=403 cycles=200254 ins=78469
+mode=12 pos=1 token=407 cycles=174928 ins=80326
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 173194, cycleCnt = 394878, IPC = 0.438601
+[0m[34mSeed=0 Guest cycle spent: 394898 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 1143980ms
+[0m

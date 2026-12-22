@@ -1,0 +1,22 @@
+/home/jade/work/xiangshan-vdot/r3run.N3swjEWj
+/home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/emu round3/attention.py 8
+SET NEMU_HOME: /home/jade/work/xiangshan-vdot/xs-env/NEMU
+SET AM_HOME: /home/jade/work/xiangshan-vdot/xs-env/nexus-am
+SET DRAMSIM3_HOME: /home/jade/work/xiangshan-vdot/xs-env/DRAMsim3
+/home/jade/work/xiangshan-vdot/core-pilot.Z2iNva
+004d015259a8f6e4753c3f98061a1617ab2f5805d4d52f7c5ef40189918c594a  /home/jade/work/xiangshan-vdot/core-pilot.Z2iNva/main.c
+14e8e1fe5483c71ac9d8ae8b7ef60a79f7f0aabb65ba1643313e96d49cd62c12  round3/attention.py
+riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+make: Entering directory '/home/jade/work/xiangshan-vdot/core-pilot.Z2iNva'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/core-pilot.Z2iNva/amhome}
++ CC main.c
+/home/jade/work/xiangshan-vdot/core-pilot.Z2iNva/main.c:15:14: error: ‘ex’ defined but not used [-Werror=unused-function]
+   15 | static float ex(float x){
+      |              ^~
+cc1: all warnings being treated as errors
+make: *** [/home/jade/work/xiangshan-vdot/core-pilot.Z2iNva/amhome/Makefile.compile:29: /home/jade/work/xiangshan-vdot/core-pilot.Z2iNva/build/riscv64-xs//main.o] Error 1
+make: Leaving directory '/home/jade/work/xiangshan-vdot/core-pilot.Z2iNva'

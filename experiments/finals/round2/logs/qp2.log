@@ -1,0 +1,12 @@
+numpy 2.3.5 steps 32 pilot True
+screen 0 bytes 277376 90d3c95d96aec87e202a6d0484ff622ce2e8f27468d850073809891337ef8e6f {"positions": 20, "top1": 0.9, "cosine": 0.9999416558975301, "trace_nll": 0.7790070930298613}
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round2/quality.py", line 60, in <module>
+    v,z=evaluate('screen',n,sp,order,tr)
+        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round2/quality.py", line 49, in evaluate
+    z=blob(cache,n,order)
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round2/quality.py", line 42, in blob
+    assert orig.endswith(sc.astype('<f4').tobytes())
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

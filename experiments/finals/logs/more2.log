@@ -1,0 +1,31 @@
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../ppa.qc8DsO
+ABC: 5 fF; STA: 5 Liberty units
+=== fixed-map ===
+fixed: mapped cells=43209 area=53507.230; VDOT D pins=96
+=== fixed-sta ===
+VIAluFix; Nangate45 typical; pre-layout mapped cell area and constrained STA.
+Global 10-slack includes sequential timing requirements; not pure combinational delay or whole-core Fmax.
+VDOT endpoint slack only when mapped result flops are identified; check endpoint list.
+Power not measured.
+
+Version         Cells      Area/um2     WNS/ns    10-WNS/ns    VDOT slack/ns
+fixed           43209     53507.230     6.2418       3.7582           7.1344
+Historical default-mapped area is intentionally not used as the denominator.
+No power estimate; no whole-core area or frequency claim.
+
+VIAluFix MAPPING AND STA PASS
+ABC: 5 fF; STA: 5 Liberty units
+=== sparse-map ===
+sparse: mapped cells=42716 area=52821.482; VDOT D pins=57
+=== sparse-sta ===
+VIAluFix; Nangate45 typical; pre-layout mapped cell area and constrained STA.
+Global 10-slack includes sequential timing requirements; not pure combinational delay or whole-core Fmax.
+VDOT endpoint slack only when mapped result flops are identified; check endpoint list.
+Power not measured.
+
+Version         Cells      Area/um2     WNS/ns    10-WNS/ns    VDOT slack/ns
+sparse          42716     52821.482     6.2700       3.7300           7.9234
+Historical default-mapped area is intentionally not used as the denominator.
+No power estimate; no whole-core area or frequency claim.
+
+VIAluFix MAPPING AND STA PASS

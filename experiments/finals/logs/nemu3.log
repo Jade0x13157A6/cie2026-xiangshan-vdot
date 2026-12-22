@@ -1,0 +1,9 @@
+/home/jade/work/xiangshan-vdot/nemu.z9ggbm6k
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+image 698880 bf144da0979762086177179452abfe8207bed2fe9fe817aef5aca96a61399443
+python3: src/cpu/cpu-exec.c:740: cpu_exec: Assertion `n <= 1' failed.

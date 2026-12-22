@@ -1,0 +1,23 @@
+	Command being timed: "/home/jade/.cache/llvm-firtool/1.62.1/bin/firtool build/rtl/SimTop.fir --split-verilog -o build/rtl --repl-seq-mem --repl-seq-mem-file=SimTop.sv.conf -O=release --disable-annotation-unknown --lowering-options=explicitBitcast,disallowLocalVariables,disallowPortDeclSharing,locationInfoStyle=none --ignore-read-enable-mem --mlir-disable-threading --strip-debug-info"
+	User time (seconds): 700.15
+	System time (seconds): 4.11
+	Percent of CPU this job got: 53%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 21:53.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8006120
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2694
+	Minor (reclaiming a frame) page faults: 3128648
+	Voluntary context switches: 2983
+	Involuntary context switches: 9297
+	Swaps: 0
+	File system inputs: 37192
+	File system outputs: 236776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

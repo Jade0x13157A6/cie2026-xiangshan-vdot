@@ -1,0 +1,25 @@
+SET XS_PROJECT_ROOT: /home/jade/work/xiangshan-vdot/xs-env
+SET NOOP_HOME (XiangShan RTL Home): /home/jade/work/xiangshan-vdot/xs-env/XiangShan
+SET NEMU_HOME: /home/jade/work/xiangshan-vdot/xs-env/NEMU
+SET AM_HOME: /home/jade/work/xiangshan-vdot/xs-env/nexus-am
+SET DRAMSIM3_HOME: /home/jade/work/xiangshan-vdot/xs-env/DRAMsim3
+/home/jade/work/xiangshan-vdot/core-pilot.2RoBa9
+501ae43107ed7fdec8654b5669ae08a4c363b9c70e73b6a6c2f06c72517f2d92  /home/jade/work/xiangshan-vdot/core-pilot.2RoBa9/main.c
+0460843b90425ab955cd47d6728b7b601ae94a17b045b7b997d16f8a07f5e8ad  round2/integrate.py
+riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+make: Entering directory '/home/jade/work/xiangshan-vdot/core-pilot.2RoBa9'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/core-pilot.2RoBa9/amhome}
++ CC main.c
+/home/jade/work/xiangshan-vdot/core-pilot.2RoBa9/main.c:1870:14: error: ‘ex’ defined but not used [-Werror=unused-function]
+ 1870 | static float ex(float x){
+      |              ^~
+/home/jade/work/xiangshan-vdot/core-pilot.2RoBa9/main.c:1725:18: error: ‘tokens’ defined but not used [-Werror=unused-const-variable=]
+ 1725 | static const int tokens[512] __attribute__((aligned(16)))={
+      |                  ^~~~~~
+cc1: all warnings being treated as errors
+make: *** [/home/jade/work/xiangshan-vdot/core-pilot.2RoBa9/amhome/Makefile.compile:29: /home/jade/work/xiangshan-vdot/core-pilot.2RoBa9/build/riscv64-xs//main.o] Error 1
+make: Leaving directory '/home/jade/work/xiangshan-vdot/core-pilot.2RoBa9'

@@ -1,0 +1,111 @@
+SET XS_PROJECT_ROOT: /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed
+SET NOOP_HOME (XiangShan RTL Home): /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/XiangShan
+SET NEMU_HOME: /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/NEMU
+SET AM_HOME: /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am
+SET DRAMSIM3_HOME: /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/DRAMsim3
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+make: Entering directory '/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am/am'
+# Building lib-am [riscv64-xs]
++ CC src/noop/isa/riscv/trm.c
++ AS src/nemu/common/mainargs.S
++ CC src/noop/isa/riscv/perf.c
++ CC src/noop/common/uartlite.c
++ CC src/noop/common/serial-16550.c
++ CC src/nemu/isa/riscv/cte.c
++ AS src/nemu/isa/riscv/trap.S
++ CC src/nemu/isa/riscv/cte64.c
++ AS src/nemu/isa/riscv/mtime.S
++ CC src/nemu/isa/riscv/vme.c
++ CC src/xs/common/ioe.c
++ CC src/noop/common/input.c
++ CC src/noop/common/timer.c
++ CC src/noop/isa/riscv/instr.c
++ CC src/xs/isa/riscv/mpe.c
++ CC src/xs/isa/riscv/clint.c
++ CC src/xs/isa/riscv/pmp.c
++ CC src/xs/isa/riscv/plic.c
++ CC src/xs/isa/riscv/pma.c
++ CC src/xs/isa/riscv/cache.c
++ AS src/nemu/isa/riscv/boot/start.S
++ AR -> build/am-riscv64-xs.a
+make: Leaving directory '/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am/am'
+make: Entering directory '/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am/libs/klib'
+# Building lib-klib [riscv64-xs]
++ CC src/io.c
++ CC src/atomic.c
++ CC src/stdlib.c
++ CC src/cpp.c
++ CC src/printf.c
++ CC src/string.c
++ CC src/int64.c
++ AR -> build/klib-riscv64-xs.a
+make: Leaving directory '/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am/libs/klib'
+make: Entering directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/transition'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am}
++ CC main.c
+# Building lib-am [riscv64-xs]
++ AS src/nemu/common/mainargs.S
++ AR -> build/am-riscv64-xs.a
+# Building lib-klib [riscv64-xs]
+# Creating binary image [riscv64-xs]
++ LD -> build/pilot-riscv64-xs.elf
+/nix/store/41mz0ydznri9g7c5pm1b9r4axnv1n5cm-riscv64-unknown-linux-gnu-binutils-2.46/bin/riscv64-unknown-linux-gnu-ld.bfd: warning: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/transition/build/pilot-riscv64-xs.elf has a LOAD segment with RWX permissions
++ OBJCOPY -> build/pilot-riscv64-xs.bin
+make: Leaving directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/transition'
+make: Entering directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/perf2'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am}
++ CC main.c
+# Building lib-am [riscv64-xs]
++ AS src/nemu/common/mainargs.S
++ AR -> build/am-riscv64-xs.a
+# Building lib-klib [riscv64-xs]
+# Creating binary image [riscv64-xs]
++ LD -> build/pilot-riscv64-xs.elf
+/nix/store/41mz0ydznri9g7c5pm1b9r4axnv1n5cm-riscv64-unknown-linux-gnu-binutils-2.46/bin/riscv64-unknown-linux-gnu-ld.bfd: warning: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/perf2/build/pilot-riscv64-xs.elf has a LOAD segment with RWX permissions
++ OBJCOPY -> build/pilot-riscv64-xs.bin
+make: Leaving directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/perf2'
+PASS perf2 old bd798cc29ed3c1390e0368a172ef712ec9f977a3fae02644241baa9b96307e96
+PASS perf2 swg c03c7d70d88f36df6cc0a799cd887d9b0834242785c6669fc6350db6d1426da9
+PASS perf2 u16 65d75076a539006b9fb653744bc8e9fb9bd995ae10870d9b7bed99469f451aaa
+PASS perf2 rv2 66b56f0bbe3059fe262d7c0895e2c1038f941734ce09580eefed4228cedbfd1f
+PASS perf2 zero d1e6767f6a08e586cbe1c716e8fa39faea00d365b5102aa5f725a44e9c789bf9
+ELF SHA including paths and symbols 12ea220a75bb8b57e5db4ab59efac548d4abcb66c8a1ac0ef237a5180fc69203
+make: Entering directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/kv6'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am}
++ CC main.c
+# Building lib-am [riscv64-xs]
++ AS src/nemu/common/mainargs.S
++ AR -> build/am-riscv64-xs.a
+# Building lib-klib [riscv64-xs]
+# Creating binary image [riscv64-xs]
++ LD -> build/pilot-riscv64-xs.elf
+/nix/store/41mz0ydznri9g7c5pm1b9r4axnv1n5cm-riscv64-unknown-linux-gnu-binutils-2.46/bin/riscv64-unknown-linux-gnu-ld.bfd: warning: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/kv6/build/pilot-riscv64-xs.elf has a LOAD segment with RWX permissions
++ OBJCOPY -> build/pilot-riscv64-xs.bin
+make: Leaving directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/kv6'
+PASS kv6 zero dbf34ed3d3971b5729b1e2cfbb63fd658953bef6cbcbdcd0ce3cc29af6c16ff3
+PASS kv6 rv2 55b0607a3aac45fad88d62ba87036051fc25831072f3295df5ded72e588e1c61
+ELF SHA including paths and symbols 8c0484259888aa0f3331efcfcec847606a84acbfca41560fa4ba73575363de73
+make: Entering directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/kv16'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/fixed/nexus-am}
++ CC main.c
+# Building lib-am [riscv64-xs]
++ AS src/nemu/common/mainargs.S
++ AR -> build/am-riscv64-xs.a
+# Building lib-klib [riscv64-xs]
+# Creating binary image [riscv64-xs]
++ LD -> build/pilot-riscv64-xs.elf
+/nix/store/41mz0ydznri9g7c5pm1b9r4axnv1n5cm-riscv64-unknown-linux-gnu-binutils-2.46/bin/riscv64-unknown-linux-gnu-ld.bfd: warning: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/kv16/build/pilot-riscv64-xs.elf has a LOAD segment with RWX permissions
++ OBJCOPY -> build/pilot-riscv64-xs.bin
+make: Leaving directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/rebuild.87bxc0no/kv16'
+PASS kv16 zero 8eacea5671aa49fe95152a31b0695696dfb7ef2091d8c5218b30c21ddc826827
+PASS kv16 rv2 8de4b0e43047273a9d630db2ba3b754c80c5cc5fa9e1290fb07c3ae7277381b1
+ELF SHA including paths and symbols a9791aaddefaf51335ebce2bed79af60bd23a1340715186c0ca3ada9540f00bf

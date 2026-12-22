@@ -1,0 +1,5 @@
+logs/*/mini/
+logs/*/unit
+logs/*/control
+logs/*/*.o
+data/work

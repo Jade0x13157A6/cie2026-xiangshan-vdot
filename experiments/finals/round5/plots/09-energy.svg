@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="547" viewBox="0 0 1120 547"><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="28" fill="#15314A" font-weight="bold">09    Equal work  /  mapped VIAluFix energy</text>
+<text x="32" y="79" text-anchor="start" font-size="16" fill="#275DAB" font-weight="normal">128 tasks  •  zero-delay gate VCD  •  Nangate45  •  100 MHz  •  total pJ per task including leakage</text>
+<text x="34" y="141" text-anchor="start" font-size="17" fill="#15314A" font-weight="bold">dense   /   fixed</text>
+<rect x="232" y="117" width="651.2915105999999" height="34" rx="5" fill="#275DAB"/>
+<text x="895.2915105999999" y="140" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">100.98 pJ</text>
+<text x="34" y="195" text-anchor="start" font-size="17" fill="#15314A" font-weight="bold">dense   /   compat</text>
+<rect x="232" y="171" width="671.0948875500001" height="34" rx="5" fill="#687B94"/>
+<text x="915.0948875500001" y="194" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">104.05 pJ</text>
+<text x="34" y="249" text-anchor="start" font-size="17" fill="#15314A" font-weight="bold">dense   /   pair</text>
+<rect x="232" y="225" width="509.88246525000005" height="34" rx="5" fill="#00776D"/>
+<text x="753.88246525" y="248" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">79.05 pJ</text>
+<text x="34" y="324" text-anchor="start" font-size="17" fill="#15314A" font-weight="bold">sparse   /   fixed</text>
+<rect x="232" y="300" width="371.6569335" height="34" rx="5" fill="#275DAB"/>
+<text x="615.6569334999999" y="323" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">57.62 pJ</text>
+<text x="34" y="378" text-anchor="start" font-size="17" fill="#15314A" font-weight="bold">sparse   /   compat</text>
+<rect x="232" y="354" width="382.9694079" height="34" rx="5" fill="#687B94"/>
+<text x="626.9694079000001" y="377" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">59.38 pJ</text>
+<text x="34" y="432" text-anchor="start" font-size="17" fill="#15314A" font-weight="bold">sparse   /   pair</text>
+<rect x="232" y="408" width="382.9694079" height="34" rx="5" fill="#00776D"/>
+<text x="626.9694079000001" y="431" text-anchor="start" font-size="16" fill="#15314A" font-weight="normal">59.38 pJ</text>
+<text x="34" y="498" text-anchor="start" font-size="17" fill="#15314A" font-weight="normal">Dense updates two rows.  Compat uses legacy opcodes on dual-eight hardware.  Sparse uses one S24.ACC.</text>
+</g></svg>

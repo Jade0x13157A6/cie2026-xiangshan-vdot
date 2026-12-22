@@ -1,0 +1,98 @@
+/home/jade/work/xiangshan-vdot/r3output.umd2zd2p
+
+/home/jade/work/xiangshan-vdot/core-pilot.HWZPry/build/pilot-riscv64-xs.elf:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000008000061a <pipe16>:
+    8000061a:	1141                	addi	sp,sp,-16
+    8000061c:	e022                	sd	s0,0(sp)
+    8000061e:	e406                	sd	ra,8(sp)
+    80000620:	0800                	addi	s0,sp,16
+    80000622:	82aa                	mv	t0,a0
+    80000624:	832e                	mv	t1,a1
+    80000626:	83b2                	mv	t2,a2
+    80000628:	8e36                	mv	t3,a3
+    8000062a:	cdb87057          	vsetivli	zero,16,e64,m8,ta,ma
+    8000062e:	5e003457          	vmv.v.i	v8,0
+    80000632:	cc047057          	vsetivli	zero,8,e8,m1,ta,ma
+    80000636:	02028087          	vle8.v	v1,(t0)
+    8000063a:	02a1                	addi	t0,t0,8
+    8000063c:	62830807          	vl4r.v	v16,(t1)
+    80000640:	04030313          	addi	t1,t1,64
+    80000644:	62830a07          	vl4r.v	v20,(t1)
+    80000648:	04030313          	addi	t1,t1,64
+    8000064c:	02028107          	vle8.v	v2,(t0)
+    80000650:	02a1                	addi	t0,t0,8
+    80000652:	62830c07          	vl4r.v	v24,(t1)
+    80000656:	04030313          	addi	t1,t1,64
+    8000065a:	62830e07          	vl4r.v	v28,(t1)
+    8000065e:	04030313          	addi	t1,t1,64
+    80000662:	cf008457          	.word	0xcf008457
+    80000666:	cf1084d7          	.word	0xcf1084d7
+    8000066a:	cf208557          	.word	0xcf208557
+    8000066e:	cf3085d7          	.word	0xcf3085d7
+    80000672:	cf408657          	.word	0xcf408657
+    80000676:	cf5086d7          	.word	0xcf5086d7
+    8000067a:	cf608757          	.word	0xcf608757
+    8000067e:	cf7087d7          	.word	0xcf7087d7
+    80000682:	cf810457          	.word	0xcf810457
+    80000686:	cf9104d7          	.word	0xcf9104d7
+    8000068a:	cfa10557          	.word	0xcfa10557
+    8000068e:	cfb105d7          	.word	0xcfb105d7
+    80000692:	cfc10657          	.word	0xcfc10657
+    80000696:	cfd106d7          	.word	0xcfd106d7
+    8000069a:	cfe10757          	.word	0xcfe10757
+    8000069e:	cff107d7          	.word	0xcff107d7
+    800006a2:	1e79                	addi	t3,t3,-2
+    800006a4:	f80e19e3          	bnez	t3,80000636 <pipe16+0x1c>
+    800006a8:	02038427          	vse8.v	v8,(t2)
+    800006ac:	03a1                	addi	t2,t2,8
+    800006ae:	020384a7          	vse8.v	v9,(t2)
+    800006b2:	03a1                	addi	t2,t2,8
+    800006b4:	02038527          	vse8.v	v10,(t2)
+    800006b8:	03a1                	addi	t2,t2,8
+    800006ba:	020385a7          	vse8.v	v11,(t2)
+    800006be:	03a1                	addi	t2,t2,8
+    800006c0:	02038627          	vse8.v	v12,(t2)
+    800006c4:	03a1                	addi	t2,t2,8
+    800006c6:	020386a7          	vse8.v	v13,(t2)
+    800006ca:	03a1                	addi	t2,t2,8
+    800006cc:	02038727          	vse8.v	v14,(t2)
+    800006d0:	03a1                	addi	t2,t2,8
+    800006d2:	020387a7          	vse8.v	v15,(t2)
+    800006d6:	60a2                	ld	ra,8(sp)
+    800006d8:	6402                	ld	s0,0(sp)
+    800006da:	0141                	addi	sp,sp,16
+    800006dc:	8082                	ret
+
+Disassembly of section .text.startup:
+
+Disassembly of section .text._putc:
+
+Disassembly of section .text._halt:
+
+Disassembly of section .text._trm_init:
+
+Disassembly of section .text.__am_init_uartlite:
+
+Disassembly of section .text.__am_uartlite_putchar:
+
+Disassembly of section .text._out_null:
+
+Disassembly of section .text._out_rev:
+
+Disassembly of section .text._ntoa_long:
+
+Disassembly of section .text._etoa:
+
+Disassembly of section .text._ftoa:
+
+Disassembly of section .text._out_char:
+
+Disassembly of section .text._vsnprintf:
+
+Disassembly of section .text.printf_:
+
+offset 1562 size 196 b7593829050055ac82a66c8a8cc05043169958256094360ec5f2e1a83e2e1f0d

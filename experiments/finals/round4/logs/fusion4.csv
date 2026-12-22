@@ -1,0 +1,15 @@
+test,window,mode,cycles,minstret
+fusion4,0,u16,3658,1811
+fusion4,1,fu8,3821,2488
+fusion4,2,fu16,1810,1673
+fusion4,3,fu4,1849,1845
+fusion4,4,fu64,1637,1586
+fusion4,5,rvf,14779,4457
+fusion4,6,rv16,7185,4497
+fusion4,7,rv16,6848,4483
+fusion4,8,rvf,6895,4449
+fusion4,9,fu64,1623,1579
+fusion4,10,fu4,1536,1841
+fusion4,11,fu16,1725,1665
+fusion4,12,fu8,2213,2505
+fusion4,13,u16,1637,1810

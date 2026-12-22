@@ -82,6 +82,13 @@ def main():
     generate(src,out)
     print('Generated:',out,flush=True)
     if args.generate_only: return
+    tops=['csa_current','csa_fused','csa_hybrid_shared','csa_hybrid_split']
+    run_comparison(root,out,tops)
+
+def run_comparison(root,out,tops,jobs=2):
+    """Reuse the same mapping and mode STA for a generated four-way testbench."""
+    assert len(tops)==4 and tops[0]=='csa_current'
+
     lib=root/'vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib'; assert lib.is_file()
     yosys=shutil.which('yosys') or str(Path.home()/'tools/oss-cad-suite/bin/yosys')
     sta=os.environ.get('STA_BIN') or shutil.which('sta') or '/nix/store/3w50bq2pdjvn3sapk4j221phjhdmbcnd-opensta/bin/sta'
@@ -94,8 +101,7 @@ def main():
         if proc.returncode or re.search(r'(?im)^\s*error\s*:',s):
             print(s[-4000:]); raise SystemExit(f'FAILED: {log}')
         return s
-    tops=['csa_current','csa_fused','csa_hybrid_shared','csa_hybrid_split']
-    run('verify-build',['verilator','--binary','--timing','-j','2','-Wno-fatal','--top-module','tb','--Mdir','obj_tb',*[t+'.sv' for t in tops],'tb.sv'])
+    run('verify-build',['verilator','--binary','--timing','-j',str(jobs),'-Wno-fatal','--top-module','tb','--Mdir','obj_tb',*[t+'.sv' for t in tops],'tb.sv'])
     s=run('verify',['./obj_tb/Vtb']); assert 'CSA HYBRID ALL PASS' in s; print(s,flush=True)
     results={}
     for top in tops:

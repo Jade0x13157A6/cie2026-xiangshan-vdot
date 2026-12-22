@@ -1,0 +1,11 @@
+/home/jade/work/xiangshan-vdot/r5base.ev3Oz5J4
+0b5447e7a68753ce1792d393c0c1c78e9dcc1ef061728f4c9ba971a2b152e3b4  round4/archive.sha256
+round4/archive.sha256: OK
+PASS 2 observer replays, 22 exclusive categories
+PASS 14 frozen images, 10 matched performance boots, 3 alternating pairs
+PASS Host 128 tokens, independent AM NEMU 6 and 16 steps in both modes, dual-8 XiangShan Difftest 6 and 16
+PASS eight-multiplier swg fallback 249221 229739
+R3 and R4 verified
+3.8G	/home/jade/work/xiangshan-vdot/r5base.ev3Oz5J4/tree
+9997 /home/jade/work/xiangshan-vdot/r5base.ev3Oz5J4/files.sha256
+VERIFIED

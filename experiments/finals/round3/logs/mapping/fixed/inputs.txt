@@ -1,0 +1,6 @@
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+2.7.0
+
+8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1  /home/jade/work/xiangshan-vdot/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib
+6710077f5f66e43fcb9993d501d605c2a9a99549566ad74fa987bc839a803c89  /home/jade/work/xiangshan-vdot/ppa.qc8DsO/fixed/abc.constr
+0d9c3e358330f92c4e2a4ae42cc8422687d6a11f2a372b51fde3c5e1b8c427d2  /home/jade/work/xiangshan-vdot/fix.o4o5ogfq/build/vdot-csa/VIAluFix.v

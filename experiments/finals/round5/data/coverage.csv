@@ -1,0 +1,23 @@
+scope,Dense,Sparse,DenseACC,SparseACC,VDOT2ACC,evidence
+Signed INT8,P,P,P,P,P,regs.py-128 + screen-regs
+Accumulator wrap,X,X,N,N,N,transition including signed boundaries
+Two independent outputs,X,P,X,P,P,branch + regs + screen-regs
+"Zero VL, illegal form",P,P,P,P,P,corner (E16) + regular + screen-trap
+Dense VL=0 legal keep,N,X,X,X,X,transition
+"SEW, LMUL",P,P,P,P,P,regular + screen-trap
+VL / vstart traps,X,P,P,P,P,regular + screen-trap
+Bad mask vm=0,P,P,P,P,P,vm + screen-trap
+"Tail clear, active write",P,P,P,P,P,regs + screen-regs whole register
+Both ta/ma and tu/mu,N,N,N,N,N,"transition mixed chain, compare endpoint"
+Bad 2:4 metadata,X,P,X,P,X,metadata
+"All masks, NEMU only",X,N,X,N,X,"masks65536, earlier 4-op NEMU"
+Register aliases,P,P,P,P,P,regs + screen-regs
+RAW / back to back,P,P,P,P,P,branch + screen-issue + regs
+mcause/mepc/mtval,P,P,P,P,P,trap.py + screen-trap
+CSR and vd on trap,P,P,P,P,P,trap.py + screen-trap
+Branch mode switch,P,P,P,P,N,branch + transition
+Measured mispredict count,U,U,U,U,U,no event trace
+Standard RVV mix,P,P,P,P,P,branch + screen + rv2
+Real GEMV on final DUT,U,U,P,P,P,"W1/W2 + s24x2, compat workload"
+Full model on final DUT,U,U,P,U,P,old/swg + zero
+16-token feedback + KV,U,U,U,U,P,rtl16 + nemu16

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="550" viewBox="0 0 1120 550"><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="28" fill="#15314A" font-weight="bold">04    Resident activation schedule  /  K = 64</text>
+<text x="32" y="79" text-anchor="start" font-size="16" fill="#275DAB" font-weight="normal">Excerpt from shanhai_dot2_zero   •   program order, not measured issue slots</text>
+<rect x="32" y="110" width="184" height="55" rx="5" fill="#00776D"/>
+<text x="124.0" y="143.11" text-anchor="middle" font-size="17" fill="white" font-weight="bold">v0 – v7</text>
+<rect x="222" y="110" width="860" height="55" rx="5" fill="#E9F0F6"/>
+<text x="652.0" y="143.11" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">8 activation chunks loaded once before the row loop</text>
+<rect x="32" y="171" width="184" height="55" rx="5" fill="#275DAB"/>
+<text x="124.0" y="204.11" text-anchor="middle" font-size="17" fill="white" font-weight="bold">v8 – v15</text>
+<rect x="222" y="171" width="860" height="55" rx="5" fill="#E9F0F6"/>
+<text x="652.0" y="204.11" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">Clear 8 accumulators with one e32, m8 vector move</text>
+<rect x="32" y="232" width="184" height="55" rx="5" fill="#275DAB"/>
+<text x="124.0" y="265.11" text-anchor="middle" font-size="17" fill="white" font-weight="bold">v16 – v23</text>
+<rect x="222" y="232" width="860" height="55" rx="5" fill="#E9F0F6"/>
+<text x="652.0" y="265.11" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">Load 128 B  →  update v8, v12, v9, v13, v10, v14, v11, v15</text>
+<rect x="32" y="293" width="184" height="55" rx="5" fill="#275DAB"/>
+<text x="124.0" y="326.11" text-anchor="middle" font-size="17" fill="white" font-weight="bold">v24 – v31</text>
+<rect x="222" y="293" width="860" height="55" rx="5" fill="#E9F0F6"/>
+<text x="652.0" y="326.11" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">Load next stripe  →  same interleaving with next shared activation</text>
+<rect x="32" y="354" width="184" height="55" rx="5" fill="#00776D"/>
+<text x="124.0" y="387.11" text-anchor="middle" font-size="17" fill="white" font-weight="bold">v8 – v11</text>
+<rect x="222" y="354" width="860" height="55" rx="5" fill="#E9F0F6"/>
+<text x="652.0" y="387.11" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">4 × slideup by two words  →  packed group of 16 results</text>
+<rect x="32" y="415" width="184" height="55" rx="5" fill="#275DAB"/>
+<text x="124.0" y="448.11" text-anchor="middle" font-size="17" fill="white" font-weight="bold">e32, m4</text>
+<rect x="222" y="415" width="860" height="55" rx="5" fill="#E9F0F6"/>
+<text x="652.0" y="448.11" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">Set actual row VL  →  convert, scale per row, scale by input, store</text>
+<text x="34" y="515" text-anchor="start" font-size="17" fill="#15314A" font-weight="normal">W2 uses a different K path.  Count in a 16-step guest window at position 0: 16,448 dual dot instructions.</text>
+</g></svg>

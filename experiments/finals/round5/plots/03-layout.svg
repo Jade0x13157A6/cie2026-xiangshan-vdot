@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="539" viewBox="0 0 1120 539"><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="28" fill="#15314A" font-weight="bold">03    Packed matrix tile  /  K step of eight</text>
+<text x="32" y="79" text-anchor="start" font-size="16" fill="#275DAB" font-weight="normal">zero  •  16 rows per group  •  128 contiguous weight bytes  •  two rows per register</text>
+<rect x="34" y="127" width="123" height="51" rx="5" fill="#275DAB"/>
+<text x="95.5" y="157.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 0   ×8</text>
+<rect x="34" y="184" width="123" height="51" rx="5" fill="#00776D"/>
+<text x="95.5" y="214.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 1   ×8</text>
+<text x="95" y="268" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">v16</text>
+<path d="M95,292 L95,320" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="166" y="127" width="123" height="51" rx="5" fill="#275DAB"/>
+<text x="227.5" y="157.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 2   ×8</text>
+<rect x="166" y="184" width="123" height="51" rx="5" fill="#00776D"/>
+<text x="227.5" y="214.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 3   ×8</text>
+<text x="227" y="268" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">v17</text>
+<path d="M227,292 L227,320" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="298" y="127" width="123" height="51" rx="5" fill="#275DAB"/>
+<text x="359.5" y="157.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 4   ×8</text>
+<rect x="298" y="184" width="123" height="51" rx="5" fill="#00776D"/>
+<text x="359.5" y="214.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 5   ×8</text>
+<text x="359" y="268" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">v18</text>
+<path d="M359,292 L359,320" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="430" y="127" width="123" height="51" rx="5" fill="#275DAB"/>
+<text x="491.5" y="157.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 6   ×8</text>
+<rect x="430" y="184" width="123" height="51" rx="5" fill="#00776D"/>
+<text x="491.5" y="214.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 7   ×8</text>
+<text x="491" y="268" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">v19</text>
+<path d="M491,292 L491,320" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="562" y="127" width="123" height="51" rx="5" fill="#275DAB"/>
+<text x="623.5" y="157.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 8   ×8</text>
+<rect x="562" y="184" width="123" height="51" rx="5" fill="#00776D"/>
+<text x="623.5" y="214.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 9   ×8</text>
+<text x="623" y="268" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">v20</text>
+<path d="M623,292 L623,320" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="694" y="127" width="123" height="51" rx="5" fill="#275DAB"/>
+<text x="755.5" y="157.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 10   ×8</text>
+<rect x="694" y="184" width="123" height="51" rx="5" fill="#00776D"/>
+<text x="755.5" y="214.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 11   ×8</text>
+<text x="755" y="268" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">v21</text>
+<path d="M755,292 L755,320" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="826" y="127" width="123" height="51" rx="5" fill="#275DAB"/>
+<text x="887.5" y="157.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 12   ×8</text>
+<rect x="826" y="184" width="123" height="51" rx="5" fill="#00776D"/>
+<text x="887.5" y="214.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 13   ×8</text>
+<text x="887" y="268" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">v22</text>
+<path d="M887,292 L887,320" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="958" y="127" width="123" height="51" rx="5" fill="#275DAB"/>
+<text x="1019.5" y="157.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 14   ×8</text>
+<rect x="958" y="184" width="123" height="51" rx="5" fill="#00776D"/>
+<text x="1019.5" y="214.78" text-anchor="middle" font-size="16" fill="white" font-weight="bold">row 15   ×8</text>
+<text x="1019" y="268" text-anchor="middle" font-size="16" fill="#15314A" font-weight="bold">v23</text>
+<path d="M1019,292 L1019,320" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="34" y="320" width="1047" height="53" rx="5" fill="#E9F0F6"/>
+<text x="557.5" y="352.11" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">One activation vector   •   a[k ... k+7]   •   shared across all 16 rows</text>
+<text x="34" y="421" text-anchor="start" font-size="17" fill="#15314A" font-weight="normal">Offset within stripe = 128 × floor(k / 8) + 8 × row + k mod 8</text>
+<text x="34" y="460" text-anchor="start" font-size="17" fill="#15314A" font-weight="normal">Rows round up to 16.  K rounds up to 16.  Zero padding and dynamic result VL preserve the 172 tail.</text>
+</g></svg>

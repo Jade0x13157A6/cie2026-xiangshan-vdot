@@ -1,0 +1,13 @@
+2026-12-20T05:54:30+01:00
+c9ea86b0604b302fc23fd098736c9d8732d1e6cb
+Python 3.14.4
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Icarus Verilog version 14.0 (devel) (s20260301-328-geda9fdcd1-dirty)
+Verilator 5.051 devel rev v5.050-102-ga6f4dd031 (mod)
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+26Q3 
+2.7.0
+16d74f4ca5a21002f2e1e893c6fd2892e67d3de165b3780daa79188de95ef571  ../../../r2core.h79b0l4i/build/emu
+d0ccab2df82337b60ae918dcb55baf86a0c7403c760e705771b126d451da0aff  ../../../xs-env/XiangShan/build/emu
+148d5aade556b6d5441ec38a8d3b04534fa721bb364015de4890b647b8227bae  ../../../xs-env/NEMU/build/riscv64-nemu-interpreter-so

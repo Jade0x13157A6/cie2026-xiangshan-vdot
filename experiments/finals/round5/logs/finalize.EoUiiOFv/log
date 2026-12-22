@@ -1,0 +1,38 @@
+PASS entry syntax, documentation links, SVG, dependency list, matrix schema, file inventory
+Output /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/finalize.EoUiiOFv/linkage
+	linux-vdso.so.1 (0x0000786e252c4000)
+	libsqlite3.so => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libsqlite3.so (0x0000786e1fa64000)
+	libz.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libz.so.1 (0x0000786e2529d000)
+	libzstd.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libzstd.so.1 (0x0000786e1f98f000)
+	libdl.so.2 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libdl.so.2 (0x0000786e25298000)
+	libpthread.so.0 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libpthread.so.0 (0x0000786e25293000)
+	libatomic.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libatomic.so.1 (0x0000786e25285000)
+	libstdc++.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libstdc++.so.6 (0x0000786e1f600000)
+	libm.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libm.so.6 (0x0000786e1f897000)
+	libgcc_s.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libgcc_s.so.1 (0x0000786e1f5d3000)
+	libc.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libc.so.6 (0x0000786e1f200000)
+	/nix/store/m07h00fl6538s4gavrp66a20ka4hg7fy-glibc-2.42-67/lib/ld-linux-x86-64.so.2 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/ld-linux-x86-64.so.2 (0x0000786e252c6000)
+	linux-vdso.so.1 (0x0000709339081000)
+	libsqlite3.so => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libsqlite3.so (0x0000709338edd000)
+	libz.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libz.so.1 (0x0000709338ebe000)
+	libzstd.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libzstd.so.1 (0x000070933372b000)
+	libdl.so.2 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libdl.so.2 (0x0000709338eb9000)
+	libpthread.so.0 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libpthread.so.0 (0x0000709338eb4000)
+	libatomic.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libatomic.so.1 (0x0000709338ea6000)
+	libstdc++.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libstdc++.so.6 (0x0000709333400000)
+	libm.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libm.so.6 (0x0000709333308000)
+	libgcc_s.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libgcc_s.so.1 (0x00007093336fe000)
+	libc.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libc.so.6 (0x0000709333000000)
+	/nix/store/m07h00fl6538s4gavrp66a20ka4hg7fy-glibc-2.42-67/lib/ld-linux-x86-64.so.2 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/ld-linux-x86-64.so.2 (0x0000709339083000)
+	linux-vdso.so.1 (0x00007a721b2ca000)
+	libstdc++.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libstdc++.so.6 (0x00007a71cb400000)
+	libgcc_s.so.1 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libgcc_s.so.1 (0x00007a721b295000)
+	libc.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libc.so.6 (0x00007a71cb000000)
+	libm.so.6 => /home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/libm.so.6 (0x00007a721b19d000)
+	/home/jade/work/xiangshan-vdot/r5final.20261222/round5/runtime/lib/ld-linux-x86-64.so.2 (0x00007a721b2cc000)
+PASS package-local ELF dependencies pair-emu 11
+PASS package-local ELF dependencies fixed-emu 11
+PASS package-local ELF dependencies riscv64-nemu-interpreter-so 4
+2e9dab23e9e2c43300da6acfae55d15a43054b0ffee36fda7ba061c283a08171  archive.sha256
+277 archive.sha256
+320M	.

@@ -1,0 +1,14 @@
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+numpy 2.3.5 steps 64 pilot False
+523c45464aa6cc30bccfc9e15420bc7252e5a7455bc8a6b56ad3a877d781e13e  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d/0-fixed-orig.bin
+523c45464aa6cc30bccfc9e15420bc7252e5a7455bc8a6b56ad3a877d781e13e  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d/0-fixed-opt.bin
+523c45464aa6cc30bccfc9e15420bc7252e5a7455bc8a6b56ad3a877d781e13e  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d/0-greedy-orig.bin
+523c45464aa6cc30bccfc9e15420bc7252e5a7455bc8a6b56ad3a877d781e13e  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d/0-greedy-opt.bin
+numpy 2.3.5 steps 64 pilot False
+54f7a451272e29d71103fb9f8145d8df669a18c9143b14d1d1d1ecde9a0b163d  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d/16-fixed-orig.bin
+54f7a451272e29d71103fb9f8145d8df669a18c9143b14d1d1d1ecde9a0b163d  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d/16-fixed-opt.bin
+54f7a451272e29d71103fb9f8145d8df669a18c9143b14d1d1d1ecde9a0b163d  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d/16-greedy-orig.bin
+54f7a451272e29d71103fb9f8145d8df669a18c9143b14d1d1d1ecde9a0b163d  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../host.5YvQ8d/16-greedy-opt.bin
+0 [1, 403, 407] 'Once upon'
+16 [1, 403, 407] 'Once upon'

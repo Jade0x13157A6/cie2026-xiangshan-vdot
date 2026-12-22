@@ -1,0 +1,37 @@
+mode,N,cycles_min,cycles_med,cycles_max,ins_min,ins_med,ins_max,speedup
+u16,1,169295,169295,169295,112519,112519,112519,2.216143
+swg,1,249221,249221,249221,229739,229739,229739,1.505419
+old,1,269957,269957,269957,311979,311979,311979,1.389784
+rv2,3,375182,375182,375182,158795,158795,158795,1.0
+zero,3,166330,166330,166330,84750,84750,84750,2.255648
+design,cells,dff,total_um2,seq_um2,comb_um2,setup_ns,period_minus_slack_ns,dot_slack_ns
+original,38120,1275,47406.52,5765.55,41640.97,6.2399,3.7601,
+dense_csa,42113,1295,52164.728,5855.99,46308.738,6.5122,3.4878,8.1208
+sparse,42716,1335,52821.482,6036.87,46784.612,6.27,3.73,7.9234
+stage3,42752,1335,52685.822,6036.87,46648.952,6.2282,3.7718,7.887
+stage4,43198,1375,53342.044,6217.75,47124.294,6.3264,3.6736,7.0977
+fixed,43209,1375,53507.23,6217.75,47289.48,6.2418,3.7582,7.1344
+pair,47283,1407,58136.428,6362.454,51773.974,6.3964,3.6036,7.1049
+scope,Dense,Sparse,DenseACC,SparseACC,VDOT2ACC,evidence
+Signed INT8,P,P,P,P,P,regs.py-128 + screen-regs
+Accumulator wrap,X,X,N,N,N,transition including signed boundaries
+Two independent outputs,X,P,X,P,P,branch + regs + screen-regs
+"Zero VL, illegal form",P,P,P,P,P,corner (E16) + regular + screen-trap
+Dense VL=0 legal keep,N,X,X,X,X,transition
+"SEW, LMUL",P,P,P,P,P,regular + screen-trap
+VL / vstart traps,X,P,P,P,P,regular + screen-trap
+Bad mask vm=0,P,P,P,P,P,vm + screen-trap
+"Tail clear, active write",P,P,P,P,P,regs + screen-regs whole register
+Both ta/ma and tu/mu,N,N,N,N,N,"transition mixed chain, compare endpoint"
+Bad 2:4 metadata,X,P,X,P,X,metadata
+"All masks, NEMU only",X,N,X,N,X,"masks65536, earlier 4-op NEMU"
+Register aliases,P,P,P,P,P,regs + screen-regs
+RAW / back to back,P,P,P,P,P,branch + screen-issue + regs
+mcause/mepc/mtval,P,P,P,P,P,trap.py + screen-trap
+CSR and vd on trap,P,P,P,P,P,trap.py + screen-trap
+Branch mode switch,P,P,P,P,N,branch + transition
+Measured mispredict count,U,U,U,U,U,no event trace
+Standard RVV mix,P,P,P,P,P,branch + screen + rv2
+Real GEMV on final DUT,U,U,P,P,P,"W1/W2 + s24x2, compat workload"
+Full model on final DUT,U,U,P,U,P,old/swg + zero
+16-token feedback + KV,U,U,U,U,P,rtl16 + nemu16

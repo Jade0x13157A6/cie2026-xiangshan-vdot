@@ -1,0 +1,174 @@
+[WARNING ORD-2056] The following 1 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  TAPCELL_X1
+Design area 59112 um^2 42% utilization.
+worst slack max 5.6535
+worst slack min 0.0350
+tns max 0.0000
+tns min 0.0000
+Startpoint: io_in_bits_data_src_1[90] (input port clocked by core_clk)
+Endpoint: u_42613 (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ io_in_bits_data_src_1[90] (in)
+   0.0416    0.0416 ^ hold2642/Z (CLKBUF_X1)
+   0.0863    0.1279 ^ u_40102/Z (BUF_X1)
+   0.0873    0.2152 ^ u_40103/Z (MUX2_X1)
+   0.0325    0.2478 v u_41389/ZN (OAI21_X1)
+   0.0339    0.2817 ^ u_41391/ZN (AOI21_X1)
+   0.0140    0.2956 v u_41393/ZN (AOI21_X1)
+   0.0180    0.3136 ^ u_41399/ZN (OAI21_X1)
+   0.0000    0.3137 ^ u_42613/D (DFF_X1)
+             0.3137   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.2685    0.2685   clock network delay (propagated)
+   0.0000    0.2685   clock reconvergence pessimism
+             0.2685 ^ u_42613/CK (DFF_X1)
+   0.0102    0.2787   library hold time
+             0.2787   data required time
+-------------------------------------------------------------
+             0.2787   data required time
+            -0.3137   data arrival time
+-------------------------------------------------------------
+             0.0350   slack (MET)
+
+
+Startpoint: io_in_bits_ctrl_fuOpType[4] (input port clocked by core_clk)
+Endpoint: u_42592 (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ io_in_bits_ctrl_fuOpType[4] (in)
+   0.0426    0.0426 ^ hold5283/Z (CLKBUF_X1)
+   0.0320    0.0746 ^ hold1853/Z (CLKBUF_X1)
+   0.0846    0.1593 ^ u_39559/Z (BUF_X1)
+   0.0890    0.2483 ^ hold1854/Z (CLKBUF_X1)
+   0.0344    0.2828 v u_39635/ZN (INV_X1)
+   0.0984    0.3812 ^ u_39685/ZN (NOR2_X1)
+   0.1366    0.5178 v u_39686/ZN (NAND2_X1)
+   0.1113    0.6292 ^ u_39692/ZN (NOR2_X2)
+   0.0207    0.6498 v u_39724/ZN (NOR2_X2)
+   0.0414    0.6912 v u_39981/ZN (AND4_X2)
+   0.0311    0.7223 v u_39982/Z (BUF_X4)
+   0.0570    0.7793 v u_40832/Z (MUX2_X1)
+   0.1107    0.8900 v u_40833/Z (MUX2_X1)
+   0.0568    0.9467 ^ u_40834/ZN (AOI22_X1)
+   0.0374    0.9841 ^ hold2436/Z (CLKBUF_X1)
+   0.0429    1.0270 ^ u_40835/ZN (XNOR2_X1)
+   0.0386    1.0656 ^ hold2437/Z (CLKBUF_X1)
+   0.0425    1.1081 ^ u_40837/Z (XOR2_X1)
+   0.0346    1.1427 ^ hold2438/Z (CLKBUF_X1)
+   0.0142    1.1569 v u_40838/ZN (INV_X1)
+   0.0424    1.1993 ^ u_40945/ZN (OAI21_X2)
+   0.0212    1.2205 v u_40947/ZN (AOI21_X4)
+   0.0356    1.2560 ^ u_40949/ZN (OAI21_X4)
+   0.0207    1.2767 v u_40950/ZN (AOI21_X4)
+   0.0444    1.3211 ^ u_40951/ZN (OAI21_X4)
+   0.0262    1.3473 v u_40953/ZN (AOI211_X2)
+   0.1047    1.4520 ^ u_41024/ZN (OAI33_X1)
+   0.0417    1.4938 v u_41026/ZN (AOI21_X1)
+   0.0469    1.5407 ^ u_41027/ZN (OAI21_X2)
+   0.0204    1.5610 v u_41029/ZN (AOI21_X2)
+   0.0397    1.6007 ^ u_41032/ZN (OAI21_X2)
+   0.0275    1.6282 v u_41033/ZN (AOI21_X2)
+   0.0399    1.6681 ^ u_41034/ZN (OAI21_X4)
+   0.0207    1.6888 v u_41036/ZN (AOI21_X4)
+   0.0638    1.7526 v hold1697/Z (CLKBUF_X1)
+   0.0692    1.8219 v u_41087/Z (MUX2_X2)
+   0.0443    1.8662 ^ u_41089/ZN (OAI21_X2)
+   0.0196    1.8858 v u_41092/ZN (AOI211_X2)
+   0.1351    2.0209 ^ u_41093/ZN (OAI33_X1)
+   0.0391    2.0600 v u_41095/ZN (OAI211_X2)
+   0.0487    2.1086 ^ u_41096/ZN (AOI21_X2)
+   0.0270    2.1356 v u_41100/ZN (OAI21_X1)
+   0.0437    2.1794 v u_41101/ZN (AND3_X1)
+   0.1097    2.2891 ^ u_41142/ZN (OAI33_X1)
+   0.0437    2.3328 v u_41145/ZN (AOI21_X1)
+   0.0518    2.3846 ^ u_41146/ZN (OAI21_X2)
+   0.0220    2.4066 v u_41149/ZN (AOI21_X2)
+   0.0371    2.4437 ^ u_41151/ZN (OAI21_X2)
+   0.0186    2.4623 v u_41152/ZN (AOI21_X2)
+   0.0450    2.5073 ^ u_41153/ZN (OAI21_X2)
+   0.0213    2.5286 v u_41154/ZN (AOI211_X2)
+   0.1382    2.6669 ^ u_41188/ZN (OAI33_X1)
+   0.0293    2.6962 v u_41191/ZN (AOI21_X2)
+   0.0575    2.7537 ^ u_41192/ZN (OAI21_X2)
+   0.0216    2.7753 v u_41195/ZN (AOI21_X4)
+   0.0353    2.8106 ^ u_41196/ZN (OAI21_X4)
+   0.0213    2.8319 v u_41197/ZN (AOI21_X2)
+   0.0488    2.8807 ^ u_41198/ZN (OAI21_X2)
+   0.0278    2.9085 v u_41201/ZN (AOI211_X1)
+   0.1373    3.0459 ^ u_41235/ZN (OAI33_X1)
+   0.0299    3.0758 v u_41237/ZN (AOI21_X2)
+   0.0545    3.1303 ^ u_41238/ZN (OAI21_X2)
+   0.0220    3.1522 v u_41240/ZN (AOI21_X4)
+   0.0367    3.1889 ^ u_41241/ZN (OAI21_X4)
+   0.0210    3.2099 v u_41242/ZN (AOI211_X2)
+   0.1138    3.3237 ^ u_41243/ZN (OAI33_X1)
+   0.0411    3.3648 ^ max_cap31/Z (BUF_X2)
+   0.0312    3.3961 v u_41275/ZN (AOI22_X1)
+   0.0504    3.4464 ^ u_41278/ZN (OAI21_X2)
+   0.0205    3.4669 v u_41280/ZN (AOI211_X2)
+   0.1100    3.5769 ^ u_41281/ZN (OAI33_X1)
+   0.0404    3.6173 v u_41282/ZN (AOI21_X1)
+   0.0455    3.6628 ^ u_41283/ZN (OAI21_X2)
+   0.0245    3.6873 v u_41284/ZN (AOI21_X2)
+   0.0397    3.7270 ^ u_41287/ZN (OAI21_X4)
+   0.0231    3.7501 v u_41288/ZN (AOI21_X2)
+   0.0459    3.7960 ^ u_41290/ZN (OAI21_X2)
+   0.0242    3.8202 v u_41292/ZN (AOI211_X2)
+   0.0898    3.9100 ^ u_41293/ZN (OAI33_X1)
+   0.0395    3.9495 v u_41294/ZN (AOI21_X1)
+   0.0484    3.9979 ^ u_41296/ZN (OAI21_X2)
+   0.0202    4.0182 v u_41333/ZN (AOI21_X4)
+   0.0365    4.0547 ^ u_41335/ZN (OAI21_X4)
+   0.0841    4.1388 ^ u_41340/Z (XOR2_X2)
+   0.0496    4.1883 v u_41341/ZN (XNOR2_X2)
+   0.1270    4.3153 ^ u_41594/ZN (AOI221_X2)
+   0.0633    4.3787 ^ u_41595/Z (BUF_X2)
+   0.0172    4.3959 v u_41614/ZN (AOI21_X1)
+   0.0324    4.4283 v hold2136/Z (CLKBUF_X1)
+   0.0193    4.4476 ^ u_41616/ZN (OAI21_X1)
+   0.0355    4.4831 ^ hold2137/Z (CLKBUF_X1)
+   0.0290    4.5121 v u_41620/ZN (OAI221_X1)
+   0.0329    4.5451 v hold2138/Z (CLKBUF_X1)
+   0.0000    4.5451 v u_42592/D (DFF_X1)
+             4.5451   data arrival time
+
+  10.0000   10.0000   clock core_clk (rise edge)
+   0.2338   10.2338   clock network delay (propagated)
+   0.0000   10.2338   clock reconvergence pessimism
+            10.2338 ^ u_42592/CK (DFF_X1)
+  -0.0352   10.1986   library setup time
+            10.1986   data required time
+-------------------------------------------------------------
+            10.1986   data required time
+            -4.5451   data arrival time
+-------------------------------------------------------------
+             5.6535   slack (MET)
+
+
+Vectorless defaults only
+unannotated 174813
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           1.215297e-03 3.740601e-04 1.087359e-04 1.698093e-03   6.9%
+Combinational        9.381744e-03 1.157523e-02 1.206775e-03 2.216375e-02  90.3%
+Clock                2.856702e-04 3.737309e-04 9.798716e-06 6.691999e-04   2.7%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                1.088277e-02 1.232302e-02 1.325314e-03 2.453110e-02 100.0%
+                            44.4%        50.2%         5.4%

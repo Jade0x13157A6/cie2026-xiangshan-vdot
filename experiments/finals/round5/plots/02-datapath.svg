@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="512" viewBox="0 0 1120 512"><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="28" fill="#15314A" font-weight="bold">02    VDOT2ACC.VV  /  two independent reductions</text>
+<text x="32" y="79" text-anchor="start" font-size="16" fill="#275DAB" font-weight="normal">One instruction  •  three vector reads  •  one destination  •  no carry between words</text>
+<rect x="30" y="182" width="155" height="100" rx="5" fill="#275DAB"/>
+<text x="107.5" y="237.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">vs1[63:0]</text>
+<path d="M185,232 L240,185" stroke="#275DAB" stroke-width="2" fill="none"/>
+<path d="M395,185 L447,185" stroke="#275DAB" stroke-width="2" fill="none"/>
+<path d="M590,185 L654,185" stroke="#275DAB" stroke-width="2" fill="none"/>
+<path d="M800,185 L898,232" stroke="#275DAB" stroke-width="2" fill="none"/>
+<rect x="227" y="111" width="178" height="38" rx="5" fill="#E9F0F6"/>
+<text x="316.0" y="135.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">vs2[63:0]</text>
+<rect x="227" y="157" width="178" height="56" rx="5" fill="#275DAB"/>
+<text x="316.0" y="190.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">8 × INT8 MUL</text>
+<rect x="436" y="157" width="161" height="56" rx="5" fill="#E9F0F6"/>
+<text x="516.5" y="190.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">CSA → sum</text>
+<rect x="642" y="111" width="172" height="38" rx="5" fill="#E9F0F6"/>
+<text x="728.0" y="135.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">old vd[0]</text>
+<rect x="642" y="157" width="172" height="56" rx="5" fill="#275DAB"/>
+<text x="728.0" y="190.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">ADD mod 2³²</text>
+<path d="M185,232 L240,380" stroke="#00776D" stroke-width="2" fill="none"/>
+<path d="M395,380 L447,380" stroke="#00776D" stroke-width="2" fill="none"/>
+<path d="M590,380 L654,380" stroke="#00776D" stroke-width="2" fill="none"/>
+<path d="M800,380 L898,232" stroke="#00776D" stroke-width="2" fill="none"/>
+<rect x="227" y="306" width="178" height="38" rx="5" fill="#E9F0F6"/>
+<text x="316.0" y="330.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">vs2[127:64]</text>
+<rect x="227" y="352" width="178" height="56" rx="5" fill="#00776D"/>
+<text x="316.0" y="385.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">8 × INT8 MUL</text>
+<rect x="436" y="352" width="161" height="56" rx="5" fill="#E9F0F6"/>
+<text x="516.5" y="385.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">CSA → sum</text>
+<rect x="642" y="306" width="172" height="38" rx="5" fill="#E9F0F6"/>
+<text x="728.0" y="330.61" text-anchor="middle" font-size="17" fill="#15314A" font-weight="bold">old vd[1]</text>
+<rect x="642" y="352" width="172" height="56" rx="5" fill="#00776D"/>
+<text x="728.0" y="385.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">ADD mod 2³²</text>
+<rect x="889" y="166" width="200" height="132" rx="5" fill="#15314A"/>
+<text x="989.0" y="237.61" text-anchor="middle" font-size="17" fill="white" font-weight="bold">0⁶⁴ | hi | lo</text>
+<text x="34" y="458" text-anchor="start" font-size="17" fill="#15314A" font-weight="normal">Low bank shared with dense and sparse.  Upper weights gated.  High adder shared with SparseACC.</text>
+</g></svg>

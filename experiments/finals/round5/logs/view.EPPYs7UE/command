@@ -1,0 +1,1 @@
+env OPENROAD=/nix/store/6qbn5zjnnnyna6md4rsmiqw4y26y8556-openroad-26Q3/bin/openroad python3 -B round5/idle.py taskset -c 2 bash round5/view.sh ../../../r2phys.qlJkKUmX/global.odb 

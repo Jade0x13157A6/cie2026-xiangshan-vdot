@@ -1,0 +1,26 @@
+SET XS_PROJECT_ROOT: /home/jade/work/xiangshan-vdot/xs-env
+SET NOOP_HOME (XiangShan RTL Home): /home/jade/work/xiangshan-vdot/xs-env/XiangShan
+SET NEMU_HOME: /home/jade/work/xiangshan-vdot/xs-env/NEMU
+SET AM_HOME: /home/jade/work/xiangshan-vdot/xs-env/nexus-am
+SET DRAMSIM3_HOME: /home/jade/work/xiangshan-vdot/xs-env/DRAMsim3
+/home/jade/work/xiangshan-vdot/core-pilot.qnBkCo
+540dcdc3ee151d4cc8563871cf8efffbbba471b78b03c1eeec3961418a671d43  /home/jade/work/xiangshan-vdot/core-pilot.qnBkCo/main.c
+3f5437d193e8f8a582883232251ae065ed25c894c56b2b6daf5cd37580db9144  issue.py
+riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+make: Entering directory '/home/jade/work/xiangshan-vdot/core-pilot.qnBkCo'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/core-pilot.qnBkCo/amhome}
++ CC main.c
+/home/jade/work/xiangshan-vdot/core-pilot.qnBkCo/main.c: In function ‘main’:
+/home/jade/work/xiangshan-vdot/core-pilot.qnBkCo/main.c:155:1: error: this ‘for’ clause does not guard... [-Werror=misleading-indentation]
+  155 | for(int m=0;m<2;m++)for(int j=0;j<4;j++){printf("%d %d %lu %lu %lu\n",m,1<<j,c[m][j][0],c[m][j][1],c[m][j][2]);}return 0;}
+      | ^~~
+/home/jade/work/xiangshan-vdot/core-pilot.qnBkCo/main.c:155:113: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+  155 | for(int m=0;m<2;m++)for(int j=0;j<4;j++){printf("%d %d %lu %lu %lu\n",m,1<<j,c[m][j][0],c[m][j][1],c[m][j][2]);}return 0;}
+      |                                                                                                                 ^~~~~~
+cc1: all warnings being treated as errors
+make: *** [/home/jade/work/xiangshan-vdot/core-pilot.qnBkCo/amhome/Makefile.compile:29: /home/jade/work/xiangshan-vdot/core-pilot.qnBkCo/build/riscv64-xs//main.o] Error 1
+make: Leaving directory '/home/jade/work/xiangshan-vdot/core-pilot.qnBkCo'

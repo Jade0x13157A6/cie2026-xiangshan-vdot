@@ -1,0 +1,17 @@
+2026-12-20T20:13:47+01:00 {'ac': 1, 'capacity': 100, 'charge': 2490000, 'status': 'Full', 'mem': 6925, 'temp': 69.0}
+2026-12-20T20:13:47+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 BUILD_ONLY=1 bash core.sh round4/deploy.py old 2 rg2,sw4,peak,pair,align,identity,n4,heads8
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 identical outside 263172 bytes 1e007c2fa8615352c596ff3b7335cd50e97b8419da380e5358eb739ce03e6fd4
+2026-12-20T20:13:50+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 old
+2026-12-20T20:13:51+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 swg
+2026-12-20T20:13:52+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 u16
+2026-12-20T20:13:52+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 rv16
+2026-12-20T20:13:53+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 fu16
+2026-12-20T20:13:54+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 adapt
+2026-12-20T20:13:54+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 rvf
+2026-12-20T20:13:55+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 fu4
+2026-12-20T20:13:55+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 keep
+2026-12-20T20:13:56+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 zero
+2026-12-20T20:13:56+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 loop
+2026-12-20T20:13:57+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 rv1
+2026-12-20T20:13:57+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 rv2
+2026-12-20T20:13:58+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 rvloop

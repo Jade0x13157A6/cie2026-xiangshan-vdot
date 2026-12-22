@@ -1,0 +1,4 @@
+swg 9e45dd89ccee5db0b710cd682d00ac939b4f24c48c5de81d98e662226b91b1fc 0x8000145a 0x800016c0
+position 0 {"dot": 32896, "gemv": 90888, "steps": 115743, "vload": 8224, "vset": 888, "vstore": 3552}
+position 1 {"dot": 32896, "gemv": 90888, "pair": 20, "steps": 120643, "vload": 8224, "vset": 888, "vstore": 3552}
+PASS all logits, KV, greedy sequence [403, 407]

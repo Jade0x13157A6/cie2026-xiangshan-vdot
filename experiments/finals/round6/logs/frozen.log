@@ -1,0 +1,6 @@
+artifacts/rtl/fixed.v: OK
+artifacts/rtl/pair.v: OK
+constraints.tcl: OK
+patches/base/xiangshan.patch: OK
+patches/dual/xs.patch: OK
+pdk/NangateOpenCellLibrary_typical.lib: OK

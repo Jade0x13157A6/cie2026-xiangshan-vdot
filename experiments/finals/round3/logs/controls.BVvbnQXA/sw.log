@@ -1,0 +1,20 @@
+/home/jade/work/xiangshan-vdot/r3trial.PHwYm4DK
+16d74f4ca5a21002f2e1e893c6fd2892e67d3de165b3780daa79188de95ef571  /home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/emu
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+f496aa69e32e004a31f053ba964aaa1eb87a78d71d7a65ec987306e306f57a9a  /home/jade/work/xiangshan-vdot/r3images.78j3xhem/sw.bin
+/home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/emu -s 0 -C 850000 --diff /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so -i /home/jade/work/xiangshan-vdot/r3images.78j3xhem/sw.bin
+emu compiled at Jan  1 1980, 00:00:00
+Using seed = 0
+[WARNING] /home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/constantin.txt does not exist, so all constants default to initialized values.
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is /home/jade/work/xiangshan-vdot/r3images.78j3xhem/sw.bin
+The reference model is /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+mode=1 pos=0 token=403 cycles=161985 ins=143208
+mode=1 pos=1 token=407 cycles=154594 ins=149253
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 306852, cycleCnt = 336388, IPC = 0.912197
+[0m[34mSeed=0 Guest cycle spent: 336408 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 2695275ms
+[0m

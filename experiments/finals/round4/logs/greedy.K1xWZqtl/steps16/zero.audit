@@ -1,0 +1,18 @@
+zero 8eacea5671aa49fe95152a31b0695696dfb7ef2091d8c5218b30c21ddc826827 0x80002100 0x80002382
+position 0 {"dot": 16448, "gemv": 27480, "steps": 41458, "vload": 2966, "vset": 899, "vstore": 222}
+position 1 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 43438, "vload": 2966, "vset": 899, "vstore": 222}
+position 2 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 43732, "vload": 2966, "vset": 899, "vstore": 222}
+position 3 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 44257, "vload": 2966, "vset": 899, "vstore": 222}
+position 4 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 44726, "vload": 2966, "vset": 899, "vstore": 222}
+position 5 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 45097, "vload": 2966, "vset": 899, "vstore": 222}
+position 6 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 45433, "vload": 2966, "vset": 899, "vstore": 222}
+position 7 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 45832, "vload": 2966, "vset": 899, "vstore": 222}
+position 8 {"dot": 16448, "gemv": 27480, "pair": 20, "steps": 53017, "vload": 2966, "vset": 899, "vstore": 222}
+position 9 {"dot": 16448, "gemv": 27480, "pair": 20, "steps": 53207, "vload": 2966, "vset": 899, "vstore": 222}
+position 10 {"dot": 16448, "gemv": 27480, "pair": 20, "steps": 53481, "vload": 2966, "vset": 899, "vstore": 222}
+position 11 {"dot": 16448, "gemv": 27480, "pair": 20, "steps": 53832, "vload": 2966, "vset": 899, "vstore": 222}
+position 12 {"dot": 16448, "gemv": 27480, "pair": 20, "steps": 54071, "vload": 2966, "vset": 899, "vstore": 222}
+position 13 {"dot": 16448, "gemv": 27480, "pair": 20, "steps": 54261, "vload": 2966, "vset": 899, "vstore": 222}
+position 14 {"dot": 16448, "gemv": 27480, "pair": 20, "steps": 54619, "vload": 2966, "vset": 899, "vstore": 222}
+position 15 {"dot": 16448, "gemv": 27480, "pair": 20, "steps": 54362, "vload": 2966, "vset": 899, "vstore": 222}
+PASS all logits, KV, greedy sequence [403, 407, 261, 378, 432, 383, 286, 261, 376, 298, 315, 421, 395, 317, 426, 338]

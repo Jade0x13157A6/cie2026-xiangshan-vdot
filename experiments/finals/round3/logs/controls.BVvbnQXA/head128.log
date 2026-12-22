@@ -1,0 +1,21 @@
+/home/jade/work/xiangshan-vdot/r3run.ROskdYFx
+/home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/emu round3/attention.py 128
+16d74f4ca5a21002f2e1e893c6fd2892e67d3de165b3780daa79188de95ef571  /home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/emu
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+a63c8c020f14f48d6336e210c341f093f9138faeaa73ea637b71c99ef0527d1d  build/pilot-riscv64-xs.bin
+emu compiled at Jan  1 1980, 00:00:00
+Using seed = 0
+[WARNING] /home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/constantin.txt does not exist, so all constants default to initialized values.
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is build/pilot-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+n=128 rep=0 kv=232 qk=1841 soft=2235 value=1638 ins=3143
+n=128 rep=1 kv=108 qk=1060 soft=2200 value=958 ins=3149
+n=128 rep=2 kv=73 qk=1041 soft=2215 value=929 ins=3149
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 24716, cycleCnt = 43435, IPC = 0.569034
+[0m[34mSeed=0 Guest cycle spent: 43455 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 335005ms
+[0m

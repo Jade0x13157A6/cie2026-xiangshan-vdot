@@ -1,0 +1,11 @@
+/home/jade/work/xiangshan-vdot/r2deploy.bbxo3ce_
+Host greedy [403, 407, 261]
+/home/jade/work/xiangshan-vdot/nemu.lv6u_f0w
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+image 698396 6b8be86da796387c676367beadcc60689f4cca897f93be21e58bf4e8cdfc5962
+NEMU PASS rows cls tokens 3 both layouts; logits SHA256 c50359ca730c1f36f93de55b3377209584410f0eac4dad117b79346b5209b9d1

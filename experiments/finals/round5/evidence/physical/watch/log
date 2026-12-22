@@ -1,0 +1,25 @@
+2026-12-22T01:05:42+01:00 preflight 46.0 75.0 throttles 0
+2026-12-22T01:05:42+01:00 resumed 220280
+2026-12-22T01:05:42+01:00 {'throttle': 2000542, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 51.0, 'mem': 6163}
+2026-12-22T01:06:42+01:00 {'throttle': 2000542, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 67.0, 'mem': 6261}
+2026-12-22T01:07:43+01:00 {'throttle': 2000542, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 52.0, 'mem': 6143}
+2026-12-22T01:08:43+01:00 {'throttle': 2000542, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 52.0, 'mem': 6261}
+2026-12-22T01:09:31+01:00 throttle {'throttle': 2000552, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 53.0, 'mem': 6140}
+2026-12-22T01:09:43+01:00 {'throttle': 2000552, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 54.0, 'mem': 6181}
+2026-12-22T01:10:43+01:00 {'throttle': 2000552, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 54.0, 'mem': 6320}
+2026-12-22T01:11:43+01:00 {'throttle': 2000552, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 53.0, 'mem': 6348}
+2026-12-22T01:12:43+01:00 {'throttle': 2000552, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 54.0, 'mem': 6357}
+2026-12-22T01:13:15+01:00 throttle {'throttle': 2000570, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 55.0, 'mem': 6361}
+2026-12-22T01:13:43+01:00 {'throttle': 2000570, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 53.0, 'mem': 6362}
+2026-12-22T01:14:43+01:00 {'throttle': 2000570, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 59.0, 'mem': 6360}
+2026-12-22T01:15:35+01:00 throttle {'throttle': 2000572, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 56.0, 'mem': 6353}
+2026-12-22T01:15:43+01:00 {'throttle': 2000572, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 54.0, 'mem': 6353}
+2026-12-22T01:16:43+01:00 {'throttle': 2000572, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 54.0, 'mem': 6355}
+2026-12-22T01:17:43+01:00 {'throttle': 2000572, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 54.0, 'mem': 6342}
+2026-12-22T01:18:43+01:00 {'throttle': 2000572, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 53.0, 'mem': 6341}
+2026-12-22T01:19:43+01:00 {'throttle': 2000572, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 54.0, 'mem': 6332}
+2026-12-22T01:20:43+01:00 {'throttle': 2000572, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 52.0, 'mem': 6311}
+2026-12-22T01:21:43+01:00 {'throttle': 2000572, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 52.0, 'mem': 6313}
+2026-12-22T01:22:35+01:00 throttle {'throttle': 2000588, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 51.0, 'mem': 6322}
+2026-12-22T01:22:43+01:00 {'throttle': 2000588, 'ac': 1, 'bat': 100, 'state': 'Not charging', 'temp': 52.0, 'mem': 6322}
+2026-12-22T01:22:55+01:00 power or thermal limit

@@ -1,0 +1,1313 @@
+
+-- Executing script file `map.ys' --
+
+1. Executing SLANG frontend.
+Top level design units:
+    Dot
+
+
+Build succeeded: 0 errors, 0 warnings
+
+1.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `Dot.$498'.
+Cleaned up 0 empty switches.
+
+1.2. Executing TRIBUF pass.
+
+1.3. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+1.4. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+1.5. Executing PROC_INIT pass (extract init attributes).
+
+1.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+1.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+1.8. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+1.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+<suppressed ~18 debug messages>
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \Dot
+
+2.2. Analyzing design hierarchy..
+Top module:  \Dot
+Removed 0 unused modules.
+
+3. Executing FLATTEN pass (flatten design).
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 486 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 458 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 445 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 433 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 429 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+<suppressed ~171 debug messages>
+Removed a total of 57 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $268.
+    dead port 2/2 on $mux $268.
+    dead port 1/2 on $mux $262.
+    dead port 2/2 on $mux $262.
+    dead port 1/2 on $mux $256.
+    dead port 2/2 on $mux $256.
+    dead port 1/2 on $mux $250.
+    dead port 2/2 on $mux $250.
+    dead port 1/2 on $mux $244.
+    dead port 2/2 on $mux $244.
+    dead port 1/2 on $mux $238.
+    dead port 2/2 on $mux $238.
+    dead port 1/2 on $mux $232.
+    dead port 2/2 on $mux $232.
+    dead port 1/2 on $mux $226.
+    dead port 2/2 on $mux $226.
+Removed 16 multiplexer ports.
+<suppressed ~62 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+Performed a total of 0 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 421 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+4.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $driver$out ($dff) from module Dot (D = \data, Q = \out, rval = 64'0000000000000000000000000000000000000000000000000000000000000000).
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+Removed 1 unused cells and 169 unused wires.
+<suppressed ~165 debug messages>
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+<suppressed ~26 debug messages>
+
+4.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+4.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+Performed a total of 0 changes.
+
+4.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 231 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+4.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+Removed 0 unused cells and 18 unused wires.
+<suppressed ~1 debug messages>
+
+4.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+4.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+4.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+Performed a total of 0 changes.
+
+4.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 231 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+4.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+4.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+4.23. Finished fast OPT passes. (There is nothing left to do.)
+
+5. Printing statistics.
+
+=== Dot ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      295 wires
+     4481 wire bits
+      149 public wires
+     3123 public wire bits
+       11 ports
+      521 port bits
+      231 cells
+        6   $add_19
+        2   $add_32
+       16   $and_1
+       24   $and_19
+       24   $and_8
+        2   $dff_1
+        3   $eq_3
+       24   $eq_4
+        1   $gt_32
+        3   $logic_and_1
+        2   $logic_not_1
+        1   $logic_not_3
+       23   $logic_or_1
+       16   $mul_16
+        6   $mux_32
+       16   $mux_8
+        8   $not_1
+       16   $or_19
+       16   $or_8
+        1   $reduce_and_4
+        4   $reduce_or_2
+        1   $sdff_64
+       16   $xor_19
+
+6. Executing SYNTH pass.
+
+6.1. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1.1. Analyzing design hierarchy..
+Top module:  \Dot
+
+6.1.2. Analyzing design hierarchy..
+Top module:  \Dot
+Removed 0 unused modules.
+
+6.2. Executing PROC pass (convert processes to netlists).
+
+6.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+6.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+6.2.4. Executing PROC_INIT pass (extract init attributes).
+
+6.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+6.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+6.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+6.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+6.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+6.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.3. Executing CHECK pass (checking for obvious problems).
+Checking module Dot...
+Found and reported 0 problems.
+
+6.4. Executing FLATTEN pass (flatten design).
+
+6.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.7. Executing CHECK pass (checking for obvious problems).
+Checking module Dot...
+Found and reported 0 problems.
+
+6.8. Executing OPT pass (performing simple optimizations).
+
+6.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 231 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+6.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+Performed a total of 0 changes.
+
+6.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 231 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+6.9. Executing FSM pass (extract and optimize FSM).
+
+6.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+6.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+6.10. Executing OPT pass (performing simple optimizations).
+
+6.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 231 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+6.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+Performed a total of 0 changes.
+
+6.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 231 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.10.9. Finished fast OPT passes. (There is nothing left to do.)
+
+6.11. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 4) from port B of cell Dot.$9 ($eq).
+Removed top 1 bits (of 4) from port B of cell Dot.$10 ($eq).
+Removed top 1 bits (of 4) from port B of cell Dot.$12 ($eq).
+Removed top 2 bits (of 4) from port B of cell Dot.$22 ($eq).
+Removed top 1 bits (of 4) from port B of cell Dot.$23 ($eq).
+Removed top 1 bits (of 4) from port B of cell Dot.$25 ($eq).
+Removed top 2 bits (of 4) from port B of cell Dot.$35 ($eq).
+Removed top 1 bits (of 4) from port B of cell Dot.$36 ($eq).
+Removed top 1 bits (of 4) from port B of cell Dot.$38 ($eq).
+Removed top 2 bits (of 4) from port B of cell Dot.$48 ($eq).
+Removed top 1 bits (of 4) from port B of cell Dot.$49 ($eq).
+Removed top 1 bits (of 4) from port B of cell Dot.$51 ($eq).
+Removed top 29 bits (of 32) from port A of cell Dot.$60 ($gt).
+Removed top 29 bits (of 32) from port B of cell Dot.$60 ($gt).
+Converting cell Dot.$229 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$229 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$229 ($mul).
+Converting cell Dot.$235 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$235 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$235 ($mul).
+Converting cell Dot.$241 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$241 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$241 ($mul).
+Converting cell Dot.$247 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$247 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$247 ($mul).
+Converting cell Dot.$253 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$253 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$253 ($mul).
+Converting cell Dot.$259 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$259 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$259 ($mul).
+Converting cell Dot.$265 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$265 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$265 ($mul).
+Converting cell Dot.$271 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$271 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$271 ($mul).
+Converting cell Dot.$280 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$280 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$280 ($mul).
+Converting cell Dot.$289 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$289 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$289 ($mul).
+Converting cell Dot.$298 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$298 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$298 ($mul).
+Converting cell Dot.$307 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$307 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$307 ($mul).
+Converting cell Dot.$316 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$316 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$316 ($mul).
+Converting cell Dot.$325 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$325 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$325 ($mul).
+Converting cell Dot.$334 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$334 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$334 ($mul).
+Converting cell Dot.$343 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell Dot.$343 ($mul).
+Removed top 8 bits (of 16) from port B of cell Dot.$343 ($mul).
+Removed top 1 bits (of 19) from port Y of cell Dot.$353 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$353 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$353 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$363 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$363 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$363 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$382 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$382 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$382 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$392 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$392 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$392 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$411 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$411 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$411 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$421 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$421 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$421 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$440 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$440 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$440 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$450 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$450 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$450 ($or).
+Removed top 2 bits (of 3) from port B of cell Dot.$482 ($eq).
+Removed top 1 bits (of 3) from port B of cell Dot.$483 ($eq).
+Removed top 1 bits (of 19) from port Y of cell Dot.$351 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$351 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$351 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$352 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$352 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$352 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$361 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$361 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$361 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$362 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$362 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$362 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$380 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$380 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$380 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$381 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$381 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$381 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$390 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$390 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$390 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$391 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$391 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$391 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$409 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$409 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$409 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$410 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$410 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$410 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$419 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$419 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$419 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$420 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$420 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$420 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$438 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$438 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$438 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$439 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$439 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$439 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$448 ($or).
+Removed top 1 bits (of 19) from port A of cell Dot.$448 ($or).
+Removed top 1 bits (of 19) from port B of cell Dot.$448 ($or).
+Removed top 1 bits (of 19) from port Y of cell Dot.$449 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$449 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$449 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$349 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$349 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$349 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$350 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$350 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$350 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$359 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$359 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$359 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$360 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$360 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$360 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$378 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$378 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$378 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$379 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$379 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$379 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$388 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$388 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$388 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$389 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$389 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$389 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$407 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$407 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$407 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$408 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$408 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$408 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$417 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$417 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$417 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$418 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$418 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$418 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$436 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$436 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$436 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$437 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$437 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$437 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$446 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$446 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$446 ($and).
+Removed top 1 bits (of 19) from port Y of cell Dot.$447 ($and).
+Removed top 1 bits (of 19) from port A of cell Dot.$447 ($and).
+Removed top 1 bits (of 19) from port B of cell Dot.$447 ($and).
+Removed top 1 bits (of 19) from wire Dot.$360y.
+Removed top 1 bits (of 19) from wire Dot.$407y.
+Removed top 1 bits (of 19) from wire Dot.$408y.
+Removed top 1 bits (of 19) from wire Dot.$409y.
+Removed top 1 bits (of 19) from wire Dot.$410y.
+Removed top 1 bits (of 19) from wire Dot.$411y.
+Removed top 1 bits (of 19) from wire Dot.$361y.
+Removed top 1 bits (of 19) from wire Dot.$362y.
+Removed top 1 bits (of 19) from wire Dot.$417y.
+Removed top 1 bits (of 19) from wire Dot.$418y.
+Removed top 1 bits (of 19) from wire Dot.$419y.
+Removed top 1 bits (of 19) from wire Dot.$420y.
+Removed top 1 bits (of 19) from wire Dot.$421y.
+Removed top 1 bits (of 19) from wire Dot.$363y.
+Removed top 1 bits (of 19) from wire Dot.$349y.
+Removed top 1 bits (of 19) from wire Dot.$350y.
+Removed top 1 bits (of 19) from wire Dot.$359y.
+Removed top 1 bits (of 19) from wire Dot.$351y.
+Removed top 1 bits (of 19) from wire Dot.$436y.
+Removed top 1 bits (of 19) from wire Dot.$437y.
+Removed top 1 bits (of 19) from wire Dot.$438y.
+Removed top 1 bits (of 19) from wire Dot.$439y.
+Removed top 1 bits (of 19) from wire Dot.$440y.
+Removed top 1 bits (of 19) from wire Dot.$352y.
+Removed top 1 bits (of 19) from wire Dot.$446y.
+Removed top 1 bits (of 19) from wire Dot.$447y.
+Removed top 1 bits (of 19) from wire Dot.$448y.
+Removed top 1 bits (of 19) from wire Dot.$449y.
+Removed top 1 bits (of 19) from wire Dot.$450y.
+Removed top 1 bits (of 19) from wire Dot.$378y.
+Removed top 1 bits (of 19) from wire Dot.$392y.
+Removed top 1 bits (of 19) from wire Dot.$391y.
+Removed top 1 bits (of 19) from wire Dot.$379y.
+Removed top 1 bits (of 19) from wire Dot.$380y.
+Removed top 1 bits (of 19) from wire Dot.$381y.
+Removed top 1 bits (of 19) from wire Dot.$382y.
+Removed top 1 bits (of 19) from wire Dot.$353y.
+Removed top 1 bits (of 19) from wire Dot.$388y.
+Removed top 1 bits (of 19) from wire Dot.$389y.
+Removed top 1 bits (of 19) from wire Dot.$390y.
+
+6.12. Executing PEEPOPT pass (run peephole optimizers).
+
+6.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+Removed 0 unused cells and 48 unused wires.
+<suppressed ~1 debug messages>
+
+6.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module Dot:
+  creating $macc model for $229 ($mul).
+  creating $macc model for $316 ($mul).
+  creating $macc model for $241 ($mul).
+  creating $macc model for $235 ($mul).
+  creating $macc model for $307 ($mul).
+  creating $macc model for $366 ($add).
+  creating $macc model for $298 ($mul).
+  creating $macc model for $247 ($mul).
+  creating $macc model for $475 ($add).
+  creating $macc model for $289 ($mul).
+  creating $macc model for $334 ($mul).
+  creating $macc model for $424 ($add).
+  creating $macc model for $325 ($mul).
+  creating $macc model for $453 ($add).
+  creating $macc model for $395 ($add).
+  creating $macc model for $280 ($mul).
+  creating $macc model for $472 ($add).
+  creating $macc model for $253 ($mul).
+  creating $macc model for $271 ($mul).
+  creating $macc model for $265 ($mul).
+  creating $macc model for $464 ($add).
+  creating $macc model for $343 ($mul).
+  creating $macc model for $259 ($mul).
+  creating $macc model for $462 ($add).
+  merging $macc model for $424 into $464.
+  merging $macc model for $453 into $464.
+  creating $alu model for $macc $472.
+  creating $alu model for $macc $395.
+  creating $alu model for $macc $462.
+  creating $alu model for $macc $475.
+  creating $alu model for $macc $366.
+  creating $macc cell for $253: $auto$alumacc.cc:382:replace_macc$42
+  creating $macc cell for $280: $auto$alumacc.cc:382:replace_macc$43
+  creating $macc cell for $271: $auto$alumacc.cc:382:replace_macc$44
+  creating $macc cell for $265: $auto$alumacc.cc:382:replace_macc$45
+  creating $macc cell for $325: $auto$alumacc.cc:382:replace_macc$46
+  creating $macc cell for $259: $auto$alumacc.cc:382:replace_macc$47
+  creating $macc cell for $334: $auto$alumacc.cc:382:replace_macc$48
+  creating $macc cell for $289: $auto$alumacc.cc:382:replace_macc$49
+  creating $macc cell for $464: $auto$alumacc.cc:382:replace_macc$50
+  creating $macc cell for $247: $auto$alumacc.cc:382:replace_macc$51
+  creating $macc cell for $298: $auto$alumacc.cc:382:replace_macc$52
+  creating $macc cell for $343: $auto$alumacc.cc:382:replace_macc$53
+  creating $macc cell for $307: $auto$alumacc.cc:382:replace_macc$54
+  creating $macc cell for $235: $auto$alumacc.cc:382:replace_macc$55
+  creating $macc cell for $241: $auto$alumacc.cc:382:replace_macc$56
+  creating $macc cell for $316: $auto$alumacc.cc:382:replace_macc$57
+  creating $macc cell for $229: $auto$alumacc.cc:382:replace_macc$58
+  creating $alu model for $60 ($gt): new $alu
+  creating $alu model for $4 ($eq): merged with $60.
+  creating $alu cell for $60, $4: $auto$alumacc.cc:512:replace_alu$60
+  creating $alu cell for $366: $auto$alumacc.cc:512:replace_alu$71
+  creating $alu cell for $475: $auto$alumacc.cc:512:replace_alu$74
+  creating $alu cell for $462: $auto$alumacc.cc:512:replace_alu$77
+  creating $alu cell for $395: $auto$alumacc.cc:512:replace_alu$80
+  creating $alu cell for $472: $auto$alumacc.cc:512:replace_alu$83
+  created 6 $alu and 17 $macc cells.
+
+6.15. Executing SHARE pass (SAT-based resource sharing).
+
+6.16. Executing OPT pass (performing simple optimizations).
+
+6.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 234 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+6.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+Performed a total of 0 changes.
+
+6.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 234 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+Removed 2 unused cells and 4 unused wires.
+<suppressed ~5 debug messages>
+
+6.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+6.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+Performed a total of 0 changes.
+
+6.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 232 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+6.17. Executing MEMORY pass.
+
+6.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+6.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+6.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+6.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+6.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+6.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+6.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+6.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.19. Executing OPT pass (performing simple optimizations).
+
+6.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+<suppressed ~396 debug messages>
+
+6.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 234 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+Removed 0 unused cells and 98 unused wires.
+<suppressed ~1 debug messages>
+
+6.19.5. Finished fast OPT passes.
+
+6.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+6.21. Executing OPT pass (performing simple optimizations).
+
+6.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 234 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+6.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+    Consolidated identical input bits for $mux cell $474:
+      Old ports: A={ \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r [18] \core.groups[1].add.r }, B={ \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi [18] \core.hi }, Y=$474y
+      New ports: A=\core.groups[1].add.r, B=\core.hi, Y=$474y [18:0]
+      New connections: $474y [31:19] = { $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] $474y [18] }
+    Consolidated identical input bits for $mux cell $470:
+      Old ports: A={ \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo [18] \core.lo }, B={ \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r [18] \core.groups[0].add.r }, Y=$470y
+      New ports: A=\core.lo, B=\core.groups[0].add.r, Y=$470y [18:0]
+      New connections: $470y [31:19] = { $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] $470y [18] }
+  Optimizing cells in module \Dot.
+Performed a total of 2 changes.
+
+6.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 234 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.21.6. Executing OPT_SHARE pass.
+
+6.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.21.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.21.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Dot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+6.21.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Dot.
+Performed a total of 0 changes.
+
+6.21.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 234 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Removed a total of 0 cells.
+
+6.21.14. Executing OPT_SHARE pass.
+
+6.21.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.21.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+
+6.21.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+
+6.21.18. Finished fast OPT passes. (There is nothing left to do.)
+
+6.22. Executing TECHMAP pass (map to technology primitives).
+
+6.22.1. Executing Verilog-2005 frontend: /home/jade/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/jade/tools/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+6.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod$12350b8c8422a70d10b7db4eaae1202a7148b784\_90_alu for cells of type $alu.
+Using template $paramod$9d92d9dc151dbab08565f1703e01353e5077d1c4\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \core.mul[0].a8 * \w [7:0] (8x8 bits, signed)
+  add \x [39:32] * \core.mul[12].b8 (8x8 bits, signed)
+  add \core.mul[2].a8 * \w [23:16] (8x8 bits, signed)
+  add \core.mul[1].a8 * \w [15:8] (8x8 bits, signed)
+  add \x [31:24] * \core.mul[11].b8 (8x8 bits, signed)
+  add \x [63:56] * \core.mul[15].b8 (8x8 bits, signed)
+  add \x [23:16] * \core.mul[10].b8 (8x8 bits, signed)
+  add \core.mul[3].a8 * \w [31:24] (8x8 bits, signed)
+  add { \core.groups[2].add.u [16] \core.groups[2].add.u [16] \core.groups[2].add.u [16:0] } (19 bits, unsigned)
+  add { \core.groups[3].add.u [16] \core.groups[3].add.u [16] \core.groups[3].add.u [16:0] } (19 bits, unsigned)
+  add { \core.groups[2].add.v [17] \core.groups[2].add.v [17:1] 1'0 } (19 bits, unsigned)
+  add { \core.groups[3].add.v [17] \core.groups[3].add.v [17:1] 1'0 } (19 bits, unsigned)
+  add \x [15:8] * \core.mul[9].b8 (8x8 bits, signed)
+  add \x [55:48] * \core.mul[14].b8 (8x8 bits, signed)
+  add \core.mul[5].a8 * \w [47:40] (8x8 bits, signed)
+  add \x [47:40] * \core.mul[13].b8 (8x8 bits, signed)
+  add \core.mul[6].a8 * \w [55:48] (8x8 bits, signed)
+  add \core.mul[7].a8 * \w [63:56] (8x8 bits, signed)
+  add \x [7:0] * \core.mul[8].b8 (8x8 bits, signed)
+  add \core.mul[4].a8 * \w [39:32] (8x8 bits, signed)
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $dff.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010011 for cells of type $fa.
+Using template $paramod$4e6ee5eb737cf7428f8e246e911ae1dac9ae2979\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~3840 debug messages>
+
+6.23. Executing OPT pass (performing simple optimizations).
+
+6.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Dot.
+<suppressed ~5735 debug messages>
+
+6.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Dot'.
+Computing hashes of 12409 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 11753 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 11367 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 11206 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 11110 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 10998 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 10902 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+Computing hashes of 10854 cells of `\Dot'.
+Finding duplicate cells in `\Dot'.
+<suppressed ~4665 debug messages>
+Removed a total of 1555 cells.
+
+6.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Dot..
+Removed 733 unused cells and 2568 unused wires.
+<suppressed ~734 debug messages>
+
+6.23.5. Finished fast OPT passes.
+
+6.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `Dot'. Setting top module to Dot.
+
+6.24.1. Analyzing design hierarchy..
+Top module:  \Dot
+
+6.24.2. Analyzing design hierarchy..
+Top module:  \Dot
+Removed 0 unused modules.
+
+6.25. Printing statistics.
+
+=== Dot ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1922 wires
+    17663 wire bits
+      147 public wires
+     3085 public wire bits
+       11 ports
+      521 port bits
+    10121 cells
+     4653   $_AND_
+        2   $_DFF_P_
+      294   $_MUX_
+      180   $_NOT_
+     1837   $_OR_
+       64   $_SDFF_PP0_
+     3091   $_XOR_
+
+6.26. Executing CHECK pass (checking for obvious problems).
+Checking module Dot...
+Found and reported 0 problems.
+
+7. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+7.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\Dot':
+  mapped 66 $_DFF_P_ cells to \DFF_X1 cells.
+
+8. Executing ABC pass (technology mapping using ABC).
+
+8.1. Extracting gate netlist of module `\Dot' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache/yosys_merged_4126add6.scl (1 files)
+
+8.1.1. Executed ABC.
+Extracted 10119 gates and 10381 wires to a netlist network with 261 inputs and 67 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Jul 28 2026 14:07:14)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache/yosys_merged_4126add6.scl 
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + read_constr -v /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/logs/p0.5WdPUPg8/map1/abc.constr 
+ABC: Setting driving cell to be "BUF_X1".
+ABC: Setting output load to be 5.000000.
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + buffer 
+ABC: + upsize 
+ABC: + dnsize 
+ABC: + stime -p 
+ABC: WireLoad = "none"  Gates =   8877 (  9.0 %)   Cap =  3.8 ff (  2.1 %)   Area =    10366.82 ( 93.3 %)   Delay =  2170.41 ps  ( 19.7 %)               
+ABC: Path  0 --     193 : 0    1 pi        A =   0.00  Df =  16.9   -6.3 ps  S =  17.9 ps  Cin =  0.0 ff  Cout =   6.6 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     334 : 1    7 BUF_X8    A =   3.46  Df =  50.2   -8.8 ps  S =  15.1 ps  Cin =  6.2 ff  Cout =  41.6 ff  Cmax = 484.0 ff  G =  641  
+ABC: Path  2 --     341 : 1   10 BUF_X16   A =   6.65  Df =  74.4   -7.6 ps  S =   7.4 ps  Cin = 11.7 ff  Cout =  27.6 ff  Cmax = 965.6 ff  G =  226  
+ABC: Path  3 --    2455 : 2    6 OR2_X4    A =   2.39  Df = 123.4   -9.7 ps  S =  22.0 ps  Cin =  3.2 ff  Cout =  33.2 ff  Cmax = 242.3 ff  G = 1005  
+ABC: Path  4 --    3298 : 3    9 NOR3_X4   A =   3.72  Df = 206.4  -72.6 ps  S =  53.7 ps  Cin =  5.9 ff  Cout =  21.3 ff  Cmax =  63.3 ff  G =  345  
+ABC: Path  5 --    3392 : 2    2 NAND2_X2  A =   1.33  Df = 227.2  -74.2 ps  S =  12.6 ps  Cin =  3.1 ff  Cout =   4.2 ff  Cmax = 118.7 ff  G =  129  
+ABC: Path  6 --    3393 : 2    2 XNOR2_X1  A =   1.60  Df = 271.8  -34.4 ps  S =  27.2 ps  Cin =  2.3 ff  Cout =   3.5 ff  Cmax =  26.0 ff  G =  146  
+ABC: Path  7 --    3432 : 2    2 XNOR2_X1  A =   1.60  Df = 322.4  -41.1 ps  S =  26.3 ps  Cin =  2.3 ff  Cout =   3.3 ff  Cmax =  26.0 ff  G =  139  
+ABC: Path  8 --    3440 : 3    1 OR3_X2    A =   1.60  Df = 397.3  -59.0 ps  S =  11.4 ps  Cin =  1.6 ff  Cout =   1.7 ff  Cmax = 121.2 ff  G =  102  
+ABC: Path  9 --    3441 : 2    2 AND2_X2   A =   1.33  Df = 428.8  -40.0 ps  S =   9.8 ps  Cin =  1.6 ff  Cout =   4.2 ff  Cmax = 120.8 ff  G =  248  
+ABC: Path 10 --    3456 : 2    2 XNOR2_X1  A =   1.60  Df = 482.2  -45.1 ps  S =  38.7 ps  Cin =  2.3 ff  Cout =   6.0 ff  Cmax =  26.0 ff  G =  259  
+ABC: Path 11 --    3476 : 2    2 XOR2_X2   A =   2.39  Df = 536.7  -39.2 ps  S =  25.4 ps  Cin =  4.4 ff  Cout =   3.9 ff  Cmax =  50.5 ff  G =   86  
+ABC: Path 12 --    3520 : 2    2 XOR2_X1   A =   1.60  Df = 611.2  -55.0 ps  S =  44.0 ps  Cin =  2.3 ff  Cout =   6.5 ff  Cmax =  25.3 ff  G =  270  
+ABC: Path 13 --    3521 : 2    2 XNOR2_X2  A =   2.66  Df = 667.3  -68.1 ps  S =  25.9 ps  Cin =  4.3 ff  Cout =   6.5 ff  Cmax =  52.0 ff  G =  145  
+ABC: Path 14 --    3555 : 2    2 XNOR2_X2  A =   2.66  Df = 710.0  -63.7 ps  S =  24.3 ps  Cin =  4.3 ff  Cout =   5.8 ff  Cmax =  52.0 ff  G =  130  
+ABC: Path 15 --    3557 : 2    2 XNOR2_X2  A =   2.66  Df = 758.3  -66.8 ps  S =  28.0 ps  Cin =  4.3 ff  Cout =   7.4 ff  Cmax =  52.0 ff  G =  168  
+ABC: Path 16 --    3659 : 3    2 OAI21_X2  A =   1.86  Df = 794.2  -20.0 ps  S =  24.1 ps  Cin =  3.1 ff  Cout =   5.8 ff  Cmax =  52.1 ff  G =  181  
+ABC: Path 17 --    3660 : 3    2 AOI21_X2  A =   1.86  Df = 812.8   -4.0 ps  S =  22.7 ps  Cin =  3.1 ff  Cout =   4.0 ff  Cmax =  50.7 ff  G =  129  
+ABC: Path 18 --    3661 : 3    2 OAI21_X1  A =   1.06  Df = 864.9  -28.5 ps  S =  35.3 ps  Cin =  1.6 ff  Cout =   5.4 ff  Cmax =  26.1 ff  G =  324  
+ABC: Path 19 --    3664 : 3    2 AOI21_X2  A =   1.86  Df = 888.0  -16.8 ps  S =  26.8 ps  Cin =  3.1 ff  Cout =   5.7 ff  Cmax =  50.7 ff  G =  186  
+ABC: Path 20 --    3665 : 3    2 OAI21_X2  A =   1.86  Df = 932.2  -35.7 ps  S =  27.8 ps  Cin =  3.1 ff  Cout =   7.5 ff  Cmax =  52.1 ff  G =  228  
+ABC: Path 21 --    5661 : 2    3 XNOR2_X2  A =   2.66  Df = 980.8  -40.0 ps  S =  28.6 ps  Cin =  4.3 ff  Cout =   7.7 ff  Cmax =  52.0 ff  G =  173  
+ABC: Path 22 --    5678 : 2    2 XOR2_X2   A =   2.39  Df =1037.6  -31.8 ps  S =  28.6 ps  Cin =  4.4 ff  Cout =   4.9 ff  Cmax =  50.5 ff  G =  111  
+ABC: Path 23 --    5718 : 2    1 XOR2_X1   A =   1.60  Df =1095.4  -35.5 ps  S =  26.6 ps  Cin =  2.3 ff  Cout =   2.6 ff  Cmax =  25.3 ff  G =  107  
+ABC: Path 24 --    5719 : 2    1 XNOR2_X1  A =   1.60  Df =1137.0  -28.5 ps  S =  22.7 ps  Cin =  2.3 ff  Cout =   2.6 ff  Cmax =  26.0 ff  G =  106  
+ABC: Path 25 --    5720 : 2    2 XNOR2_X1  A =   1.60  Df =1186.5  -31.1 ps  S =  29.3 ps  Cin =  2.3 ff  Cout =   4.0 ff  Cmax =  26.0 ff  G =  162  
+ABC: Path 26 --    5734 : 2    2 XOR2_X1   A =   1.60  Df =1242.0  -24.4 ps  S =  32.2 ps  Cin =  2.3 ff  Cout =   3.9 ff  Cmax =  25.3 ff  G =  162  
+ABC: Path 27 --    5764 : 2    2 XNOR2_X1  A =   1.60  Df =1293.7  -18.3 ps  S =  38.7 ps  Cin =  2.3 ff  Cout =   6.0 ff  Cmax =  26.0 ff  G =  259  
+ABC: Path 28 --    5801 : 2    2 XOR2_X2   A =   2.39  Df =1353.7  -15.6 ps  S =  29.4 ps  Cin =  4.4 ff  Cout =   6.0 ff  Cmax =  50.5 ff  G =  133  
+ABC: Path 29 --    5855 : 2    4 XOR2_X2   A =   2.39  Df =1412.7  -19.7 ps  S =  29.9 ps  Cin =  4.4 ff  Cout =   6.2 ff  Cmax =  50.5 ff  G =  135  
+ABC: Path 30 --    5857 : 2    2 XNOR2_X1  A =   1.60  Df =1469.4  -22.2 ps  S =  37.0 ps  Cin =  2.3 ff  Cout =   5.7 ff  Cmax =  26.0 ff  G =  234  
+ABC: Path 31 --    6357 : 3    1 OAI21_X1  A =   1.06  Df =1509.3  -35.8 ps  S =  26.8 ps  Cin =  1.6 ff  Cout =   3.5 ff  Cmax =  26.1 ff  G =  204  
+ABC: Path 32 --    6358 : 3    3 AOI21_X2  A =   1.86  Df =1529.1  -18.7 ps  S =  24.6 ps  Cin =  3.1 ff  Cout =   4.8 ff  Cmax =  50.7 ff  G =  151  
+ABC: Path 33 --    6361 : 4    3 OAI211_X1 A =   1.33  Df =1582.6  -32.8 ps  S =  42.1 ps  Cin =  1.6 ff  Cout =   6.3 ff  Cmax =  25.6 ff  G =  387  
+ABC: Path 34 --    6362 : 3    1 AOI21_X1  A =   1.06  Df =1602.6  -15.3 ps  S =  22.2 ps  Cin =  1.6 ff  Cout =   1.7 ff  Cmax =  25.3 ff  G =  102  
+ABC: Path 35 --    6363 : 3    2 OAI21_X1  A =   1.06  Df =1634.0  -16.1 ps  S =  38.3 ps  Cin =  1.6 ff  Cout =   6.0 ff  Cmax =  26.1 ff  G =  360  
+ABC: Path 36 --    6364 : 1   10 BUF_X4    A =   1.86  Df =1668.4  -15.6 ps  S =  13.5 ps  Cin =  3.2 ff  Cout =  17.9 ff  Cmax = 242.3 ff  G =  535  
+ABC: Path 37 --    6375 : 1    5 INV_X1    A =   0.53  Df =1685.9   -4.9 ps  S =  21.3 ps  Cin =  1.6 ff  Cout =   8.3 ff  Cmax =  60.7 ff  G =  484  
+ABC: Path 38 --    6397 : 2    3 NOR2_X1   A =   0.80  Df =1737.9  -37.0 ps  S =  36.8 ps  Cin =  1.6 ff  Cout =   6.3 ff  Cmax =  26.7 ff  G =  386  
+ABC: Path 39 --    6560 : 3    1 AOI21_X2  A =   1.86  Df =1792.5  -36.2 ps  S =  21.2 ps  Cin =  3.1 ff  Cout =   3.3 ff  Cmax =  50.7 ff  G =  108  
+ABC: Path 40 --    6561 : 3    2 OAI21_X2  A =   1.86  Df =1812.6  -21.6 ps  S =  19.6 ps  Cin =  3.1 ff  Cout =   3.9 ff  Cmax =  52.1 ff  G =  121  
+ABC: Path 41 --    6562 : 3    2 AOI21_X1  A =   1.06  Df =1852.1  -40.4 ps  S =  28.7 ps  Cin =  1.6 ff  Cout =   3.2 ff  Cmax =  25.3 ff  G =  203  
+ABC: Path 42 --    6563 : 3    1 OAI21_X1  A =   1.06  Df =1876.9  -24.0 ps  S =  26.6 ps  Cin =  1.6 ff  Cout =   3.5 ff  Cmax =  26.1 ff  G =  204  
+ABC: Path 43 --    6564 : 3    4 AOI21_X2  A =   1.86  Df =1921.2  -45.4 ps  S =  31.6 ps  Cin =  3.1 ff  Cout =   7.8 ff  Cmax =  50.7 ff  G =  241  
+ABC: Path 44 --    6567 : 4    3 OR4_X4    A =   3.46  Df =1981.6  -24.3 ps  S =  16.8 ps  Cin =  3.3 ff  Cout =   9.9 ff  Cmax = 241.7 ff  G =  286  
+ABC: Path 45 --    6568 : 3    1 AOI21_X4  A =   3.46  Df =2011.4  -41.4 ps  S =  17.9 ps  Cin =  6.0 ff  Cout =   3.3 ff  Cmax = 101.0 ff  G =   54  
+ABC: Path 46 --    6569 : 4    2 OAI22_X2  A =   2.39  Df =2036.6  -16.0 ps  S =  34.3 ps  Cin =  3.1 ff  Cout =   5.1 ff  Cmax =  46.3 ff  G =  153  
+ABC: Path 47 --    6571 : 3    3 AOI21_X2  A =   1.86  Df =2077.3  -33.6 ps  S =  29.3 ps  Cin =  3.1 ff  Cout =   6.8 ff  Cmax =  50.7 ff  G =  205  
+ABC: Path 48 --    9202 : 3    1 OR3_X4    A =   2.93  Df =2109.4   -5.2 ps  S =  10.6 ps  Cin =  3.2 ff  Cout =   1.6 ff  Cmax = 242.3 ff  G =   49  
+ABC: Path 49 --    9204 : 3    1 NAND3_X1  A =   1.06  Df =2128.3   -6.1 ps  S =  11.8 ps  Cin =  1.6 ff  Cout =   1.7 ff  Cmax =  58.4 ff  G =   98  
+ABC: Path 50 --    9205 : 3    1 AOI21_X1  A =   1.06  Df =2170.4  -19.6 ps  S =  37.0 ps  Cin =  1.6 ff  Cout =   5.0 ff  Cmax =  25.3 ff  G =  321  
+ABC: Start-point = pi192 (\mode [0]).  End-point = po66 ($auto$rtlil.cc:3513:MuxGate$19946).
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+8.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      366
+ABC RESULTS:           AND2_X2 cells:        4
+ABC RESULTS:           AND3_X1 cells:      222
+ABC RESULTS:           AND3_X2 cells:       16
+ABC RESULTS:           AND3_X4 cells:        1
+ABC RESULTS:           AND4_X1 cells:       40
+ABC RESULTS:           AND4_X2 cells:        2
+ABC RESULTS:         AOI211_X1 cells:       37
+ABC RESULTS:         AOI211_X2 cells:        7
+ABC RESULTS:          AOI21_X1 cells:      654
+ABC RESULTS:          AOI21_X2 cells:       43
+ABC RESULTS:          AOI21_X4 cells:        9
+ABC RESULTS:         AOI221_X1 cells:        6
+ABC RESULTS:         AOI222_X1 cells:        7
+ABC RESULTS:          AOI22_X1 cells:      137
+ABC RESULTS:            BUF_X1 cells:      240
+ABC RESULTS:           BUF_X16 cells:        2
+ABC RESULTS:            BUF_X2 cells:       56
+ABC RESULTS:            BUF_X4 cells:       24
+ABC RESULTS:            BUF_X8 cells:        4
+ABC RESULTS:         CLKBUF_X1 cells:       22
+ABC RESULTS:         CLKBUF_X2 cells:        2
+ABC RESULTS:         CLKBUF_X3 cells:        1
+ABC RESULTS:            INV_X1 cells:      447
+ABC RESULTS:            INV_X2 cells:        2
+ABC RESULTS:            INV_X8 cells:        2
+ABC RESULTS:           MUX2_X1 cells:       46
+ABC RESULTS:           MUX2_X2 cells:        1
+ABC RESULTS:          NAND2_X1 cells:     1364
+ABC RESULTS:          NAND2_X2 cells:        3
+ABC RESULTS:          NAND2_X4 cells:        2
+ABC RESULTS:          NAND3_X1 cells:      262
+ABC RESULTS:          NAND3_X2 cells:        3
+ABC RESULTS:          NAND4_X1 cells:       70
+ABC RESULTS:          NAND4_X2 cells:        2
+ABC RESULTS:           NOR2_X1 cells:     1010
+ABC RESULTS:           NOR2_X2 cells:        6
+ABC RESULTS:           NOR2_X4 cells:        3
+ABC RESULTS:           NOR3_X1 cells:      152
+ABC RESULTS:           NOR3_X2 cells:        8
+ABC RESULTS:           NOR3_X4 cells:        4
+ABC RESULTS:           NOR4_X1 cells:        8
+ABC RESULTS:           NOR4_X2 cells:        5
+ABC RESULTS:           NOR4_X4 cells:        1
+ABC RESULTS:         OAI211_X1 cells:       64
+ABC RESULTS:         OAI211_X2 cells:        2
+ABC RESULTS:         OAI211_X4 cells:        1
+ABC RESULTS:          OAI21_X1 cells:      575
+ABC RESULTS:          OAI21_X2 cells:       34
+ABC RESULTS:          OAI21_X4 cells:        8
+ABC RESULTS:         OAI221_X1 cells:        6
+ABC RESULTS:          OAI22_X1 cells:       62
+ABC RESULTS:          OAI22_X2 cells:        5
+ABC RESULTS:          OAI33_X1 cells:       13
+ABC RESULTS:            OR2_X1 cells:      261
+ABC RESULTS:            OR2_X2 cells:        3
+ABC RESULTS:            OR2_X4 cells:        1
+ABC RESULTS:            OR3_X1 cells:      123
+ABC RESULTS:            OR3_X2 cells:        5
+ABC RESULTS:            OR3_X4 cells:        1
+ABC RESULTS:            OR4_X1 cells:        3
+ABC RESULTS:            OR4_X2 cells:        1
+ABC RESULTS:            OR4_X4 cells:        1
+ABC RESULTS:          XNOR2_X1 cells:     1454
+ABC RESULTS:          XNOR2_X2 cells:       46
+ABC RESULTS:           XOR2_X1 cells:      875
+ABC RESULTS:           XOR2_X2 cells:       30
+ABC RESULTS:        internal signals:    10053
+ABC RESULTS:           input signals:      261
+ABC RESULTS:          output signals:       67
+Removing temp directory.
+Removing global temp directory.
+Removed 0 unused cells and 2137 unused wires.
+
+9. Printing statistics.
+
+=== Dot ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     9053        - wires
+    11507        - wire bits
+      111        - public wires
+     2565        - public wire bits
+       11        - ports
+      521        - port bits
+     8943 1.07E+04 cells
+      366  389.424   AND2_X1
+        4     5.32   AND2_X2
+      222   295.26   AND3_X1
+       16   25.536   AND3_X2
+        1    2.926   AND3_X4
+       40    63.84   AND4_X1
+        2    3.724   AND4_X2
+       37    49.21   AOI211_X1
+        7   16.758   AOI211_X2
+      654  695.856   AOI21_X1
+       43   80.066   AOI21_X2
+        9   31.122   AOI21_X4
+        6    9.576   AOI221_X1
+        7   14.896   AOI222_X1
+      137   182.21   AOI22_X1
+      240   191.52   BUF_X1
+        2     13.3   BUF_X16
+       56   59.584   BUF_X2
+       24   44.688   BUF_X4
+        4   13.832   BUF_X8
+       22   17.556   CLKBUF_X1
+        2    2.128   CLKBUF_X2
+        1     1.33   CLKBUF_X3
+       66  298.452   DFF_X1
+      447  237.804   INV_X1
+        2    1.596   INV_X2
+        2    4.788   INV_X8
+       46   85.652   MUX2_X1
+        1    2.394   MUX2_X2
+     1364 1.09E+03   NAND2_X1
+        3     3.99   NAND2_X2
+        2    4.788   NAND2_X4
+      262  278.768   NAND3_X1
+        3    5.586   NAND3_X2
+       70     93.1   NAND4_X1
+        2    4.788   NAND4_X2
+     1010   805.98   NOR2_X1
+        6     7.98   NOR2_X2
+        3    7.182   NOR2_X4
+      152  161.728   NOR3_X1
+        8   14.896   NOR3_X2
+        4   14.896   NOR3_X4
+        8    10.64   NOR4_X1
+        5    11.97   NOR4_X2
+        1    4.788   NOR4_X4
+       64    85.12   OAI211_X1
+        2    4.788   OAI211_X2
+        1    4.522   OAI211_X4
+      575    611.8   OAI21_X1
+       34   63.308   OAI21_X2
+        8   27.664   OAI21_X4
+        6    9.576   OAI221_X1
+       62    82.46   OAI22_X1
+        5    11.97   OAI22_X2
+       13   24.206   OAI33_X1
+      261  277.704   OR2_X1
+        3     3.99   OR2_X2
+        1    2.394   OR2_X4
+      123   163.59   OR3_X1
+        5     7.98   OR3_X2
+        1    2.926   OR3_X4
+        3    4.788   OR4_X1
+        1    1.862   OR4_X2
+        1    3.458   OR4_X4
+     1454 2.32E+03   XNOR2_X1
+       46   122.36   XNOR2_X2
+      875   1396.5   XOR2_X1
+       30    71.82   XOR2_X2
+
+   Chip area for module '\Dot': 10665.270000
+     of which used for sequential elements: 298.452000 (2.80%)
+
+10. Executing JSON backend.
+
+End of script. Logfile hash: 349647693a, time: 71.46s, user: 1.54s, system: 0.27s, MEM: 66.95 MB peak
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 79% 1x abc (5 sec), 3% 29x opt_expr (0 sec), ...

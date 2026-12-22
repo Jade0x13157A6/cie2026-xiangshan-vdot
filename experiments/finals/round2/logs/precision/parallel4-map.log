@@ -1,0 +1,1139 @@
+
+-- Running command `read_verilog -sv parallel4.sv; synth -top parallel4 -flatten -noabc; abc -liberty "/home/jade/work/xiangshan-vdot/r2precision.pnyvcrgl/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"; clean; stat -liberty "/home/jade/work/xiangshan-vdot/r2precision.pnyvcrgl/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"; write_verilog -noattr parallel4.mapped.v' --
+
+1. Executing Verilog-2005 frontend: parallel4.sv
+Parsing SystemVerilog input from `parallel4.sv' to AST representation.
+Generating RTLIL representation for module `\parallel4'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \parallel4
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \parallel4
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 60 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\parallel4.$proc$parallel4.sv:44$262'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:44$261'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:44$260'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:44$259'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:44$258'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:44$257'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:44$256'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:44$255'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:34$253'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:30$251'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:29$249'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:34$247'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:30$245'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:29$243'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:34$241'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:30$239'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:29$237'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:34$235'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:30$233'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:29$231'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:34$229'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:30$227'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:29$225'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:34$223'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:30$221'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:29$219'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:34$217'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:30$215'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:29$213'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:34$211'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:30$209'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:29$207'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:50$191'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:49$175'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:48$159'.
+Creating decoders for process `\parallel4.$proc$parallel4.sv:47$143'.
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\parallel4.\q[7]' from process `\parallel4.$proc$parallel4.sv:44$262'.
+No latch inferred for signal `\parallel4.\q[6]' from process `\parallel4.$proc$parallel4.sv:44$261'.
+No latch inferred for signal `\parallel4.\q[5]' from process `\parallel4.$proc$parallel4.sv:44$260'.
+No latch inferred for signal `\parallel4.\q[4]' from process `\parallel4.$proc$parallel4.sv:44$259'.
+No latch inferred for signal `\parallel4.\q[3]' from process `\parallel4.$proc$parallel4.sv:44$258'.
+No latch inferred for signal `\parallel4.\q[2]' from process `\parallel4.$proc$parallel4.sv:44$257'.
+No latch inferred for signal `\parallel4.\q[1]' from process `\parallel4.$proc$parallel4.sv:44$256'.
+No latch inferred for signal `\parallel4.\q[0]' from process `\parallel4.$proc$parallel4.sv:44$255'.
+No latch inferred for signal `\parallel4.\p[7]' from process `\parallel4.$proc$parallel4.sv:34$253'.
+No latch inferred for signal `\parallel4.\lo[7]' from process `\parallel4.$proc$parallel4.sv:30$251'.
+No latch inferred for signal `\parallel4.\hi[7]' from process `\parallel4.$proc$parallel4.sv:29$249'.
+No latch inferred for signal `\parallel4.\p[6]' from process `\parallel4.$proc$parallel4.sv:34$247'.
+No latch inferred for signal `\parallel4.\lo[6]' from process `\parallel4.$proc$parallel4.sv:30$245'.
+No latch inferred for signal `\parallel4.\hi[6]' from process `\parallel4.$proc$parallel4.sv:29$243'.
+No latch inferred for signal `\parallel4.\p[5]' from process `\parallel4.$proc$parallel4.sv:34$241'.
+No latch inferred for signal `\parallel4.\lo[5]' from process `\parallel4.$proc$parallel4.sv:30$239'.
+No latch inferred for signal `\parallel4.\hi[5]' from process `\parallel4.$proc$parallel4.sv:29$237'.
+No latch inferred for signal `\parallel4.\p[4]' from process `\parallel4.$proc$parallel4.sv:34$235'.
+No latch inferred for signal `\parallel4.\lo[4]' from process `\parallel4.$proc$parallel4.sv:30$233'.
+No latch inferred for signal `\parallel4.\hi[4]' from process `\parallel4.$proc$parallel4.sv:29$231'.
+No latch inferred for signal `\parallel4.\p[3]' from process `\parallel4.$proc$parallel4.sv:34$229'.
+No latch inferred for signal `\parallel4.\lo[3]' from process `\parallel4.$proc$parallel4.sv:30$227'.
+No latch inferred for signal `\parallel4.\hi[3]' from process `\parallel4.$proc$parallel4.sv:29$225'.
+No latch inferred for signal `\parallel4.\p[2]' from process `\parallel4.$proc$parallel4.sv:34$223'.
+No latch inferred for signal `\parallel4.\lo[2]' from process `\parallel4.$proc$parallel4.sv:30$221'.
+No latch inferred for signal `\parallel4.\hi[2]' from process `\parallel4.$proc$parallel4.sv:29$219'.
+No latch inferred for signal `\parallel4.\p[1]' from process `\parallel4.$proc$parallel4.sv:34$217'.
+No latch inferred for signal `\parallel4.\lo[1]' from process `\parallel4.$proc$parallel4.sv:30$215'.
+No latch inferred for signal `\parallel4.\hi[1]' from process `\parallel4.$proc$parallel4.sv:29$213'.
+No latch inferred for signal `\parallel4.\p[0]' from process `\parallel4.$proc$parallel4.sv:34$211'.
+No latch inferred for signal `\parallel4.\lo[0]' from process `\parallel4.$proc$parallel4.sv:30$209'.
+No latch inferred for signal `\parallel4.\hi[0]' from process `\parallel4.$proc$parallel4.sv:29$207'.
+No latch inferred for signal `\parallel4.\csa$func$parallel4.sv:50$4.$result' from process `\parallel4.$proc$parallel4.sv:50$191'.
+No latch inferred for signal `\parallel4.\csa$func$parallel4.sv:49$3.$result' from process `\parallel4.$proc$parallel4.sv:49$175'.
+No latch inferred for signal `\parallel4.\csa$func$parallel4.sv:48$2.$result' from process `\parallel4.$proc$parallel4.sv:48$159'.
+No latch inferred for signal `\parallel4.\csa$func$parallel4.sv:47$1.$result' from process `\parallel4.$proc$parallel4.sv:47$143'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `parallel4.$proc$parallel4.sv:44$262'.
+Removing empty process `parallel4.$proc$parallel4.sv:44$261'.
+Removing empty process `parallel4.$proc$parallel4.sv:44$260'.
+Removing empty process `parallel4.$proc$parallel4.sv:44$259'.
+Removing empty process `parallel4.$proc$parallel4.sv:44$258'.
+Removing empty process `parallel4.$proc$parallel4.sv:44$257'.
+Removing empty process `parallel4.$proc$parallel4.sv:44$256'.
+Removing empty process `parallel4.$proc$parallel4.sv:44$255'.
+Removing empty process `parallel4.$proc$parallel4.sv:34$253'.
+Removing empty process `parallel4.$proc$parallel4.sv:30$251'.
+Removing empty process `parallel4.$proc$parallel4.sv:29$249'.
+Removing empty process `parallel4.$proc$parallel4.sv:34$247'.
+Removing empty process `parallel4.$proc$parallel4.sv:30$245'.
+Removing empty process `parallel4.$proc$parallel4.sv:29$243'.
+Removing empty process `parallel4.$proc$parallel4.sv:34$241'.
+Removing empty process `parallel4.$proc$parallel4.sv:30$239'.
+Removing empty process `parallel4.$proc$parallel4.sv:29$237'.
+Removing empty process `parallel4.$proc$parallel4.sv:34$235'.
+Removing empty process `parallel4.$proc$parallel4.sv:30$233'.
+Removing empty process `parallel4.$proc$parallel4.sv:29$231'.
+Removing empty process `parallel4.$proc$parallel4.sv:34$229'.
+Removing empty process `parallel4.$proc$parallel4.sv:30$227'.
+Removing empty process `parallel4.$proc$parallel4.sv:29$225'.
+Removing empty process `parallel4.$proc$parallel4.sv:34$223'.
+Removing empty process `parallel4.$proc$parallel4.sv:30$221'.
+Removing empty process `parallel4.$proc$parallel4.sv:29$219'.
+Removing empty process `parallel4.$proc$parallel4.sv:34$217'.
+Removing empty process `parallel4.$proc$parallel4.sv:30$215'.
+Removing empty process `parallel4.$proc$parallel4.sv:29$213'.
+Removing empty process `parallel4.$proc$parallel4.sv:34$211'.
+Removing empty process `parallel4.$proc$parallel4.sv:30$209'.
+Removing empty process `parallel4.$proc$parallel4.sv:29$207'.
+Removing empty process `parallel4.$proc$parallel4.sv:50$191'.
+Removing empty process `parallel4.$proc$parallel4.sv:49$175'.
+Removing empty process `parallel4.$proc$parallel4.sv:48$159'.
+Removing empty process `parallel4.$proc$parallel4.sv:47$143'.
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+<suppressed ~4 debug messages>
+
+2.3. Executing CHECK pass (checking for obvious problems).
+Checking module parallel4...
+Found and reported 0 problems.
+
+2.4. Executing FLATTEN pass (flatten design).
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+Removed 8 unused cells and 150 unused wires.
+<suppressed ~17 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module parallel4...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 178 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 174 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \parallel4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \parallel4.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 174 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+2.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \parallel4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+2.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \parallel4.
+Performed a total of 0 changes.
+
+2.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 174 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing FSM pass (extract and optimize FSM).
+
+2.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.10. Executing OPT pass (performing simple optimizations).
+
+2.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 174 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \parallel4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+2.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \parallel4.
+Performed a total of 0 changes.
+
+2.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 174 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.10.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.11. Executing WREDUCE pass (reducing word size of cells).
+Converting cell parallel4.$add$parallel4.sv:56$16 ($add) from unsigned to signed.
+Removed top 20 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:56$16 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:56$16 ($add).
+Removed top 19 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:56$16 ($add).
+Converting cell parallel4.$add$parallel4.sv:56$17 ($add) from unsigned to signed.
+Removed top 19 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:56$17 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:56$17 ($add).
+Removed top 18 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:56$17 ($add).
+Converting cell parallel4.$add$parallel4.sv:56$18 ($add) from unsigned to signed.
+Removed top 18 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:56$18 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:56$18 ($add).
+Removed top 17 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:56$18 ($add).
+Converting cell parallel4.$add$parallel4.sv:56$19 ($add) from unsigned to signed.
+Removed top 17 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:56$19 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:56$19 ($add).
+Removed top 16 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:56$19 ($add).
+Converting cell parallel4.$add$parallel4.sv:56$20 ($add) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:56$20 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:56$20 ($add).
+Removed top 15 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:56$20 ($add).
+Converting cell parallel4.$add$parallel4.sv:56$21 ($add) from unsigned to signed.
+Removed top 15 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:56$21 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:56$21 ($add).
+Removed top 14 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:56$21 ($add).
+Converting cell parallel4.$add$parallel4.sv:56$22 ($add) from unsigned to signed.
+Removed top 14 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:56$22 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:56$22 ($add).
+Removed top 13 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:56$22 ($add).
+Converting cell parallel4.$add$parallel4.sv:58$23 ($add) from unsigned to signed.
+Removed top 20 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:58$23 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:58$23 ($add).
+Removed top 19 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:58$23 ($add).
+Converting cell parallel4.$add$parallel4.sv:58$24 ($add) from unsigned to signed.
+Removed top 19 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:58$24 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:58$24 ($add).
+Removed top 18 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:58$24 ($add).
+Converting cell parallel4.$add$parallel4.sv:58$25 ($add) from unsigned to signed.
+Removed top 18 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:58$25 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:58$25 ($add).
+Removed top 17 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:58$25 ($add).
+Converting cell parallel4.$add$parallel4.sv:58$26 ($add) from unsigned to signed.
+Removed top 17 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:58$26 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:58$26 ($add).
+Removed top 16 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:58$26 ($add).
+Converting cell parallel4.$add$parallel4.sv:58$27 ($add) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:58$27 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:58$27 ($add).
+Removed top 15 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:58$27 ($add).
+Converting cell parallel4.$add$parallel4.sv:58$28 ($add) from unsigned to signed.
+Removed top 15 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:58$28 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:58$28 ($add).
+Removed top 14 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:58$28 ($add).
+Converting cell parallel4.$add$parallel4.sv:58$29 ($add) from unsigned to signed.
+Removed top 14 bits (of 32) from port A of cell parallel4.$add$parallel4.sv:58$29 ($add).
+Removed top 20 bits (of 32) from port B of cell parallel4.$add$parallel4.sv:58$29 ($add).
+Removed top 13 bits (of 32) from port Y of cell parallel4.$add$parallel4.sv:58$29 ($add).
+Removed top 2 bits (of 3) from port A of cell parallel4.$add$parallel4.sv:10$39 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$39 ($add).
+Removed top 1 bits (of 3) from port Y of cell parallel4.$add$parallel4.sv:10$39 ($add).
+Removed top 1 bits (of 3) from port A of cell parallel4.$add$parallel4.sv:10$40 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$40 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$41 ($add).
+Removed top 1 bits (of 3) from port B of cell parallel4.$ne$parallel4.sv:11$42 ($ne).
+Removed top 2 bits (of 3) from port A of cell parallel4.$add$parallel4.sv:10$43 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$43 ($add).
+Removed top 1 bits (of 3) from port Y of cell parallel4.$add$parallel4.sv:10$43 ($add).
+Removed top 1 bits (of 3) from port A of cell parallel4.$add$parallel4.sv:10$44 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$44 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$45 ($add).
+Removed top 1 bits (of 3) from port B of cell parallel4.$ne$parallel4.sv:11$46 ($ne).
+Removed top 2 bits (of 3) from port A of cell parallel4.$add$parallel4.sv:10$47 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$47 ($add).
+Removed top 1 bits (of 3) from port Y of cell parallel4.$add$parallel4.sv:10$47 ($add).
+Removed top 1 bits (of 3) from port A of cell parallel4.$add$parallel4.sv:10$48 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$48 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$49 ($add).
+Removed top 1 bits (of 3) from port B of cell parallel4.$ne$parallel4.sv:11$50 ($ne).
+Removed top 2 bits (of 3) from port A of cell parallel4.$add$parallel4.sv:10$51 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$51 ($add).
+Removed top 1 bits (of 3) from port Y of cell parallel4.$add$parallel4.sv:10$51 ($add).
+Removed top 1 bits (of 3) from port A of cell parallel4.$add$parallel4.sv:10$52 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$52 ($add).
+Removed top 2 bits (of 3) from port B of cell parallel4.$add$parallel4.sv:10$53 ($add).
+Removed top 1 bits (of 3) from port B of cell parallel4.$ne$parallel4.sv:11$54 ($ne).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$or$parallel4.sv:39$157 ($or).
+Removed top 1 bits (of 19) from port A of cell parallel4.$or$parallel4.sv:39$157 ($or).
+Removed top 1 bits (of 19) from port B of cell parallel4.$or$parallel4.sv:39$157 ($or).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$or$parallel4.sv:39$173 ($or).
+Removed top 1 bits (of 19) from port A of cell parallel4.$or$parallel4.sv:39$173 ($or).
+Removed top 1 bits (of 19) from port B of cell parallel4.$or$parallel4.sv:39$173 ($or).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$or$parallel4.sv:39$189 ($or).
+Removed top 1 bits (of 19) from port A of cell parallel4.$or$parallel4.sv:39$189 ($or).
+Removed top 1 bits (of 19) from port B of cell parallel4.$or$parallel4.sv:39$189 ($or).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$or$parallel4.sv:39$205 ($or).
+Removed top 1 bits (of 19) from port A of cell parallel4.$or$parallel4.sv:39$205 ($or).
+Removed top 1 bits (of 19) from port B of cell parallel4.$or$parallel4.sv:39$205 ($or).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:29$208 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:30$210 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:29$214 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:30$216 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:29$220 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:30$222 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:29$226 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:30$228 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:29$232 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:30$234 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:29$238 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:30$240 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:29$244 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:30$246 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:29$250 ($mul).
+Removed top 8 bits (of 12) from port B of cell parallel4.$mul$parallel4.sv:30$252 ($mul).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$or$parallel4.sv:39$155 ($or).
+Removed top 1 bits (of 19) from port A of cell parallel4.$or$parallel4.sv:39$155 ($or).
+Removed top 1 bits (of 19) from port B of cell parallel4.$or$parallel4.sv:39$155 ($or).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$156 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$156 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$156 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$or$parallel4.sv:39$171 ($or).
+Removed top 1 bits (of 19) from port A of cell parallel4.$or$parallel4.sv:39$171 ($or).
+Removed top 1 bits (of 19) from port B of cell parallel4.$or$parallel4.sv:39$171 ($or).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$172 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$172 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$172 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$or$parallel4.sv:39$187 ($or).
+Removed top 1 bits (of 19) from port A of cell parallel4.$or$parallel4.sv:39$187 ($or).
+Removed top 1 bits (of 19) from port B of cell parallel4.$or$parallel4.sv:39$187 ($or).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$188 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$188 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$188 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$or$parallel4.sv:39$203 ($or).
+Removed top 1 bits (of 19) from port A of cell parallel4.$or$parallel4.sv:39$203 ($or).
+Removed top 1 bits (of 19) from port B of cell parallel4.$or$parallel4.sv:39$203 ($or).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$204 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$204 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$204 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$153 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$153 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$153 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$154 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$154 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$154 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$169 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$169 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$169 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$170 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$170 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$170 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$185 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$185 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$185 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$186 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$186 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$186 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$201 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$201 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$201 ($and).
+Removed top 1 bits (of 19) from port Y of cell parallel4.$and$parallel4.sv:39$202 ($and).
+Removed top 1 bits (of 19) from port A of cell parallel4.$and$parallel4.sv:39$202 ($and).
+Removed top 1 bits (of 19) from port B of cell parallel4.$and$parallel4.sv:39$202 ($and).
+Removed top 1 bits (of 19) from wire parallel4.$or$parallel4.sv:39$155_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$154_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$153_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$170_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$169_Y.
+Removed top 1 bits (of 19) from wire parallel4.$or$parallel4.sv:39$187_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$201_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$202_Y.
+Removed top 1 bits (of 19) from wire parallel4.$or$parallel4.sv:39$203_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$204_Y.
+Removed top 1 bits (of 19) from wire parallel4.$or$parallel4.sv:39$205_Y.
+Removed top 1 bits (of 3) from wire parallel4.$add$parallel4.sv:10$51_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$188_Y.
+Removed top 1 bits (of 3) from wire parallel4.$add$parallel4.sv:10$47_Y.
+Removed top 1 bits (of 3) from wire parallel4.$add$parallel4.sv:10$43_Y.
+Removed top 1 bits (of 3) from wire parallel4.$add$parallel4.sv:10$39_Y.
+Removed top 1 bits (of 19) from wire parallel4.$or$parallel4.sv:39$189_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$185_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$186_Y.
+Removed top 1 bits (of 19) from wire parallel4.$or$parallel4.sv:39$173_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$172_Y.
+Removed top 1 bits (of 19) from wire parallel4.$and$parallel4.sv:39$156_Y.
+Removed top 1 bits (of 19) from wire parallel4.$or$parallel4.sv:39$171_Y.
+Removed top 1 bits (of 19) from wire parallel4.$or$parallel4.sv:39$157_Y.
+
+2.12. Executing PEEPOPT pass (run peephole optimizers).
+
+2.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+Removed 0 unused cells and 28 unused wires.
+<suppressed ~1 debug messages>
+
+2.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module parallel4:
+  creating $macc model for $mul$parallel4.sv:30$222 ($mul).
+  creating $macc model for $mul$parallel4.sv:29$220 ($mul).
+  creating $macc model for $mul$parallel4.sv:34$218 ($mul).
+  creating $macc model for $mul$parallel4.sv:30$216 ($mul).
+  creating $macc model for $mul$parallel4.sv:29$214 ($mul).
+  creating $macc model for $mul$parallel4.sv:34$212 ($mul).
+  creating $macc model for $mul$parallel4.sv:30$210 ($mul).
+  creating $macc model for $mul$parallel4.sv:29$208 ($mul).
+  creating $macc model for $mul$parallel4.sv:34$248 ($mul).
+  creating $macc model for $mul$parallel4.sv:29$250 ($mul).
+  creating $macc model for $mul$parallel4.sv:30$252 ($mul).
+  creating $macc model for $mul$parallel4.sv:34$254 ($mul).
+  creating $macc model for $mul$parallel4.sv:29$232 ($mul).
+  creating $macc model for $mul$parallel4.sv:30$234 ($mul).
+  creating $macc model for $mul$parallel4.sv:34$230 ($mul).
+  creating $macc model for $mul$parallel4.sv:34$236 ($mul).
+  creating $macc model for $mul$parallel4.sv:29$238 ($mul).
+  creating $macc model for $mul$parallel4.sv:30$228 ($mul).
+  creating $macc model for $mul$parallel4.sv:30$240 ($mul).
+  creating $macc model for $mul$parallel4.sv:34$242 ($mul).
+  creating $macc model for $mul$parallel4.sv:29$226 ($mul).
+  creating $macc model for $mul$parallel4.sv:29$244 ($mul).
+  creating $macc model for $mul$parallel4.sv:30$246 ($mul).
+  creating $macc model for $mul$parallel4.sv:34$224 ($mul).
+  creating $macc model for $add$parallel4.sv:10$53 ($add).
+  creating $macc model for $add$parallel4.sv:10$52 ($add).
+  creating $macc model for $add$parallel4.sv:10$51 ($add).
+  creating $macc model for $add$parallel4.sv:10$49 ($add).
+  creating $macc model for $add$parallel4.sv:10$48 ($add).
+  creating $macc model for $add$parallel4.sv:10$47 ($add).
+  creating $macc model for $add$parallel4.sv:10$45 ($add).
+  creating $macc model for $add$parallel4.sv:10$44 ($add).
+  creating $macc model for $add$parallel4.sv:10$43 ($add).
+  creating $macc model for $add$parallel4.sv:10$41 ($add).
+  creating $macc model for $add$parallel4.sv:10$40 ($add).
+  creating $macc model for $add$parallel4.sv:10$39 ($add).
+  creating $macc model for $add$parallel4.sv:61$36 ($add).
+  creating $macc model for $add$parallel4.sv:60$33 ($add).
+  creating $macc model for $add$parallel4.sv:58$29 ($add).
+  creating $macc model for $add$parallel4.sv:58$28 ($add).
+  creating $macc model for $add$parallel4.sv:58$27 ($add).
+  creating $macc model for $add$parallel4.sv:58$26 ($add).
+  creating $macc model for $add$parallel4.sv:58$25 ($add).
+  creating $macc model for $add$parallel4.sv:58$24 ($add).
+  creating $macc model for $add$parallel4.sv:58$23 ($add).
+  creating $macc model for $add$parallel4.sv:56$22 ($add).
+  creating $macc model for $add$parallel4.sv:56$21 ($add).
+  creating $macc model for $add$parallel4.sv:56$20 ($add).
+  creating $macc model for $add$parallel4.sv:56$19 ($add).
+  creating $macc model for $add$parallel4.sv:56$18 ($add).
+  creating $macc model for $add$parallel4.sv:56$17 ($add).
+  creating $macc model for $add$parallel4.sv:56$16 ($add).
+  creating $macc model for $add$parallel4.sv:52$15 ($add).
+  creating $macc model for $add$parallel4.sv:51$14 ($add).
+  creating $macc model for $add$parallel4.sv:51$13 ($add).
+  merging $macc model for $mul$parallel4.sv:30$210 into $add$parallel4.sv:56$16.
+  merging $macc model for $mul$parallel4.sv:30$216 into $add$parallel4.sv:56$16.
+  merging $macc model for $add$parallel4.sv:56$16 into $add$parallel4.sv:56$17.
+  merging $macc model for $mul$parallel4.sv:30$222 into $add$parallel4.sv:56$17.
+  merging $macc model for $add$parallel4.sv:56$17 into $add$parallel4.sv:56$18.
+  merging $macc model for $mul$parallel4.sv:30$228 into $add$parallel4.sv:56$18.
+  merging $macc model for $add$parallel4.sv:56$18 into $add$parallel4.sv:56$19.
+  merging $macc model for $mul$parallel4.sv:30$234 into $add$parallel4.sv:56$19.
+  merging $macc model for $add$parallel4.sv:56$19 into $add$parallel4.sv:56$20.
+  merging $macc model for $mul$parallel4.sv:30$240 into $add$parallel4.sv:56$20.
+  merging $macc model for $add$parallel4.sv:56$20 into $add$parallel4.sv:56$21.
+  merging $macc model for $mul$parallel4.sv:30$246 into $add$parallel4.sv:56$21.
+  merging $macc model for $add$parallel4.sv:56$21 into $add$parallel4.sv:56$22.
+  merging $macc model for $mul$parallel4.sv:30$252 into $add$parallel4.sv:56$22.
+  merging $macc model for $mul$parallel4.sv:29$208 into $add$parallel4.sv:58$23.
+  merging $macc model for $mul$parallel4.sv:29$214 into $add$parallel4.sv:58$23.
+  merging $macc model for $add$parallel4.sv:58$23 into $add$parallel4.sv:58$24.
+  merging $macc model for $mul$parallel4.sv:29$220 into $add$parallel4.sv:58$24.
+  merging $macc model for $add$parallel4.sv:58$24 into $add$parallel4.sv:58$25.
+  merging $macc model for $mul$parallel4.sv:29$226 into $add$parallel4.sv:58$25.
+  merging $macc model for $add$parallel4.sv:58$25 into $add$parallel4.sv:58$26.
+  merging $macc model for $mul$parallel4.sv:29$232 into $add$parallel4.sv:58$26.
+  merging $macc model for $add$parallel4.sv:58$26 into $add$parallel4.sv:58$27.
+  merging $macc model for $mul$parallel4.sv:29$238 into $add$parallel4.sv:58$27.
+  merging $macc model for $add$parallel4.sv:58$27 into $add$parallel4.sv:58$28.
+  merging $macc model for $mul$parallel4.sv:29$244 into $add$parallel4.sv:58$28.
+  merging $macc model for $add$parallel4.sv:58$28 into $add$parallel4.sv:58$29.
+  merging $macc model for $mul$parallel4.sv:29$250 into $add$parallel4.sv:58$29.
+  merging $macc model for $add$parallel4.sv:10$39 into $add$parallel4.sv:10$40.
+  merging $macc model for $add$parallel4.sv:10$40 into $add$parallel4.sv:10$41.
+  merging $macc model for $add$parallel4.sv:10$43 into $add$parallel4.sv:10$44.
+  merging $macc model for $add$parallel4.sv:10$44 into $add$parallel4.sv:10$45.
+  merging $macc model for $add$parallel4.sv:10$47 into $add$parallel4.sv:10$48.
+  merging $macc model for $add$parallel4.sv:10$48 into $add$parallel4.sv:10$49.
+  merging $macc model for $add$parallel4.sv:10$51 into $add$parallel4.sv:10$52.
+  merging $macc model for $add$parallel4.sv:10$52 into $add$parallel4.sv:10$53.
+  creating $alu model for $macc $add$parallel4.sv:52$15.
+  creating $alu model for $macc $add$parallel4.sv:51$14.
+  creating $alu model for $macc $add$parallel4.sv:60$33.
+  creating $alu model for $macc $add$parallel4.sv:51$13.
+  creating $alu model for $macc $add$parallel4.sv:61$36.
+  creating $macc cell for $mul$parallel4.sv:34$236: $auto$alumacc.cc:382:replace_macc$287
+  creating $macc cell for $add$parallel4.sv:56$22: $auto$alumacc.cc:382:replace_macc$288
+  creating $macc cell for $mul$parallel4.sv:34$254: $auto$alumacc.cc:382:replace_macc$289
+  creating $macc cell for $add$parallel4.sv:10$53: $auto$alumacc.cc:382:replace_macc$290
+  creating $macc cell for $mul$parallel4.sv:34$224: $auto$alumacc.cc:382:replace_macc$291
+  creating $macc cell for $mul$parallel4.sv:34$248: $auto$alumacc.cc:382:replace_macc$292
+  creating $macc cell for $add$parallel4.sv:10$41: $auto$alumacc.cc:382:replace_macc$293
+  creating $macc cell for $mul$parallel4.sv:34$242: $auto$alumacc.cc:382:replace_macc$294
+  creating $macc cell for $mul$parallel4.sv:34$212: $auto$alumacc.cc:382:replace_macc$295
+  creating $macc cell for $add$parallel4.sv:10$49: $auto$alumacc.cc:382:replace_macc$296
+  creating $macc cell for $add$parallel4.sv:58$29: $auto$alumacc.cc:382:replace_macc$297
+  creating $macc cell for $mul$parallel4.sv:34$218: $auto$alumacc.cc:382:replace_macc$298
+  creating $macc cell for $mul$parallel4.sv:34$230: $auto$alumacc.cc:382:replace_macc$299
+  creating $macc cell for $add$parallel4.sv:10$45: $auto$alumacc.cc:382:replace_macc$300
+  creating $alu cell for $add$parallel4.sv:61$36: $auto$alumacc.cc:512:replace_alu$301
+  creating $alu cell for $add$parallel4.sv:51$13: $auto$alumacc.cc:512:replace_alu$304
+  creating $alu cell for $add$parallel4.sv:60$33: $auto$alumacc.cc:512:replace_alu$307
+  creating $alu cell for $add$parallel4.sv:51$14: $auto$alumacc.cc:512:replace_alu$310
+  creating $alu cell for $add$parallel4.sv:52$15: $auto$alumacc.cc:512:replace_alu$313
+  created 5 $alu and 14 $macc cells.
+
+2.15. Executing SHARE pass (SAT-based resource sharing).
+Found 16 cells in module parallel4 that may be considered for resource sharing.
+  Analyzing resource sharing options for $mul$parallel4.sv:30$246 ($mul):
+    Found cell that is never activated: $add$parallel4.sv:56$21
+    Found cell that is never activated: $mul$parallel4.sv:30$246
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:29$244 ($mul):
+    Found cell that is never activated: $add$parallel4.sv:58$28
+    Found cell that is never activated: $mul$parallel4.sv:29$244
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:29$226 ($mul):
+    Found cell that is never activated: $add$parallel4.sv:58$27
+    Found cell that is never activated: $add$parallel4.sv:58$26
+    Found cell that is never activated: $add$parallel4.sv:58$25
+    Found cell that is never activated: $mul$parallel4.sv:29$226
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:30$240 ($mul):
+    Found cell that is never activated: $add$parallel4.sv:56$20
+    Found cell that is never activated: $mul$parallel4.sv:30$240
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:30$228 ($mul):
+    Found cell that is never activated: $add$parallel4.sv:56$19
+    Found cell that is never activated: $add$parallel4.sv:56$18
+    Found cell that is never activated: $mul$parallel4.sv:30$228
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:29$238 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:29$238
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:30$234 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:30$234
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:29$232 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:29$232
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:30$252 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:30$252
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:29$250 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:29$250
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:29$208 ($mul):
+    Found cell that is never activated: $add$parallel4.sv:58$24
+    Found cell that is never activated: $add$parallel4.sv:58$23
+    Found cell that is never activated: $mul$parallel4.sv:29$208
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:30$210 ($mul):
+    Found cell that is never activated: $add$parallel4.sv:56$17
+    Found cell that is never activated: $add$parallel4.sv:56$16
+    Found cell that is never activated: $mul$parallel4.sv:30$210
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:29$214 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:29$214
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:30$216 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:30$216
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:29$220 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:29$220
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$parallel4.sv:30$222 ($mul):
+    Found cell that is never activated: $mul$parallel4.sv:30$222
+    Cell is never active. Sharing is pointless, we simply remove it.
+Removing 28 cells in module parallel4:
+  Removing cell $mul$parallel4.sv:30$222 ($mul).
+  Removing cell $mul$parallel4.sv:29$220 ($mul).
+  Removing cell $mul$parallel4.sv:30$216 ($mul).
+  Removing cell $mul$parallel4.sv:29$214 ($mul).
+  Removing cell $mul$parallel4.sv:30$210 ($mul).
+  Removing cell $add$parallel4.sv:56$16 ($add).
+  Removing cell $add$parallel4.sv:56$17 ($add).
+  Removing cell $mul$parallel4.sv:29$208 ($mul).
+  Removing cell $add$parallel4.sv:58$23 ($add).
+  Removing cell $add$parallel4.sv:58$24 ($add).
+  Removing cell $mul$parallel4.sv:29$250 ($mul).
+  Removing cell $mul$parallel4.sv:30$252 ($mul).
+  Removing cell $mul$parallel4.sv:29$232 ($mul).
+  Removing cell $mul$parallel4.sv:30$234 ($mul).
+  Removing cell $mul$parallel4.sv:29$238 ($mul).
+  Removing cell $mul$parallel4.sv:30$228 ($mul).
+  Removing cell $add$parallel4.sv:56$18 ($add).
+  Removing cell $add$parallel4.sv:56$19 ($add).
+  Removing cell $mul$parallel4.sv:30$240 ($mul).
+  Removing cell $add$parallel4.sv:56$20 ($add).
+  Removing cell $mul$parallel4.sv:29$226 ($mul).
+  Removing cell $add$parallel4.sv:58$25 ($add).
+  Removing cell $add$parallel4.sv:58$26 ($add).
+  Removing cell $add$parallel4.sv:58$27 ($add).
+  Removing cell $mul$parallel4.sv:29$244 ($mul).
+  Removing cell $add$parallel4.sv:58$28 ($add).
+  Removing cell $mul$parallel4.sv:30$246 ($mul).
+  Removing cell $add$parallel4.sv:56$21 ($add).
+
+2.16. Executing OPT pass (performing simple optimizations).
+
+2.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 146 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \parallel4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+2.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \parallel4.
+Performed a total of 0 changes.
+
+2.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 146 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+Removed 8 unused cells and 20 unused wires.
+<suppressed ~9 debug messages>
+
+2.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \parallel4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+2.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \parallel4.
+Performed a total of 0 changes.
+
+2.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 138 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.17. Executing MEMORY pass.
+
+2.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.19. Executing OPT pass (performing simple optimizations).
+
+2.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+<suppressed ~176 debug messages>
+
+2.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 138 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+Removed 0 unused cells and 48 unused wires.
+<suppressed ~1 debug messages>
+
+2.19.5. Finished fast OPT passes.
+
+2.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.21. Executing OPT pass (performing simple optimizations).
+
+2.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 138 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \parallel4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+2.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \parallel4.
+    Consolidated identical input bits for $mux cell $ternary$parallel4.sv:61$34:
+      Old ports: A={ \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 }, B={ \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18:0] }, Y=$ternary$parallel4.sv:61$34_Y
+      New ports: A=\g1, B=\hi_sum [18:0], Y=$ternary$parallel4.sv:61$34_Y [18:0]
+      New connections: $ternary$parallel4.sv:61$34_Y [31:19] = { $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] $ternary$parallel4.sv:61$34_Y [18] }
+    Consolidated identical input bits for $mux cell $ternary$parallel4.sv:60$30:
+      Old ports: A={ \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense }, B={ \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 }, Y=$ternary$parallel4.sv:60$30_Y
+      New ports: A=\dense, B=\g0, Y=$ternary$parallel4.sv:60$30_Y [18:0]
+      New connections: $ternary$parallel4.sv:60$30_Y [31:19] = { $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] $ternary$parallel4.sv:60$30_Y [18] }
+  Optimizing cells in module \parallel4.
+    Consolidated identical input bits for $mux cell $ternary$parallel4.sv:60$31:
+      Old ports: A=$ternary$parallel4.sv:60$30_Y, B={ \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18:0] }, Y=$ternary$parallel4.sv:60$31_Y
+      New ports: A=$ternary$parallel4.sv:60$30_Y [18:0], B=\lo_sum [18:0], Y=$ternary$parallel4.sv:60$31_Y [18:0]
+      New connections: $ternary$parallel4.sv:60$31_Y [31:19] = { $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] $ternary$parallel4.sv:60$31_Y [18] }
+  Optimizing cells in module \parallel4.
+Performed a total of 3 changes.
+
+2.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 138 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.21.6. Executing OPT_SHARE pass.
+
+2.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.21.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.21.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \parallel4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+2.21.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \parallel4.
+Performed a total of 0 changes.
+
+2.21.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 138 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Removed a total of 0 cells.
+
+2.21.14. Executing OPT_SHARE pass.
+
+2.21.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+
+2.21.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+
+2.21.18. Finished fast OPT passes. (There is nothing left to do.)
+
+2.22. Executing TECHMAP pass (map to technology primitives).
+
+2.22.1. Executing Verilog-2005 frontend: /home/jade/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/jade/tools/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$12350b8c8422a70d10b7db4eaae1202a7148b784\_90_alu for cells of type $alu.
+Using template $paramod$4e6ee5eb737cf7428f8e246e911ae1dac9ae2979\_90_alu for cells of type $alu.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \w [68] (1 bits, unsigned)
+  add \w [71] (1 bits, unsigned)
+  add \w [70] (1 bits, unsigned)
+  add \w [69] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \MUL[3].x * \w [31:24] (8x8 bits, signed)
+  add \MUL[1].x * \w [15:8] (8x8 bits, signed)
+  add \MUL[0].x * \w [7:4] (8x4 bits, signed)
+  add \MUL[7].x * \w [63:60] (8x4 bits, signed)
+  add \MUL[6].x * \w [55:52] (8x4 bits, signed)
+  add \MUL[5].x * \w [47:44] (8x4 bits, signed)
+  add \MUL[4].x * \w [39:36] (8x4 bits, signed)
+  add \MUL[3].x * \w [31:28] (8x4 bits, signed)
+  add \MUL[2].x * \w [23:20] (8x4 bits, signed)
+  add \MUL[1].x * \w [15:12] (8x4 bits, signed)
+  packed 32 (4) bits / 4 words into adder tree
+  add \w [72] (1 bits, unsigned)
+  add \w [75] (1 bits, unsigned)
+  add \w [74] (1 bits, unsigned)
+  add \w [73] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \MUL[0].x * \w [7:0] (8x8 bits, signed)
+  add \MUL[5].x * \w [47:40] (8x8 bits, signed)
+  add \w [64] (1 bits, unsigned)
+  add \w [67] (1 bits, unsigned)
+  add \w [66] (1 bits, unsigned)
+  add \w [65] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \MUL[6].x * \w [55:48] (8x8 bits, signed)
+  add \MUL[2].x * \w [23:16] (8x8 bits, signed)
+  add \w [76] (1 bits, unsigned)
+  add \w [79] (1 bits, unsigned)
+  add \w [78] (1 bits, unsigned)
+  add \w [77] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \MUL[7].x * \w [63:56] (8x8 bits, signed)
+  add \MUL[0].x * \w [3:0] (8x4 bits, signed)
+  add \MUL[7].x * \w [59:56] (8x4 bits, signed)
+  add \MUL[6].x * \w [51:48] (8x4 bits, signed)
+  add \MUL[5].x * \w [43:40] (8x4 bits, signed)
+  add \MUL[4].x * \w [35:32] (8x4 bits, signed)
+  add \MUL[3].x * \w [27:24] (8x4 bits, signed)
+  add \MUL[2].x * \w [19:16] (8x4 bits, signed)
+  add \MUL[1].x * \w [11:8] (8x4 bits, signed)
+  packed 32 (4) bits / 4 words into adder tree
+  add \MUL[4].x * \w [39:32] (8x8 bits, signed)
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010011 for cells of type $fa.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~3355 debug messages>
+
+2.23. Executing OPT pass (performing simple optimizations).
+
+2.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module parallel4.
+<suppressed ~4114 debug messages>
+
+2.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\parallel4'.
+Computing hashes of 13869 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 12449 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 11817 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 11356 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 11002 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 10733 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 10469 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 10289 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 10209 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 10089 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9981 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9913 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9853 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9803 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9783 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9751 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9719 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9703 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9679 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9667 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9661 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9653 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9645 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9641 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9637 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9633 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+Computing hashes of 9631 cells of `\parallel4'.
+Finding duplicate cells in `\parallel4'.
+<suppressed ~12714 debug messages>
+Removed a total of 4238 cells.
+
+2.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \parallel4..
+Removed 495 unused cells and 2367 unused wires.
+<suppressed ~496 debug messages>
+
+2.23.5. Finished fast OPT passes.
+
+2.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `parallel4'. Setting top module to parallel4.
+
+2.24.1. Analyzing design hierarchy..
+Top module:  \parallel4
+
+2.24.2. Analyzing design hierarchy..
+Top module:  \parallel4
+Removed 0 unused modules.
+
+2.25. Printing statistics.
+
+=== parallel4 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1668 wires
+    16674 wire bits
+      167 public wires
+     2330 public wire bits
+        7 ports
+      276 port bits
+     9136 cells
+     4085   $_AND_
+      217   $_MUX_
+       77   $_NOT_
+     1724   $_OR_
+     3033   $_XOR_
+
+2.26. Executing CHECK pass (checking for obvious problems).
+Checking module parallel4...
+Found and reported 0 problems.
+
+3. Executing ABC pass (technology mapping using ABC).
+
+3.1. Extracting gate netlist of module `\parallel4' to `<abc-temp-dir>/input.blif'..

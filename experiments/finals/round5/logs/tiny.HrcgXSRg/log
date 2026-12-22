@@ -1,0 +1,75 @@
+SET XS_PROJECT_ROOT: /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/pair
+SET NOOP_HOME (XiangShan RTL Home): /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/pair/XiangShan
+SET NEMU_HOME: /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/pair/NEMU
+SET AM_HOME: /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/pair/nexus-am
+SET DRAMSIM3_HOME: /home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/pair/DRAMsim3
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+make: Entering directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/tiny.HrcgXSRg/transition'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/pair/nexus-am}
++ CC main.c
+# Building lib-am [riscv64-xs]
++ CC src/noop/isa/riscv/trm.c
++ AS src/nemu/common/mainargs.S
++ CC src/noop/isa/riscv/perf.c
++ CC src/noop/common/uartlite.c
++ CC src/noop/common/serial-16550.c
++ CC src/nemu/isa/riscv/cte.c
++ AS src/nemu/isa/riscv/trap.S
++ CC src/nemu/isa/riscv/cte64.c
++ AS src/nemu/isa/riscv/mtime.S
++ CC src/nemu/isa/riscv/vme.c
++ CC src/xs/common/ioe.c
++ CC src/noop/common/input.c
++ CC src/noop/common/timer.c
++ CC src/noop/isa/riscv/instr.c
++ CC src/xs/isa/riscv/mpe.c
++ CC src/xs/isa/riscv/clint.c
++ CC src/xs/isa/riscv/pmp.c
++ CC src/xs/isa/riscv/plic.c
++ CC src/xs/isa/riscv/pma.c
++ CC src/xs/isa/riscv/cache.c
++ AS src/nemu/isa/riscv/boot/start.S
++ AR -> build/am-riscv64-xs.a
+# Building lib-klib [riscv64-xs]
++ CC src/io.c
++ CC src/atomic.c
++ CC src/stdlib.c
++ CC src/cpp.c
++ CC src/printf.c
++ CC src/string.c
++ CC src/int64.c
++ AR -> build/klib-riscv64-xs.a
+# Creating binary image [riscv64-xs]
++ LD -> build/pilot-riscv64-xs.elf
+/nix/store/41mz0ydznri9g7c5pm1b9r4axnv1n5cm-riscv64-unknown-linux-gnu-binutils-2.46/bin/riscv64-unknown-linux-gnu-ld.bfd: warning: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/tiny.HrcgXSRg/transition/build/pilot-riscv64-xs.elf has a LOAD segment with RWX permissions
++ OBJCOPY -> build/pilot-riscv64-xs.bin
+make: Leaving directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/tiny.HrcgXSRg/transition'
+make: Entering directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/tiny.HrcgXSRg/perf2'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/.r5clean.uXo8Cey5/pair/nexus-am}
++ CC main.c
+# Building lib-am [riscv64-xs]
++ AS src/nemu/common/mainargs.S
++ AR -> build/am-riscv64-xs.a
+# Building lib-klib [riscv64-xs]
+# Creating binary image [riscv64-xs]
++ LD -> build/pilot-riscv64-xs.elf
+/nix/store/41mz0ydznri9g7c5pm1b9r4axnv1n5cm-riscv64-unknown-linux-gnu-binutils-2.46/bin/riscv64-unknown-linux-gnu-ld.bfd: warning: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/tiny.HrcgXSRg/perf2/build/pilot-riscv64-xs.elf has a LOAD segment with RWX permissions
++ OBJCOPY -> build/pilot-riscv64-xs.bin
+make: Leaving directory '/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/logs/tiny.HrcgXSRg/perf2'
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/images.py", line 39, in <module>
+    if __name__=='__main__':build(sys.argv[1],Path(sys.argv[2]))
+                            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/images.py", line 31, in build
+    assert sum(mask)==263172 and sha(bytes(v for i,v in enumerate(image) if not mask[i]))==meta['constant']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

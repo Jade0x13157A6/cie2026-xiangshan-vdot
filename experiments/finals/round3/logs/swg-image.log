@@ -1,0 +1,94 @@
+/home/jade/work/xiangshan-vdot/r3swg.l1_kuzvn
+
+/home/jade/work/xiangshan-vdot/core-pilot.DTZeKC/build/pilot-riscv64-xs.elf:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+00000000800001f8 <sw>:
+    800001f8:	1141                	addi	sp,sp,-16
+    800001fa:	e022                	sd	s0,0(sp)
+    800001fc:	e406                	sd	ra,8(sp)
+    800001fe:	0800                	addi	s0,sp,16
+    80000200:	82aa                	mv	t0,a0
+    80000202:	832e                	mv	t1,a1
+    80000204:	83b2                	mv	t2,a2
+    80000206:	8e36                	mv	t3,a3
+    80000208:	cc047057          	vsetivli	zero,8,e8,m1,ta,ma
+    8000020c:	5e003457          	vmv.v.i	v8,0
+    80000210:	5e0034d7          	vmv.v.i	v9,0
+    80000214:	5e003557          	vmv.v.i	v10,0
+    80000218:	5e0035d7          	vmv.v.i	v11,0
+    8000021c:	5e003657          	vmv.v.i	v12,0
+    80000220:	5e0036d7          	vmv.v.i	v13,0
+    80000224:	5e003757          	vmv.v.i	v14,0
+    80000228:	5e0037d7          	vmv.v.i	v15,0
+    8000022c:	02028087          	vle8.v	v1,(t0)
+    80000230:	02a1                	addi	t0,t0,8
+    80000232:	62830807          	vl4r.v	v16,(t1)
+    80000236:	04030313          	addi	t1,t1,64
+    8000023a:	3f043a57          	vslidedown.vi	v20,v16,8
+    8000023e:	3f143ad7          	vslidedown.vi	v21,v17,8
+    80000242:	3f243b57          	vslidedown.vi	v22,v18,8
+    80000246:	3f343bd7          	vslidedown.vi	v23,v19,8
+    8000024a:	cb008457          	.word	0xcb008457
+    8000024e:	cb4084d7          	.word	0xcb4084d7
+    80000252:	cb108557          	.word	0xcb108557
+    80000256:	cb5085d7          	.word	0xcb5085d7
+    8000025a:	cb208657          	.word	0xcb208657
+    8000025e:	cb6086d7          	.word	0xcb6086d7
+    80000262:	cb308757          	.word	0xcb308757
+    80000266:	cb7087d7          	.word	0xcb7087d7
+    8000026a:	1e7d                	addi	t3,t3,-1
+    8000026c:	fc0e10e3          	bnez	t3,8000022c <sw+0x34>
+    80000270:	cd00f057          	vsetivli	zero,1,e32,m1,ta,ma
+    80000274:	0203e427          	vse32.v	v8,(t2)
+    80000278:	0391                	addi	t2,t2,4
+    8000027a:	0203e4a7          	vse32.v	v9,(t2)
+    8000027e:	0391                	addi	t2,t2,4
+    80000280:	0203e527          	vse32.v	v10,(t2)
+    80000284:	0391                	addi	t2,t2,4
+    80000286:	0203e5a7          	vse32.v	v11,(t2)
+    8000028a:	0391                	addi	t2,t2,4
+    8000028c:	0203e627          	vse32.v	v12,(t2)
+    80000290:	0391                	addi	t2,t2,4
+    80000292:	0203e6a7          	vse32.v	v13,(t2)
+    80000296:	0391                	addi	t2,t2,4
+    80000298:	0203e727          	vse32.v	v14,(t2)
+    8000029c:	0391                	addi	t2,t2,4
+    8000029e:	0203e7a7          	vse32.v	v15,(t2)
+    800002a2:	0391                	addi	t2,t2,4
+    800002a4:	60a2                	ld	ra,8(sp)
+    800002a6:	6402                	ld	s0,0(sp)
+    800002a8:	0141                	addi	sp,sp,16
+    800002aa:	8082                	ret
+
+Disassembly of section .text.startup:
+
+Disassembly of section .text._putc:
+
+Disassembly of section .text._halt:
+
+Disassembly of section .text._trm_init:
+
+Disassembly of section .text.__am_init_uartlite:
+
+Disassembly of section .text.__am_uartlite_putchar:
+
+Disassembly of section .text._out_null:
+
+Disassembly of section .text._out_rev:
+
+Disassembly of section .text._ntoa_long:
+
+Disassembly of section .text._etoa:
+
+Disassembly of section .text._ftoa:
+
+Disassembly of section .text._out_char:
+
+Disassembly of section .text._vsnprintf:
+
+Disassembly of section .text.printf_:
+
+offset 504 size 180 691eccaf5541f2eef3788f48a2261ec8bc098658446761ac022088721762ea29

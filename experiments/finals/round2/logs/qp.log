@@ -1,0 +1,9 @@
+numpy 2.3.5 steps 32 pilot True
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round2/quality.py", line 49, in <module>
+    sp,order=setup()
+             ~~~~~^^
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round2/quality.py", line 10, in setup
+    x=m.samples[key]
+      ~~~~~~~~~^^^^^
+KeyError: ('cls', 0)

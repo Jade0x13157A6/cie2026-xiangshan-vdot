@@ -1,0 +1,1 @@
+Dense-only ABC exceeded 150 s pilot budget, stopped own mapping subprocess

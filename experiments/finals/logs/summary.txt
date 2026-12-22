@@ -1,0 +1,79 @@
+Host ns/position orig 16 quant 25855
+Host ns/position orig 16 gemv 343932
+Host ns/position orig 16 scale 8845
+Host ns/position orig 16 rms 2295
+Host ns/position orig 16 rope 692
+Host ns/position orig 16 cache_write 239
+Host ns/position orig 16 qk_max 3562
+Host ns/position orig 16 exp_sum 3838
+Host ns/position orig 16 value_norm 2474
+Host ns/position orig 16 swiglu 9604
+Host ns/position orig 16 residual 739
+Host ns/position orig 16 argmax 1654
+Host ns/position orig 64 quant 26543
+Host ns/position orig 64 gemv 370952
+Host ns/position orig 64 scale 9934
+Host ns/position orig 64 rms 2522
+Host ns/position orig 64 rope 684
+Host ns/position orig 64 cache_write 241
+Host ns/position orig 64 qk_max 14254
+Host ns/position orig 64 exp_sum 13295
+Host ns/position orig 64 value_norm 8486
+Host ns/position orig 64 swiglu 9475
+Host ns/position orig 64 residual 727
+Host ns/position orig 64 argmax 1712
+Host ns/position orig 128 quant 26493
+Host ns/position orig 128 gemv 354085
+Host ns/position orig 128 scale 9166
+Host ns/position orig 128 rms 2315
+Host ns/position orig 128 rope 695
+Host ns/position orig 128 cache_write 268
+Host ns/position orig 128 qk_max 27693
+Host ns/position orig 128 exp_sum 28159
+Host ns/position orig 128 value_norm 18414
+Host ns/position orig 128 swiglu 9288
+Host ns/position orig 128 residual 788
+Host ns/position orig 128 argmax 1698
+Host ns/position opt 16 quant 24513
+Host ns/position opt 16 gemv 324413
+Host ns/position opt 16 scale 8869
+Host ns/position opt 16 rms 2200
+Host ns/position opt 16 rope 612
+Host ns/position opt 16 cache_write 250
+Host ns/position opt 16 qk_max 3577
+Host ns/position opt 16 exp_sum 4285
+Host ns/position opt 16 value_norm 2478
+Host ns/position opt 16 swiglu 8519
+Host ns/position opt 16 residual 748
+Host ns/position opt 16 argmax 1578
+Host ns/position opt 64 quant 23901
+Host ns/position opt 64 gemv 326009
+Host ns/position opt 64 scale 8712
+Host ns/position opt 64 rms 2241
+Host ns/position opt 64 rope 594
+Host ns/position opt 64 cache_write 232
+Host ns/position opt 64 qk_max 11390
+Host ns/position opt 64 exp_sum 11653
+Host ns/position opt 64 value_norm 8763
+Host ns/position opt 64 swiglu 8693
+Host ns/position opt 64 residual 772
+Host ns/position opt 64 argmax 1599
+Host ns/position opt 128 quant 24295
+Host ns/position opt 128 gemv 333474
+Host ns/position opt 128 scale 9142
+Host ns/position opt 128 rms 2361
+Host ns/position opt 128 rope 623
+Host ns/position opt 128 cache_write 237
+Host ns/position opt 128 qk_max 25854
+Host ns/position opt 128 exp_sum 25895
+Host ns/position opt 128 value_norm 20523
+Host ns/position opt 128 swiglu 8732
+Host ns/position opt 128 residual 811
+Host ns/position opt 128 argmax 1572
+PPA original 38120 1275 47406.520000 6.2399 {"AND2_X1": 756, "AND2_X2": 2, "AND3_X1": 66, "AND3_X2": 2, "AND4_X1": 21, "AND4_X2": 1, "AOI211_X1": 1137, "AOI211_X2": 4, "AOI21_X1": 5143, "AOI21_X2": 20, "AOI21_X4": 7, "AOI221_X1": 793, "AOI221_X2": 1, "AOI222_X1": 156, "AOI22_X1": 739, "AOI22_X2": 4, "AOI22_X4": 1, "BUF_X1": 2959, "BUF_X2": 116, "BUF_X4": 9, "CLKBUF_X1": 564, "CLKBUF_X2": 11, "CLKBUF_X3": 38, "DFF_X1": 1275, "INV_X1": 1421, "INV_X2": 2, "MUX2_X1": 3915, "MUX2_X2": 7, "NAND2_X1": 3715, "NAND2_X2": 2, "NAND3_X1": 501, "NAND3_X4": 1, "NAND4_X1": 147, "NOR2_X1": 3714, "NOR2_X2": 5, "NOR2_X4": 1, "NOR3_X1": 504, "NOR3_X2": 2, "NOR3_X4": 2, "NOR4_X1": 114, "NOR4_X2": 1, "OAI211_X1": 1263, "OAI211_X2": 2, "OAI21_X1": 5582, "OAI21_X2": 24, "OAI21_X4": 12, "OAI221_X1": 803, "OAI222_X1": 66, "OAI222_X2": 1, "OAI22_X1": 676, "OAI22_X2": 1, "OAI33_X1": 55, "OR2_X1": 601, "OR2_X4": 1, "OR3_X1": 121, "OR3_X4": 1, "OR4_X1": 21, "XNOR2_X1": 739, "XNOR2_X2": 8, "XOR2_X1": 261, "XOR2_X2": 3}
+PPA stage3 42752 1335 52685.822000 6.2282 {"AND2_X1": 829, "AND2_X2": 3, "AND3_X1": 210, "AND3_X2": 1, "AND4_X1": 29, "AND4_X2": 1, "AOI211_X1": 1171, "AOI211_X2": 3, "AOI21_X1": 5872, "AOI21_X2": 15, "AOI21_X4": 2, "AOI221_X1": 912, "AOI221_X2": 2, "AOI221_X4": 2, "AOI222_X1": 171, "AOI22_X1": 791, "AOI22_X2": 2, "BUF_X1": 3277, "BUF_X2": 66, "BUF_X4": 6, "CLKBUF_X1": 583, "CLKBUF_X2": 4, "CLKBUF_X3": 18, "DFF_X1": 1335, "INV_X1": 1699, "INV_X2": 1, "MUX2_X1": 4115, "MUX2_X2": 3, "NAND2_X1": 4495, "NAND2_X2": 4, "NAND3_X1": 689, "NAND3_X2": 1, "NAND4_X1": 134, "NOR2_X1": 4188, "NOR2_X2": 4, "NOR3_X1": 598, "NOR3_X2": 2, "NOR3_X4": 1, "NOR4_X1": 125, "OAI211_X1": 1126, "OAI211_X2": 3, "OAI21_X1": 5739, "OAI21_X2": 19, "OAI21_X4": 6, "OAI221_X1": 735, "OAI222_X1": 57, "OAI22_X1": 662, "OAI33_X1": 69, "OR2_X1": 757, "OR2_X2": 1, "OR3_X1": 169, "OR4_X1": 21, "XNOR2_X1": 1402, "XNOR2_X2": 4, "XOR2_X1": 617, "XOR2_X2": 1}
+PPA stage4 43198 1375 53342.044000 6.3264 {"AND2_X1": 850, "AND2_X2": 2, "AND3_X1": 170, "AND3_X2": 1, "AND3_X4": 1, "AND4_X1": 23, "AND4_X2": 1, "AOI211_X1": 1153, "AOI211_X2": 2, "AOI21_X1": 5746, "AOI21_X2": 21, "AOI21_X4": 3, "AOI221_X1": 871, "AOI221_X2": 1, "AOI221_X4": 6, "AOI222_X1": 165, "AOI22_X1": 815, "AOI22_X2": 2, "BUF_X1": 3219, "BUF_X2": 103, "BUF_X4": 15, "CLKBUF_X1": 576, "CLKBUF_X2": 11, "CLKBUF_X3": 38, "DFF_X1": 1375, "INV_X1": 1766, "MUX2_X1": 4037, "MUX2_X2": 4, "NAND2_X1": 4685, "NAND2_X2": 6, "NAND2_X4": 1, "NAND3_X1": 659, "NAND3_X2": 1, "NAND4_X1": 145, "NOR2_X1": 4137, "NOR2_X2": 8, "NOR2_X4": 1, "NOR3_X1": 551, "NOR3_X2": 1, "NOR4_X1": 123, "NOR4_X2": 2, "OAI211_X1": 1148, "OAI211_X2": 2, "OAI21_X1": 5848, "OAI21_X2": 24, "OAI21_X4": 3, "OAI221_X1": 852, "OAI222_X1": 65, "OAI22_X1": 710, "OAI22_X2": 1, "OAI33_X1": 80, "OR2_X1": 828, "OR2_X2": 1, "OR2_X4": 1, "OR3_X1": 166, "OR4_X1": 17, "XNOR2_X1": 1442, "XNOR2_X2": 7, "XOR2_X1": 705, "XOR2_X2": 1}
+PPA isolate 43037 1343 53250.008000 6.3499 {"AND2_X1": 805, "AND2_X2": 3, "AND2_X4": 1, "AND3_X1": 189, "AND3_X2": 2, "AND4_X1": 27, "AOI211_X1": 1164, "AOI211_X2": 1, "AOI21_X1": 5692, "AOI21_X2": 31, "AOI21_X4": 4, "AOI221_X1": 925, "AOI221_X2": 2, "AOI221_X4": 1, "AOI222_X1": 150, "AOI22_X1": 839, "AOI22_X2": 1, "BUF_X1": 3218, "BUF_X2": 90, "BUF_X4": 37, "CLKBUF_X1": 543, "CLKBUF_X2": 11, "CLKBUF_X3": 49, "DFF_X1": 1343, "INV_X1": 1694, "INV_X2": 2, "MUX2_X1": 4200, "MUX2_X2": 6, "NAND2_X1": 4694, "NAND2_X2": 8, "NAND2_X4": 3, "NAND3_X1": 656, "NAND3_X2": 1, "NAND4_X1": 133, "NOR2_X1": 4141, "NOR2_X2": 7, "NOR2_X4": 1, "NOR3_X1": 620, "NOR3_X2": 3, "NOR3_X4": 1, "NOR4_X1": 126, "NOR4_X4": 1, "OAI211_X1": 1153, "OAI211_X2": 2, "OAI21_X1": 5670, "OAI21_X2": 31, "OAI21_X4": 8, "OAI221_X1": 792, "OAI221_X2": 2, "OAI222_X1": 56, "OAI22_X1": 668, "OAI33_X1": 60, "OR2_X1": 805, "OR2_X2": 5, "OR2_X4": 2, "OR3_X1": 181, "OR4_X1": 27, "XNOR2_X1": 1419, "XNOR2_X2": 5, "XOR2_X1": 723, "XOR2_X2": 3}
+PPA fixed 43209 1375 53507.230000 6.2418 {"AND2_X1": 896, "AND2_X2": 1, "AND3_X1": 184, "AND4_X1": 23, "AND4_X2": 1, "AOI211_X1": 1198, "AOI211_X2": 6, "AOI21_X1": 5540, "AOI21_X2": 18, "AOI21_X4": 6, "AOI221_X1": 879, "AOI221_X2": 2, "AOI221_X4": 1, "AOI222_X1": 159, "AOI22_X1": 833, "AOI22_X2": 4, "BUF_X1": 3239, "BUF_X2": 114, "BUF_X4": 6, "CLKBUF_X1": 581, "CLKBUF_X2": 15, "CLKBUF_X3": 56, "DFF_X1": 1375, "INV_X1": 1805, "MUX2_X1": 4147, "MUX2_X2": 2, "NAND2_X1": 4542, "NAND2_X2": 3, "NAND3_X1": 599, "NAND3_X2": 1, "NAND4_X1": 139, "NOR2_X1": 4101, "NOR2_X2": 4, "NOR3_X1": 640, "NOR3_X2": 1, "NOR4_X1": 133, "NOR4_X2": 1, "OAI211_X1": 1167, "OAI211_X2": 2, "OAI21_X1": 5870, "OAI21_X2": 38, "OAI21_X4": 9, "OAI221_X1": 784, "OAI222_X1": 75, "OAI22_X1": 731, "OAI22_X2": 1, "OAI33_X1": 98, "OR2_X1": 801, "OR3_X1": 183, "OR4_X1": 21, "XNOR2_X1": 1481, "XNOR2_X2": 4, "XOR2_X1": 688, "XOR2_X2": 1}
+PPA sparse 42716 1335 52821.482000 6.2700 {"AND2_X1": 828, "AND3_X1": 201, "AND4_X1": 28, "AND4_X2": 1, "AOI211_X1": 1188, "AOI211_X2": 4, "AOI211_X4": 1, "AOI21_X1": 5536, "AOI21_X2": 28, "AOI21_X4": 2, "AOI221_X1": 881, "AOI221_X4": 1, "AOI222_X1": 150, "AOI22_X1": 799, "AOI22_X2": 4, "BUF_X1": 3131, "BUF_X2": 140, "BUF_X4": 5, "BUF_X8": 2, "CLKBUF_X1": 556, "CLKBUF_X2": 14, "CLKBUF_X3": 62, "DFF_X1": 1335, "INV_X1": 1712, "MUX2_X1": 4134, "MUX2_X2": 4, "NAND2_X1": 4593, "NAND2_X2": 5, "NAND3_X1": 682, "NAND3_X2": 1, "NAND4_X1": 153, "NOR2_X1": 4031, "NOR2_X2": 3, "NOR3_X1": 568, "NOR3_X2": 2, "NOR3_X4": 1, "NOR4_X1": 136, "NOR4_X2": 1, "OAI211_X1": 1236, "OAI211_X2": 3, "OAI21_X1": 5827, "OAI21_X2": 27, "OAI21_X4": 9, "OAI221_X1": 739, "OAI221_X2": 1, "OAI221_X4": 1, "OAI222_X1": 53, "OAI22_X1": 689, "OAI33_X1": 99, "OR2_X1": 846, "OR2_X2": 2, "OR2_X4": 1, "OR3_X1": 167, "OR4_X1": 23, "XNOR2_X1": 1406, "XNOR2_X2": 5, "XOR2_X1": 658, "XOR2_X2": 1}
+PPA dense_csa 42113 1295 52164.728000 6.5122 {"AND2_X1": 913, "AND2_X2": 1, "AND3_X1": 157, "AND3_X2": 2, "AND3_X4": 1, "AND4_X1": 43, "AND4_X4": 1, "AOI211_X1": 1223, "AOI211_X2": 10, "AOI21_X1": 5458, "AOI21_X2": 46, "AOI21_X4": 11, "AOI221_X1": 845, "AOI221_X2": 1, "AOI221_X4": 8, "AOI222_X1": 143, "AOI22_X1": 792, "AOI22_X2": 3, "BUF_X1": 3126, "BUF_X2": 77, "BUF_X4": 145, "BUF_X8": 2, "CLKBUF_X1": 471, "CLKBUF_X2": 14, "CLKBUF_X3": 15, "DFF_X1": 1295, "INV_X1": 1713, "INV_X2": 2, "MUX2_X1": 3974, "MUX2_X2": 14, "NAND2_X1": 4508, "NAND2_X2": 6, "NAND2_X4": 3, "NAND3_X1": 539, "NAND3_X2": 1, "NAND3_X4": 1, "NAND4_X1": 163, "NOR2_X1": 4122, "NOR2_X2": 8, "NOR2_X4": 2, "NOR3_X1": 604, "NOR3_X2": 4, "NOR4_X1": 149, "NOR4_X2": 2, "OAI211_X1": 1171, "OAI211_X2": 3, "OAI211_X4": 1, "OAI21_X1": 5609, "OAI21_X2": 42, "OAI21_X4": 24, "OAI221_X1": 814, "OAI221_X2": 3, "OAI222_X1": 71, "OAI22_X1": 736, "OAI22_X2": 1, "OAI33_X1": 70, "OR2_X1": 748, "OR2_X2": 4, "OR3_X1": 176, "OR3_X2": 1, "OR4_X1": 31, "XNOR2_X1": 1318, "XNOR2_X2": 12, "XOR2_X1": 656, "XOR2_X2": 4}

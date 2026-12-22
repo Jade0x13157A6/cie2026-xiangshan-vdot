@@ -1,0 +1,16 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using seed = 0
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is build/pilot-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+00 3125 2829 3986
+01 1722 2250 954
+10 2479 2635 3757
+11 1065 2191 952
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 63662, cycleCnt = 44309, IPC = 1.436774
+[0m[34mSeed=0 Guest cycle spent: 44329 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 265654ms
+[0m

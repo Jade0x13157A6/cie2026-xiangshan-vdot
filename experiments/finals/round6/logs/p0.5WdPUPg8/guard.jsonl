@@ -1,0 +1,17 @@
+{"time": "2026-12-22T20:28:36+01:00", "event": "start", "throttle": 2005230, "ac": 1, "bat": 99, "state": "Not charging", "temp": 79.0, "mem": 5948}
+{"time": "2026-12-22T20:28:38+01:00", "event": "run", "throttle": 2005230, "ac": 1, "bat": 99, "state": "Not charging", "temp": 54.0, "mem": 5938}
+{"time": "2026-12-22T20:28:53+01:00", "event": "run", "throttle": 2005230, "ac": 1, "bat": 99, "state": "Not charging", "temp": 63.0, "mem": 5931}
+{"time": "2026-12-22T20:29:08+01:00", "event": "run", "throttle": 2005230, "ac": 1, "bat": 99, "state": "Not charging", "temp": 59.0, "mem": 5986}
+{"time": "2026-12-22T20:29:24+01:00", "event": "run", "throttle": 2005230, "ac": 1, "bat": 99, "state": "Not charging", "temp": 60.0, "mem": 5908}
+{"time": "2026-12-22T20:29:39+01:00", "event": "run", "throttle": 2005230, "ac": 1, "bat": 99, "state": "Not charging", "temp": 62.0, "mem": 5954}
+{"time": "2026-12-22T20:29:54+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 83.0, "mem": 5898}
+{"time": "2026-12-22T20:30:09+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 56.0, "mem": 5915}
+{"time": "2026-12-22T20:30:24+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 60.0, "mem": 5984}
+{"time": "2026-12-22T20:30:39+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 63.0, "mem": 6040}
+{"time": "2026-12-22T20:30:54+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 61.0, "mem": 5999}
+{"time": "2026-12-22T20:31:09+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 58.0, "mem": 6019}
+{"time": "2026-12-22T20:31:24+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 61.0, "mem": 6001}
+{"time": "2026-12-22T20:31:39+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 61.0, "mem": 6016}
+{"time": "2026-12-22T20:31:55+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 63.0, "mem": 5953}
+{"time": "2026-12-22T20:32:10+01:00", "event": "run", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 58.0, "mem": 5975}
+{"time": "2026-12-22T20:32:20+01:00", "event": "finished", "throttle": 2005258, "ac": 1, "bat": 99, "state": "Not charging", "temp": 58.0, "mem": 5996}

@@ -1,0 +1,8 @@
+KIND=3
+seed=20261222 randomized= 64 requests= 309 {'mode0': 39, 'mode1': 37, 'mode2': 38, 'mode3': 37, 'mode4': 40, 'mode5': 40, 'mode6': 38, 'mode7': 38, 'error': 2}
+PASS cycles=310
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/tb.sv:21: $finish called at 1244 (1s)
+KIND=4
+seed=20261222 randomized= 64 requests= 309 {'mode0': 39, 'mode1': 37, 'mode2': 38, 'mode3': 37, 'mode4': 40, 'mode5': 40, 'mode6': 38, 'mode7': 38, 'error': 2}
+PASS cycles=386
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/tb.sv:21: $finish called at 1548 (1s)

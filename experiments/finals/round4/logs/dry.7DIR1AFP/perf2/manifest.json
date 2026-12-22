@@ -1,0 +1,26 @@
+{
+  "elf": "/home/jade/work/xiangshan-vdot/core-pilot.SoIm5s/build/pilot-riscv64-xs.elf",
+  "elf_sha": "750176a1acf45418df0ce4aec50936b2b1f80cf60a81fa8e838e48794ca5c2ff",
+  "cmd": [
+    "bash",
+    "core.sh",
+    "round4/model.py",
+    "old",
+    "2",
+    "rg2,sw4,peak,pair,align"
+  ],
+  "options": "rg2,sw4,peak,pair,align",
+  "steps": 2,
+  "check_kv": false,
+  "constant": "20d917cb2aef4a3459d7523b2f642d4d12309bb7737bfda95157c9b4acf22319",
+  "binaries": {
+    "old": "f54d6777bf1eeb2068d0ca18bd20f86008147903f262576f099a7908b5d51524",
+    "swg": "9e45dd89ccee5db0b710cd682d00ac939b4f24c48c5de81d98e662226b91b1fc",
+    "u16": "a0e61d62fe974fb403ac8123338866a0d3634bda608ed75ecb4d3b05edb23e79",
+    "rv16": "d85822a602936a26d22882dfad566a15c125de15c4c1a286e16b13f43b01a6db",
+    "fu16": "c38645a696cb1443eb6bf30e2e0d8fee7ff2dd4a8ede2ff8f331c5ebb376ba56",
+    "adapt": "524e020cdd147906f073bbb5bd2a57553479f24756620adee5f2777eac55459f",
+    "rvf": "5d992dfa53e7d294460b3625f931fd935eb7b2178d9309e7bd5d0dc53156610d",
+    "fu4": "9f9bac022cfa4731fdb3d0bf681ed05aa6fb9d83d874047a8e1163c427c060e8"
+  }
+}

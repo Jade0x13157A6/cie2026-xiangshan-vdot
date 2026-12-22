@@ -1,0 +1,40 @@
+--- a/src/isa/riscv64/instr/rvv/decode.h
++++ b/src/isa/riscv64/instr/rvv/decode.h
+@@ -207,6 +207,7 @@
+   
+   def_INSTR_TAB("111010 1 ????? ????? ??? ????? ????? ??", vdot);
+   def_INSTR_TAB("111011 1 ????? ????? ??? ????? ????? ??", vdot);
++  def_INSTR_TAB("110100 1 ????? ????? ??? ????? ????? ??", vdot);
+   def_INSTR_TAB("110011 1 ????? ????? ??? ????? ????? ??", vdot);
+   def_INSTR_TAB("110010 1 ????? ????? ??? ????? ????? ??", vdot);
+   return EXEC_ID_inv;
+--- a/src/isa/riscv64/instr/rvv/vcompute.h
++++ b/src/isa/riscv64/instr/rvv/vcompute.h
+@@ -266,6 +266,27 @@
+ }
+ 
+ def_EHelper(vdot) {
++  /* VDOT16.VV uses all bytes of both sources, including when vd aliases. */
++  if ((s->isa.instr.val & 0xfe00707fU) == 0xd2000057U) {
++    if (s->src_vmode != SRC_VV || s->vm != 1 ||
++        vtype->vsew != 0 || vtype->vlmul != 0 ||
++        vl->val != 16 || vstart->val != 0) longjmp_exception(EX_II);
++    int32_t sum = 0;
++    for (int j = 0; j < 16; ++j) {
++      rtlreg_t x = 0, w = 0;
++      get_vreg(id_src1->reg, j, &x, 0, 0, 1, 1);
++      get_vreg(id_src2->reg, j, &w, 0, 0, 1, 1);
++      sum += (int32_t)(int8_t)(uint8_t)x * (int32_t)(int8_t)(uint8_t)w;
++    }
++    for (int j = 0; j < 16; ++j) {
++      rtlreg_t byte = j < 4 ? ((uint32_t)sum >> (8*j)) & 255U : 0;
++      set_vreg(id_dest->reg, j, byte, 0, 0, 1);
++    }
++    rtl_li(s, s0, 0);
++    vcsr_write(IDXVSTART, s0);
++    vp_set_dirty();
++    return;
++  }
+   /* Two signed dot8 products share vs1. Read all three sources before vd. */
+   if ((s->isa.instr.val & 0xfe00707fU) == 0xce000057U) {
+     if (s->src_vmode != SRC_VV || s->vm != 1 ||

@@ -1,0 +1,188 @@
+/home/jade/work/xiangshan-vdot/r2energy.3jh9a30c
+/home/jade/work/xiangshan-vdot/ppa.0C3Znm/map/stage4.sta.v 42dafe24086b21484f819bab4730cd3e08aef8309e741ada56c16465c9cebd09
+/home/jade/work/xiangshan-vdot/ppa.0C3Znm/map/stage4.sta.tcl 6a4a3fb4ad8d5d502fe73613d8b7d5a7ec46012d3deba4910b88e7d04ceac8b1
+/home/jade/work/xiangshan-vdot/ppa.0C3Znm/map/stage4.mapped.json 895eb92f25513398d0ddf9c7052e93db531e49bc6e7d68555a118c7f6b00b7e4
+/home/jade/work/xiangshan-vdot/ppa.qc8DsO/fixed/fixed.sta.v 3324ec3de56a55a512c9e0d5fb2b5220f39888a9d73bd2374a5accbbaff1960f
+/home/jade/work/xiangshan-vdot/ppa.qc8DsO/fixed/fixed.sta.tcl 835495e972f56c737b7d53995872d1fb503a7030bc389e647e1ab7756bab8bc1
+/home/jade/work/xiangshan-vdot/ppa.qc8DsO/fixed/fixed.mapped.json f1ea0c10ed4bca161ae09c4c530f99302158b79d722a491289158b6c56da3bb9
+/home/jade/work/xiangshan-vdot/ppa.5q1ClG/isolate/isolate.sta.v f8ef1f28f80256cff9f5afa10154ee51aadd2a5b8be39550d4fb4e25702375b2
+/home/jade/work/xiangshan-vdot/ppa.5q1ClG/isolate/isolate.sta.tcl de62f7e13b382c550b607acf64bdbfc3b0b4685aaf9b1e9f8de43e12a1c4fa8c
+/home/jade/work/xiangshan-vdot/ppa.5q1ClG/isolate/isolate.mapped.json 3fdd24114b4e2d34bcfb710d0c5323effd694fa74060a7ef1b23dab6d9250547
+=== dense-stage4 compile ===
+=== dense-stage4 simulate ===
+VCD info: dumpfile activity.raw.vcd opened for output.
+MEASUREMENT BEGIN t_ps=70000
+MEASUREMENT END t_ps=150000
+WORKLOAD PASS stage4 dense operations=8 cycles=8
+tb.sv:1646: $finish called at 150000 (1ps)
+=== dense-stage4 power ===
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Annotated 161905 pin activities.
+vcd         161905
+unannotated     0
+Group                       Internal       Switching         Leakage           Total
+                               Power           Power           Power           Power (Watts)
+------------------------------------------------------------------------------------
+Sequential           1.010906417e-03 3.200685023e-05 1.056221518e-04 1.148535404e-03  21.6%
+Combinational        1.444626250e-03 1.591946348e-03 1.135855564e-03 4.172428045e-03  78.4%
+Clock                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Macro                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Pad                  0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+------------------------------------------------------------------------------------
+Total                2.455464564e-03 1.623951946e-03 1.241424237e-03 5.320840515e-03 100.0%
+                               46.1%           30.5%           23.3%
+=== dense-fixed compile ===
+=== dense-fixed simulate ===
+VCD info: dumpfile activity.raw.vcd opened for output.
+MEASUREMENT BEGIN t_ps=70000
+MEASUREMENT END t_ps=150000
+WORKLOAD PASS fixed dense operations=8 cycles=8
+tb.sv:1646: $finish called at 150000 (1ps)
+=== dense-fixed power ===
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Annotated 161980 pin activities.
+vcd         161980
+unannotated     0
+Group                       Internal       Switching         Leakage           Total
+                               Power           Power           Power           Power (Watts)
+------------------------------------------------------------------------------------
+Sequential           1.010909909e-03 3.162378925e-05 1.056221518e-04 1.148155774e-03  21.5%
+Combinational        1.460064086e-03 1.593864523e-03 1.135917497e-03 4.189846106e-03  78.5%
+Clock                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Macro                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Pad                  0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+------------------------------------------------------------------------------------
+Total                2.470903331e-03 1.625487814e-03 1.241486170e-03 5.337877199e-03 100.0%
+                               46.3%           30.5%           23.3%
+=== dense-isolate compile ===
+=== dense-isolate simulate ===
+VCD info: dumpfile activity.raw.vcd opened for output.
+MEASUREMENT BEGIN t_ps=70000
+MEASUREMENT END t_ps=150000
+WORKLOAD PASS isolate dense operations=8 cycles=8
+tb.sv:1646: $finish called at 150000 (1ps)
+=== dense-isolate power ===
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Annotated 161329 pin activities.
+vcd         161329
+unannotated     0
+Group                       Internal       Switching         Leakage           Total
+                               Power           Power           Power           Power (Watts)
+------------------------------------------------------------------------------------
+Sequential           9.775075596e-04 2.643927837e-05 1.029984269e-04 1.106945332e-03  21.2%
+Combinational        1.421984052e-03 1.560426201e-03 1.133786282e-03 4.116196185e-03  78.8%
+Clock                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Macro                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Pad                  0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+------------------------------------------------------------------------------------
+Total                2.399429213e-03 1.586865750e-03 1.236731303e-03 5.223026033e-03 100.0%
+                               45.9%           30.4%           23.7%
+=== sparse-stage4 compile ===
+=== sparse-stage4 simulate ===
+VCD info: dumpfile activity.raw.vcd opened for output.
+MEASUREMENT BEGIN t_ps=70000
+MEASUREMENT END t_ps=150000
+WORKLOAD PASS stage4 sparse operations=8 cycles=8
+tb.sv:1646: $finish called at 150000 (1ps)
+=== sparse-stage4 power ===
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Annotated 161905 pin activities.
+vcd         161905
+unannotated     0
+Group                       Internal       Switching         Leakage           Total
+                               Power           Power           Power           Power (Watts)
+------------------------------------------------------------------------------------
+Sequential           1.016833354e-03 3.713381739e-05 1.057655318e-04 1.159732696e-03  20.0%
+Combinational        1.676890068e-03 1.821286627e-03 1.131551806e-03 4.629728384e-03  80.0%
+Clock                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Macro                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Pad                  0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+------------------------------------------------------------------------------------
+Total                2.693642396e-03 1.858418575e-03 1.237267395e-03 5.789328367e-03 100.0%
+                               46.5%           32.1%           21.4%
+=== sparse-fixed compile ===
+=== sparse-fixed simulate ===
+VCD info: dumpfile activity.raw.vcd opened for output.
+MEASUREMENT BEGIN t_ps=70000
+MEASUREMENT END t_ps=150000
+WORKLOAD PASS fixed sparse operations=8 cycles=8
+tb.sv:1646: $finish called at 150000 (1ps)
+=== sparse-fixed power ===
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Annotated 161980 pin activities.
+vcd         161980
+unannotated     0
+Group                       Internal       Switching         Leakage           Total
+                               Power           Power           Power           Power (Watts)
+------------------------------------------------------------------------------------
+Sequential           1.016817754e-03 3.618573101e-05 1.057655318e-04 1.158769010e-03  20.0%
+Combinational        1.682249480e-03 1.822092920e-03 1.131118741e-03 4.635461140e-03  80.0%
+Clock                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Macro                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Pad                  0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+------------------------------------------------------------------------------------
+Total                2.698982833e-03 1.858277363e-03 1.236834330e-03 5.794094875e-03 100.0%
+                               46.6%           32.1%           21.3%
+=== sparse-isolate compile ===
+=== sparse-isolate simulate ===
+VCD info: dumpfile activity.raw.vcd opened for output.
+MEASUREMENT BEGIN t_ps=70000
+MEASUREMENT END t_ps=150000
+WORKLOAD PASS isolate sparse operations=8 cycles=8
+tb.sv:1646: $finish called at 150000 (1ps)
+=== sparse-isolate power ===
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Annotated 161329 pin activities.
+vcd         161329
+unannotated     0
+Group                       Internal       Switching         Leakage           Total
+                               Power           Power           Power           Power (Watts)
+------------------------------------------------------------------------------------
+Sequential           9.890317451e-04 3.320509859e-05 1.032401124e-04 1.125477022e-03  19.6%
+Combinational        1.671474078e-03 1.805584063e-03 1.132196747e-03 4.609255120e-03  80.4%
+Clock                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Macro                0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+Pad                  0.000000000e+00 0.000000000e+00 0.000000000e+00 0.000000000e+00   0.0%
+------------------------------------------------------------------------------------
+Total                2.660428174e-03 1.838788856e-03 1.235387987e-03 5.734604783e-03 100.0%
+                               46.4%           32.1%           21.5%
+Synthetic chained dot accumulation; complete VIAluFix mapped gate-level, zero-delay, 100 MHz. No core energy/CTS/parasitics/glitch claim.
+Energy = average power x measured active window / dot accumulation tasks.
+dense  stage4: cycles=8 VCD coverage=100.00% internal=2.455465 mW switching=1.623952 mW leakage=1.241424 mW total=5.320841 mW energy=53.208405 pJ/task
+dense  fixed: cycles=8 VCD coverage=100.00% internal=2.470903 mW switching=1.625488 mW leakage=1.241486 mW total=5.337877 mW energy=53.378772 pJ/task
+dense  isolate: cycles=8 VCD coverage=100.00% internal=2.399429 mW switching=1.586866 mW leakage=1.236731 mW total=5.223026 mW energy=52.230260 pJ/task
+sparse stage4: cycles=8 VCD coverage=100.00% internal=2.693642 mW switching=1.858419 mW leakage=1.237267 mW total=5.789328 mW energy=57.893284 pJ/task
+sparse fixed: cycles=8 VCD coverage=100.00% internal=2.698983 mW switching=1.858277 mW leakage=1.236834 mW total=5.794095 mW energy=57.940949 pJ/task
+sparse isolate: cycles=8 VCD coverage=100.00% internal=2.660428 mW switching=1.838789 mW leakage=1.235388 mW total=5.734605 mW energy=57.346048 pJ/task
+
+WORKLOAD ENERGY PASS

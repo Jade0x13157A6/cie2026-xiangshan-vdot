@@ -1,0 +1,23 @@
+SET XS_PROJECT_ROOT: /home/jade/work/xiangshan-vdot/xs-env
+SET NOOP_HOME (XiangShan RTL Home): /home/jade/work/xiangshan-vdot/xs-env/XiangShan
+SET NEMU_HOME: /home/jade/work/xiangshan-vdot/xs-env/NEMU
+SET AM_HOME: /home/jade/work/xiangshan-vdot/xs-env/nexus-am
+SET DRAMSIM3_HOME: /home/jade/work/xiangshan-vdot/xs-env/DRAMsim3
+/home/jade/work/xiangshan-vdot/core-pilot.jKI2H7
+numpy 2.3.5 steps 64 pilot False
+621602b3c373b6eff27d988e95ee6f081e8843f65d1e0b1427f883b72d364a18  /home/jade/work/xiangshan-vdot/core-pilot.jKI2H7/main.c
+26e42311bff33cfb143a2fb1d4e7536be10c44c385c8b87f4c45d45928d3bcc9  model.py
+riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+make: Entering directory '/home/jade/work/xiangshan-vdot/core-pilot.jKI2H7'
+# Building pilot [riscv64-xs] with AM_HOME {/home/jade/work/xiangshan-vdot/core-pilot.jKI2H7/amhome}
++ CC main.c
+/home/jade/work/xiangshan-vdot/core-pilot.jKI2H7/main.c:1725:18: error: ‘tokens’ defined but not used [-Werror=unused-const-variable=]
+ 1725 | static const int tokens[512] __attribute__((aligned(16)))={
+      |                  ^~~~~~
+cc1: all warnings being treated as errors
+make: *** [/home/jade/work/xiangshan-vdot/core-pilot.jKI2H7/amhome/Makefile.compile:29: /home/jade/work/xiangshan-vdot/core-pilot.jKI2H7/build/riscv64-xs//main.o] Error 1
+make: Leaving directory '/home/jade/work/xiangshan-vdot/core-pilot.jKI2H7'

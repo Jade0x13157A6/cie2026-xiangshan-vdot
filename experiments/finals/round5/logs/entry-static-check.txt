@@ -1,0 +1,2 @@
+Entry checks only. bash -n, compile(), XML, path and schema checks. No simulator invocation.
+PASS Python syntax, SVG XML, evidence links, 22x5 coverage structure, hardware dependency list

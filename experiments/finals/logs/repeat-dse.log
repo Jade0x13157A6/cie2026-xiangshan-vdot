@@ -1,0 +1,50 @@
+/home/jade/work/xiangshan-vdot/dse.oldaookn
+=== verify-build ===
+=== verify ===
+CSA HYBRID ALL PASS cases=16384 modes=4 (invalid masks: flag only)
+- tb.sv:58: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.051 devel
+- Verilator: $finish at 16ns; walltime 0.005 s; speed 2.994 us/s
+- Verilator: cpu 0.005 s on 1 threads; allocated 7 MB
+
+=== csa_current-map ===
+=== csa_current-export ===
+=== csa_current-all-sta ===
+=== csa_current-0-sta ===
+=== csa_current-1-sta ===
+=== csa_current-2-sta ===
+=== csa_current-3-sta ===
+=== merged-map ===
+=== merged-export ===
+=== merged-all-sta ===
+=== merged-0-sta ===
+=== merged-1-sta ===
+=== merged-2-sta ===
+=== merged-3-sta ===
+=== csa_hybrid_shared-map ===
+=== csa_hybrid_shared-export ===
+=== csa_hybrid_shared-all-sta ===
+=== csa_hybrid_shared-0-sta ===
+=== csa_hybrid_shared-1-sta ===
+=== csa_hybrid_shared-2-sta ===
+=== csa_hybrid_shared-3-sta ===
+=== isolate-map ===
+=== isolate-export ===
+=== isolate-all-sta ===
+=== isolate-0-sta ===
+=== isolate-1-sta ===
+=== isolate-2-sta ===
+=== isolate-3-sta ===
+Standalone pre-layout Nangate45; no whole-core Fmax/power claim.
+Mode order: all, dense, denseacc, sparse, sparseacc.
+Architecture               Area/um2    All/ns      D/ns     DA/ns      S/ns     SA/ns
+csa_current                5347.398    3.1926    1.9558    2.8352    1.9157    2.3661
+merged                     5210.408    2.9548    2.6044    2.6367    1.9402    2.4497
+csa_hybrid_shared          5356.442    2.7376    1.6968    2.3359    1.6051    2.3888
+isolate                    5301.380    2.6236    2.2100    2.2409    1.7492    2.4254
+Relative to current (%; negative means reduced):
+csa_current                +0.00%     +0.00%     +0.00%     +0.00%     +0.00%     +0.00%
+merged                     -2.56%     -7.45%    +33.16%     -7.00%     +1.28%     +3.53%
+csa_hybrid_shared          +0.17%    -14.25%    -13.24%    -17.61%    -16.21%     +0.96%
+isolate                    -0.86%    -17.82%    +13.00%    -20.96%     -8.69%     +2.51%
+

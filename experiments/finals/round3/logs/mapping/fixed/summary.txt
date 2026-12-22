@@ -1,0 +1,9 @@
+VIAluFix; Nangate45 typical; pre-layout mapped cell area and constrained STA.
+Global 10-slack includes sequential timing requirements; not pure combinational delay or whole-core Fmax.
+VDOT endpoint slack only when mapped result flops are identified; check endpoint list.
+Power not measured.
+
+Version         Cells      Area/um2     WNS/ns    10-WNS/ns    VDOT slack/ns
+fixed           43209     53507.230     6.2418       3.7582           7.1344
+Historical default-mapped area is intentionally not used as the denominator.
+No power estimate; no whole-core area or frequency claim.

@@ -1,0 +1,2 @@
+baseline SHA256 f5d99e3f0f1e91098770a69540b7190e3ed80662f9b23753a5e37813382bf128 ALU blocks 2 CSR 1
+/usr/bin/time -v -o lower.time /home/jade/.cache/llvm-firtool/1.62.1/bin/firtool build/rtl/SimTop.fir --split-verilog -o build/rtl --repl-seq-mem --repl-seq-mem-file=SimTop.sv.conf -O=release --disable-annotation-unknown --lowering-options=explicitBitcast,disallowLocalVariables,disallowPortDeclSharing,locationInfoStyle=none --ignore-read-enable-mem --mlir-disable-threading --strip-debug-info

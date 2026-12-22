@@ -1,0 +1,32 @@
+{
+  "elf": "/home/jade/work/xiangshan-vdot/core-pilot.3rqYim/build/pilot-riscv64-xs.elf",
+  "elf_sha": "2688ec26f6b998822d68fa48083147a3cabe7fce4ee6f2b3e8c4454c2ca1f939",
+  "cmd": [
+    "bash",
+    "core.sh",
+    "round4/whole.py",
+    "old",
+    "2",
+    "rg2,sw4,peak,pair,align"
+  ],
+  "options": "rg2,sw4,peak,pair,align",
+  "steps": 2,
+  "check_kv": false,
+  "constant": "fc12bbecf1b87cc9c206d3698633f775693c24193444c29f6ee597dddb50406f",
+  "binaries": {
+    "old": "1b7b570c0b1aed1b75691e627de5d52828983816de617458f803015a8074c0c1",
+    "swg": "8dae2efae57f0fbf928dfb2a5d0f70a2f68294cd8237c49480832d506a4545fd",
+    "u16": "73b187cda771009bf912bb41080a902368da81f0afb251a181ad82e8dd4ad39b",
+    "rv16": "3618e0eaf4079fea8b66656a7c33a24fd5bb2fcaabf566c0b54158ea8df5c8fe",
+    "fu16": "d3cfe7b50bd2fd6172b5f24ea363fea6c516b8cf54d4dc87ae79c491a4700432",
+    "adapt": "67a2dc650d903b95e3c1e93a0aee4f01f79e1b8477af0eb17e25f2ef0c2cb3b9",
+    "rvf": "efc06c5f3c9f2de09dc2d5c4822175cd62b62cb70412bede26a7695402095ceb",
+    "fu4": "5de533b476950b1fa7d98f5f845362528b0739857d27fbf1ad05e7dcdb7675d3",
+    "keep": "4c20f4a139edbe5960304ac4537084b6dfef9ab83bd7761a1fb2ce02357c73d5",
+    "zero": "4109b08e28455039a6114f62c537d7017e22c21697b9778ff0bc477f4e838496",
+    "loop": "fc2ce365f4b00bc6709b6c1557115a9dcd26429965edd295dbd845e6c8772938",
+    "rv1": "b07cd5ac7a8c1fb3ca753dd92f64974e26d02f2ec8be04b62665ba7a3b54165a",
+    "rv2": "2974d33fd2c86c1fbe910857ff33dc008408df9d2a0488c55fa139b34dd4a402",
+    "rvloop": "8e1a9ad7be73bf196b0f5fd377cb5ac98c3618923af07a1e03fa3986820a49de"
+  }
+}

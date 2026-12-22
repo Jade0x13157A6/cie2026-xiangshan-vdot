@@ -1,0 +1,1 @@
+env R4_SECONDARY=1 python3 -B round4/after.py round4/logs/alternate.zzsKF9BV round4/fallback.py round4/logs/freeze.ktOOGuGh/perf2 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/eight.jLWcikro 

@@ -1,0 +1,45 @@
+emu compiled at Jan  1 1980, 00:00:00
+Using seed = 0
+[WARNING] /home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/constantin.txt does not exist, so all constants default to initialized values.
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is build/pilot-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+00 5426 2555
+01 2252 1489
+02 1712 1592
+03 1600 1380
+10 2662 1264
+11 1160 838
+12 896 905
+13 851 786
+20 2815 1229
+21 838 701
+22 1130 855
+23 834 834
+30 5363 2516
+31 1575 1574
+32 1749 1525
+33 2091 1602
+40 15160 6776
+41 6098 4123
+42 4390 4408
+43 4024 3754
+50 14773 6707
+51 5986 4122
+52 4444 4478
+53 4007 3801
+60 9128 6676
+61 3994 3715
+62 4950 3997
+63 3691 3616
+70 26353 19953
+71 11572 11568
+72 12284 10537
+73 11871 11194
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 444310, cycleCnt = 399133, IPC = 1.113188
+[0m[34mSeed=0 Guest cycle spent: 399153 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 1928894ms
+[0m

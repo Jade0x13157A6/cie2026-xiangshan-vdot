@@ -1,0 +1,1 @@
+env R7=/home/jade/work/xiangshan-vdot/r7core.ENpilRWP DUTY=.12 WALL=900 python3 -B round7/guard.py bash round7/check.sh 

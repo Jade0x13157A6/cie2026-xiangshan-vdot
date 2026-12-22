@@ -1,0 +1,32 @@
+/home/jade/work/xiangshan-vdot/nemu.33fs3oo_
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+image 696400 41cefeb3efe9a3460b242d0299eaf207794e6ccba6b06564d944ca5fc7c996a0
+NEMU PASS rows 0 tokens 128 both layouts; logits SHA256 31565a91c92a9d68ff69dbe76f2b621556ab3ccff183dfc81f2079410f706a5a
+	Command being timed: "timeout 100 python3 -B nemu.py logs/host128.log 0"
+	User time (seconds): 82.02
+	System time (seconds): 0.25
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:22.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 179284
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 56600
+	Voluntary context switches: 45
+	Involuntary context switches: 681
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

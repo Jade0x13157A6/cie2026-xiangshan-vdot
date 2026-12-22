@@ -1,0 +1,23 @@
+	Command being timed: "make -s -j2 VM_PARALLEL_BUILDS=1 OPT_SLOW=-O0 OPT_FAST=-O2 -C build/emu-compile -f VSimTop.mk"
+	User time (seconds): 1914.00
+	System time (seconds): 80.80
+	Percent of CPU this job got: 67%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 49:14.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 987620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3161
+	Minor (reclaiming a frame) page faults: 51315666
+	Voluntary context switches: 17037
+	Involuntary context switches: 18269
+	Swaps: 0
+	File system inputs: 2556544
+	File system outputs: 2189424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

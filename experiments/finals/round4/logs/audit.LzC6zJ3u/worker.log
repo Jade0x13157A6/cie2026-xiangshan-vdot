@@ -1,0 +1,8 @@
+2026-12-20T19:03:49+01:00 python3 -B round4/replay.py round4/logs/dry.7DIR1AFP/perf2 old
+2026-12-20T19:03:50+01:00 python3 -B round4/replay.py round4/logs/dry.7DIR1AFP/perf2 swg
+2026-12-20T19:03:51+01:00 python3 -B round4/replay.py round4/logs/dry.7DIR1AFP/perf2 u16
+2026-12-20T19:03:51+01:00 python3 -B round4/replay.py round4/logs/dry.7DIR1AFP/perf2 rv16
+2026-12-20T19:03:52+01:00 python3 -B round4/replay.py round4/logs/dry.7DIR1AFP/perf2 fu16
+2026-12-20T19:03:52+01:00 python3 -B round4/replay.py round4/logs/dry.7DIR1AFP/perf2 adapt
+2026-12-20T19:03:53+01:00 python3 -B round4/replay.py round4/logs/dry.7DIR1AFP/perf2 rvf
+2026-12-20T19:03:54+01:00 python3 -B round4/replay.py round4/logs/dry.7DIR1AFP/perf2 fu4

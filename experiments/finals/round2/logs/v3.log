@@ -1,0 +1,15 @@
+/home/jade/work/xiangshan-vdot/r2model.b4FuZcVi
+e54ad2b4eefef02eab8f5eb6f69abc77cc408e68a04da29c35b90ce0b0072194  /home/jade/work/xiangshan-vdot/r2model.b4FuZcVi/0.c
+5710101793b930c3ab93ed7791bf54524ed6baded440c0ccedcbec3c0a76461b  /home/jade/work/xiangshan-vdot/r2model.b4FuZcVi/0-greedy-opt.bin
+/home/jade/work/xiangshan-vdot/nemu.pvdnwqp8
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+image 696396 f3646c555cd91f2abaf57ef7117fcbf8b3f3369c1110d5f273a2b9b4f123070d
+NEMU PASS rows 0 tokens 3 both layouts; logits SHA256 5710101793b930c3ab93ed7791bf54524ed6baded440c0ccedcbec3c0a76461b
+real 1.74
+user 1.59
+sys 0.08

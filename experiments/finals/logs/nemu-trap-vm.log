@@ -1,0 +1,8 @@
+/home/jade/work/xiangshan-vdot/nemu.qaxn2u3l
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 432 2bb2b014ee57656260b68f2802348f476c27762d7939f71a79515cf1b35a5385
+NEMU trap PASS vm

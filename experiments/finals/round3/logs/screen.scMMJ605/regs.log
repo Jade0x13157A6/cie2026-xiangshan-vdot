@@ -1,0 +1,18 @@
+/home/jade/work/xiangshan-vdot/r3run.a6NBoNA2
+/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu round3/check.py regs
+5bb7ad60d1077b075c6e33d5743f404ebdcae80e623e110d0d23b7cfb11bc00b  /home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+dcbd4c283fe42b01002f08402af4a41da042a020f61e0e02f06da6fba92469e3  build/pilot-riscv64-xs.bin
+emu compiled at Jan  1 1980, 00:00:00
+Using seed = 0
+Using simulated 32768B flash
+Using simulated 8386560MB RAM
+The image is build/pilot-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+REG PASS 128
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 3120, cycleCnt = 8994, IPC = 0.346898
+[0m[34mSeed=0 Guest cycle spent: 9014 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 29589ms
+[0m

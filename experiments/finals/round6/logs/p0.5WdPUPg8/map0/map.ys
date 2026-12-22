@@ -1,0 +1,11 @@
+read_slang --top Dot -G KIND=0 -D SYNTHESIS /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/rtl/byte_core.sv
+hierarchy -check -top Dot
+flatten
+opt
+stat -width
+synth -top Dot -flatten -noabc
+dfflibmap -liberty "/home/jade/work/xiangshan-vdot/r5final.20261222/round5/pdk/NangateOpenCellLibrary_typical.lib"
+abc -liberty "/home/jade/work/xiangshan-vdot/r5final.20261222/round5/pdk/NangateOpenCellLibrary_typical.lib" -constr "abc.constr"
+clean
+stat -liberty "/home/jade/work/xiangshan-vdot/r5final.20261222/round5/pdk/NangateOpenCellLibrary_typical.lib"
+write_json mapped.json

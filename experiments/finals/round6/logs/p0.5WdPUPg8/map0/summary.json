@@ -1,0 +1,11 @@
+{
+  "kind": 0,
+  "cells": 4988,
+  "ff": 66,
+  "area_um2": 6461.672,
+  "arrival_ns": 2.03912,
+  "setup_ns": 7.92196,
+  "required_ns": 2.07804,
+  "start": "w[72]",
+  "end": "u_4953"
+}

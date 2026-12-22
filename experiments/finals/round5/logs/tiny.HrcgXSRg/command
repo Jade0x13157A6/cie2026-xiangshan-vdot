@@ -1,0 +1,1 @@
+python3 -B round5/idle.py taskset -c 2 bash -c bash\ round5/build.sh\ ../../../.r5clean.uXo8Cey5/pair\ \"\$RUN\"\ transition\ perf2 

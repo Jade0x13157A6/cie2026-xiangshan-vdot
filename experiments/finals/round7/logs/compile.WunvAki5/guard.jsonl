@@ -1,0 +1,12 @@
+{"time": "2026-12-22T21:03:13+01:00", "event": "start", "throttle": 2027516, "ac": 1, "bat": 99, "state": "Not charging", "temp": 80.0, "mem": 6812}
+{"time": "2026-12-22T21:03:15+01:00", "event": "run", "throttle": 2027516, "ac": 1, "bat": 99, "state": "Not charging", "temp": 73.0, "mem": 6701}
+{"time": "2026-12-22T21:03:30+01:00", "event": "run", "throttle": 2027516, "ac": 1, "bat": 99, "state": "Not charging", "temp": 64.0, "mem": 6647}
+{"time": "2026-12-22T21:03:32+01:00", "event": "hold", "throttle": 2027516, "ac": 1, "bat": 99, "state": "Not charging", "temp": 90.0, "mem": 6606}
+{"time": "2026-12-22T21:03:45+01:00", "event": "run", "throttle": 2027522, "ac": 1, "bat": 99, "state": "Not charging", "temp": 62.0, "mem": 6699}
+{"time": "2026-12-22T21:04:01+01:00", "event": "run", "throttle": 2027522, "ac": 1, "bat": 99, "state": "Not charging", "temp": 60.0, "mem": 6673}
+{"time": "2026-12-22T21:04:16+01:00", "event": "run", "throttle": 2027522, "ac": 1, "bat": 99, "state": "Not charging", "temp": 59.0, "mem": 6573}
+{"time": "2026-12-22T21:04:16+01:00", "event": "hold", "throttle": 2027526, "ac": 1, "bat": 99, "state": "Not charging", "temp": 89.0, "mem": 6466}
+{"time": "2026-12-22T21:04:31+01:00", "event": "run", "throttle": 2027588, "ac": 1, "bat": 99, "state": "Not charging", "temp": 59.0, "mem": 6170}
+{"time": "2026-12-22T21:04:46+01:00", "event": "run", "throttle": 2027588, "ac": 1, "bat": 99, "state": "Not charging", "temp": 59.0, "mem": 6304}
+{"time": "2026-12-22T21:04:56+01:00", "event": "hold", "throttle": 2027588, "ac": 1, "bat": 99, "state": "Not charging", "temp": 92.0, "mem": 6172}
+{"time": "2026-12-22T21:04:56+01:00", "event": "blocked", "throttle": 2027588, "ac": 1, "bat": 99, "state": "Not charging", "temp": 91.0, "mem": 6172}

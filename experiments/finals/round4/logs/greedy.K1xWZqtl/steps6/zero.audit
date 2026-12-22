@@ -1,0 +1,8 @@
+zero dbf34ed3d3971b5729b1e2cfbb63fd658953bef6cbcbdcd0ce3cc29af6c16ff3 0x80002010 0x80002246
+position 0 {"dot": 16448, "gemv": 27480, "steps": 41402, "vload": 2966, "vset": 899, "vstore": 222}
+position 1 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 43387, "vload": 2966, "vset": 899, "vstore": 222}
+position 2 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 43681, "vload": 2966, "vset": 899, "vstore": 222}
+position 3 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 44206, "vload": 2966, "vset": 899, "vstore": 222}
+position 4 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 44675, "vload": 2966, "vset": 899, "vstore": 222}
+position 5 {"across": 5, "dot": 16448, "gemv": 27480, "steps": 45046, "vload": 2966, "vset": 899, "vstore": 222}
+PASS all logits, KV, greedy sequence [403, 407, 261, 378, 432, 383]

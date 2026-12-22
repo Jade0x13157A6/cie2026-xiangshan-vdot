@@ -1,0 +1,61 @@
+/home/jade/work/xiangshan-vdot/r2kernel.1jt8zpj6
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 23808 eda3f3707b08d0615f23f7c2a1495cd7215cd65bc2b5d5eab7d81fb7a7e8f30d
+NEMU GEMV PASS ['0', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+/home/jade/work/xiangshan-vdot/r2kernel.o35f5ki5
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 13440 beb9c7c393b675a5b40c9070ad3630cb73a8ad154d3171add3f2dccd64beb660
+NEMU GEMV PASS ['2', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+/home/jade/work/xiangshan-vdot/r2kernel.jtyck8wc
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 23808 2c7c08b1eee5e399f970507462f4d1081b0ffd9d1070b9f0c8650a10b54d17ab
+NEMU GEMV PASS ['3', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+/home/jade/work/xiangshan-vdot/r2kernel.v7o1_d15
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 60096 1f5a9ffcc5e9c94bde7601629686dc00cff3b6a3baae8e90e80f73fabba289aa
+NEMU GEMV PASS ['4', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+/home/jade/work/xiangshan-vdot/r2kernel.lppl7_kf
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round2/gemv.py", line 108, in <module>
+    if __name__=='__main__':gen(int(sys.argv[1]),sys.argv[3:],int(sys.argv[2]))
+                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round2/gemv.py", line 64, in gen
+    assert pack(w,r,k,8,True)==z[off+k*r:off+2*k*r]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "<string>", line 7, in <module>
+    src=sp.check_output([sys.executable,'-B','round2/gemv.py',sys.argv[1],'1',*sys.argv[2:]],text=True)
+  File "/usr/lib/python3.14/subprocess.py", line 473, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', 'round2/gemv.py', '5', '1', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round2/check_gemv.py", line 14, in <module>
+    subprocess.run([sys.executable,'-B','-c',src,i,*modes],check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', '-c', '"""Standalone NEMU functional runner. No RTL, no timing. Compare all logits to Host."""\nfrom pathlib import Path\nimport ctypes as C, subprocess as sp,sys,tempfile,hashlib\nmasks=trap=False\nout=Path(tempfile.mkdtemp(prefix=\'r2kernel.\',dir=Path(\'../../..\').resolve()))\nprint(out,flush=True)\nsrc=sp.check_output([sys.executable,\'-B\',\'round2/gemv.py\',sys.argv[1],\'1\',*sys.argv[2:]],text=True)\nsrc=src.replace(\'#include <klib.h>\',\'#define printf(...) ((void)0)\')\nsrc=src.replace(\'int main(void){\',\'int compute(void){\')\nsrc+=r\'\'\'\nvolatile unsigned long done;\nvoid run(void){\n  int rc=compute();\n  done=rc?2:1;\n  for(;;)asm volatile("nop");\n}\nasm(".section .text.unlikely,\\"ax\\"\\n.global _start\\n_start:\\n"\n    "li t0,0x6600\\ncsrs mstatus,t0\\nli sp,0x81000000\\ncall run\\n.previous\\n");\n\'\'\'\n(out/\'compute.c\').write_text(src)\ntool=\'riscv64-unknown-elf-\'\nsp.run([tool+\'gcc\',\'--version\'],check=True)\nsp.run([tool+\'gcc\',\'-O2\',\'-ffreestanding\',\'-fno-tree-loop-distribute-patterns\',\'-fno-tree-vectorize\',\'-ffp-contract=off\',\'-fno-fast-math\',\n        \'-march=rv64gcv_zba\',\'-mabi=lp64d\',\'-mcmodel=medany\',\'-mno-relax\',\'-nostdlib\',\n        \'-Wl,-Ttext=0x80000000\',\'compute.c\',\'-o\',\'model.elf\'],check=True,cwd=out)\nsp.run([tool+\'objcopy\',\'-O\',\'binary\',\'model.elf\',\'model.bin\'],check=True,cwd=out)\nsym={l.split()[2]:int(l.split()[0],16) for l in sp.check_output([tool+\'nm\',\'model.elf\'],text=True,cwd=out).splitlines() if len(l.split())==3}\nassert sym[\'_start\']==0x80000000\nimage=(out/\'model.bin\').read_bytes()\nprint(\'image\',len(image),hashlib.sha256(image).hexdigest(),flush=True)\nlib=C.CDLL(str(Path(\'../../../xs-env/NEMU/build/riscv64-nemu-interpreter-so\').resolve()))\nlib.difftest_set_ramsize(C.c_size_t(32<<20))\nlib.difftest_init()\nlib.difftest_load_flash(None,0)\n(out/\'step.c\').write_text(\'\'\'#include <stdint.h>\nvoid step(void (*exec)(uint64_t)){\n  for(int i=0;i<10000;i++)exec(1);\n}\'\'\')\nsp.run([\'gcc\',\'-O2\',\'-shared\',\'-fPIC\',\'step.c\',\'-o\',\'step.so\'],check=True,cwd=out)\nstep=C.CDLL(str(out/\'step.so\')).step\nlib.difftest_memcpy.argtypes=[C.c_uint64,C.c_void_p,C.c_size_t,C.c_bool]\nlib.difftest_memcpy(0x80000000,image,len(image),True)\ndef read(addr,n):\n    buf=C.create_string_buffer(n)\n    lib.difftest_memcpy(addr,buf,n,False)\n    return buf.raw\nassert read(0x80000000,16)==image[:16]\nfor i in range(20000):\n    step(lib.difftest_exec)\n    rc=int.from_bytes(read(sym[\'done\'],8),\'little\')\n    if rc:break\nelse:\n    lib.difftest_display()\n    raise RuntimeError(\'execution limit\')\nassert rc==1,rc\nprint("NEMU GEMV PASS",sys.argv[1:])', '5', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']' returned non-zero exit status 1.

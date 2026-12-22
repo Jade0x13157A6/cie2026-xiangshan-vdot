@@ -1,0 +1,5 @@
+CSA HYBRID ALL PASS count=      16384 A8W4=       8192
+- tb.sv:20: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.051 devel
+- Verilator: $finish at 25ns; walltime 0.143 s; speed 171.767 ns/s
+- Verilator: cpu 0.143 s on 1 threads; allocated 7 MB

@@ -1,0 +1,23 @@
+/home/jade/work/xiangshan-vdot/r2replay.SiP0aNSa
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+NEMU PASS rows cls tokens 3 both layouts; logits SHA256 c50359ca730c1f36f93de55b3377209584410f0eac4dad117b79346b5209b9d1
+NEMU PASS rows dense tokens 2 both layouts; logits SHA256 523c45464aa6cc30bccfc9e15420bc7252e5a7455bc8a6b56ad3a877d781e13e
+NEMU PASS rows mixed tokens 2 both layouts; logits SHA256 25ba23dc938d993a9fb1e09faac64fb64ba3595aa1f6a25c17e7f02d6619dce7
+NEMU PASS rows dense tokens 2 both layouts; logits SHA256 523c45464aa6cc30bccfc9e15420bc7252e5a7455bc8a6b56ad3a877d781e13e
+NEMU PASS rows mixed tokens 2 both layouts; logits SHA256 25ba23dc938d993a9fb1e09faac64fb64ba3595aa1f6a25c17e7f02d6619dce7
+NEMU GEMV PASS ['0', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+NEMU GEMV PASS ['1', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+NEMU GEMV PASS ['2', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+NEMU GEMV PASS ['3', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+NEMU GEMV PASS ['4', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+NEMU GEMV PASS ['5', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+NEMU GEMV PASS ['6', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+NEMU GEMV PASS ['7', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+NEMU PASS rows dense tokens 2 single layout ACC; logits SHA256 523c45464aa6cc30bccfc9e15420bc7252e5a7455bc8a6b56ad3a877d781e13e
+dense linear bytes 277376 flat guest bytes 436444
+NEMU PASS rows mixed tokens 2 single layout ACC; logits SHA256 25ba23dc938d993a9fb1e09faac64fb64ba3595aa1f6a25c17e7f02d6619dce7
+mixed linear bytes 275904 flat guest bytes 435020

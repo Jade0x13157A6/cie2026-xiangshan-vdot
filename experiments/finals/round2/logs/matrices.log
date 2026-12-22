@@ -1,0 +1,22 @@
+/home/jade/work/xiangshan-vdot/r2run.LlMf21hI
+/home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/emu round2/matrices.py
+16d74f4ca5a21002f2e1e893c6fd2892e67d3de165b3780daa79188de95ef571  /home/jade/work/xiangshan-vdot/r2core.h79b0l4i/build/emu
+148d5aade556b6d5441ec38a8d3b04534fa721bb364015de4890b647b8227bae  /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+238a5b6b4ead69d5ca3a5df598df79502b07d7195d0bbc379b02a59286652d1a  build/pilot-riscv64-xs.bin
+50 14773 6707
+51 5986 4122
+52 4444 4478
+53 4007 3801
+60 9128 6676
+61 3994 3715
+62 4950 3997
+63 3691 3616
+70 26353 19953
+71 11572 11568
+72 12284 10537
+73 11871 11194
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 444310, cycleCnt = 399133, IPC = 1.113188
+[0m[34mSeed=0 Guest cycle spent: 399153 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 1928894ms
+[0m

@@ -1,0 +1,25 @@
+2026-12-22T20:37:12+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 85.0, 'mem': 7500}
+2026-12-22T20:37:14+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 64.0, 'mem': 7466}
+2026-12-22T20:37:16+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 60.0, 'mem': 7499}
+2026-12-22T20:37:18+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 79.0, 'mem': 7528}
+2026-12-22T20:37:20+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 66.0, 'mem': 7559}
+2026-12-22T20:37:22+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 61.0, 'mem': 7613}
+2026-12-22T20:37:24+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 59.0, 'mem': 7820}
+2026-12-22T20:37:26+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 61.0, 'mem': 7837}
+2026-12-22T20:37:28+01:00 {'throttle': 2027100, 'ac': 1, 'bat': 99, 'state': 'Not charging', 'temp': 58.0, 'mem': 7855}
+8692d06b61770e1a1e2fb3f4b297854ee22a04ce79271ed796d823e455ddb936  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/rtl/multi.sv
+5005da7cec8e975cc666337be79fa7873df72af123ae2d2c4ad71a3e748a1952  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/rtl/span.sv
+f42078375e2805c3e0131699878061b3fc27885814858d15c2e863ae20fcea4e  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/span.py
+15babca226a413022e0b713b229ad040e45bb0e0bf3b7e820e8b488954f86d87  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/span_tb.sv
+PASS width=128 PAR=0 n=40
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/span_tb.sv:22: $finish called at 706 (1s)
+PASS width=128 PAR=1 n=40
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/span_tb.sv:22: $finish called at 706 (1s)
+PASS width=256 PAR=0 n=40
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/span_tb.sv:22: $finish called at 1206 (1s)
+PASS width=256 PAR=1 n=40
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/span_tb.sv:22: $finish called at 706 (1s)
+PASS width=512 PAR=0 n=40
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/span_tb.sv:22: $finish called at 2206 (1s)
+PASS width=512 PAR=1 n=40
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/span_tb.sv:22: $finish called at 706 (1s)

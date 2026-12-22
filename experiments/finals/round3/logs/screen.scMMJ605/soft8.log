@@ -1,0 +1,23 @@
+/home/jade/work/xiangshan-vdot/r3run.wkt5msoV
+/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu round3/soft.py 8
+seed=0 limit=1600 cycles=300000
+5bb7ad60d1077b075c6e33d5743f404ebdcae80e623e110d0d23b7cfb11bc00b  /home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+cb7c2009b7378fe6e9b327c96393add3471977fd70bf0b4a3d28a9292e22ccd9  build/pilot-riscv64-xs.bin
+The image is build/pilot-riscv64-xs.bin
+The reference model is /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+soft 0 0 236 67
+soft 1 1 232 74
+soft 2 2 216 76
+soft 3 1 236 129
+soft 4 2 178 131
+soft 5 0 172 165
+soft 6 2 175 177
+soft 7 0 172 161
+soft 8 1 235 173
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 19563, cycleCnt = 31576, IPC = 0.619553
+[0m[34mSeed=0 Guest cycle spent: 31596 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 76036ms
+[0m

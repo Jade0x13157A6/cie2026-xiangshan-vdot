@@ -48,13 +48,31 @@ def emit(m,libtypes):
     return '\n'.join([f'module {TOP}('+', '.join(ports)+');',*declarations,*wires,*instances,*aliases,'endmodule','']),target_names,targets
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('--root',type=Path,default=Path.home()/'work/xiangshan-vdot'); p.add_argument('--input',type=Path,required=True); a=p.parse_args()
-    root=a.root.resolve(); base=a.input.resolve(); out=root/'cie2026-jade-vdot/results/stage4/final-ppa-matched'; out.mkdir(parents=True,exist_ok=True)
+    p=argparse.ArgumentParser(); p.add_argument('--root',type=Path,default=Path.home()/'work/xiangshan-vdot'); p.add_argument('--input',type=Path,required=True)
+    p.add_argument('--output',type=Path,help='Fresh directory for a new comparison')
+    p.add_argument('--extra',action='append',default=[],metavar='NAME=RTL')
+    p.add_argument('--extra-only',action='store_true',help='Run only additional variants')
+    a=p.parse_args()
+    if a.extra_only and not a.extra:
+        p.error('--extra-only requires --extra')
+    root=a.root.resolve(); base=a.input.resolve(); out=root/'cie2026-jade-vdot/results/stage4/final-ppa-matched'
+    if a.extra and not a.output:
+        p.error('--extra requires --output to preserve baseline logs')
+    if a.output:
+        out=a.output.resolve()
+    out.mkdir(parents=True,exist_ok=a.output is None)
     lib=root/'vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib'
     yosys=shutil.which('yosys') or str(Path.home()/'tools/oss-cad-suite/bin/yosys')
     sta=os.getenv('STA_BIN') or shutil.which('sta') or '/nix/store/3w50bq2pdjvn3sapk4j221phjhdmbcnd-opensta/bin/sta'
     assert lib.is_file() and Path(yosys).is_file() and Path(sta).is_file()
     inputs={'stage3':root/'cie2026-jade-vdot/results/vdot-s24/chisel-fastsel-ppa/VIAluFix.fastsel.v', 'stage4':base/'current/VIAluFix.v'}
+    if a.extra_only:
+        inputs={}
+    for arg in a.extra:
+        name,sep,path=arg.partition('=')
+        if not sep or not re.fullmatch(r'[A-Za-z][A-Za-z0-9_]*', name) or name in inputs:
+            p.error(f'invalid or duplicate variant: {arg}')
+        inputs[name]=Path(path).resolve()
     for x in inputs.values():
         assert x.is_file(), f'Missing RTL: {x}'
     constr=out/'abc.constr'
@@ -134,9 +152,10 @@ report_worst_slack -max -digits 4
         results[name]=(len(m['cells']),area,slack,effective,vslack)
     lines=['VIAluFix; Nangate45 typical; pre-layout mapped cell area and constrained STA.','Global 10-slack includes sequential timing requirements; not pure combinational delay or whole-core Fmax.','VDOT endpoint slack only when mapped result flops are identified; check endpoint list.','Power not measured.','',f'{"Version":12s} {"Cells":>8s} {"Area/um2":>13s} {"WNS/ns":>10s} {"10-WNS/ns":>12s} {"VDOT slack/ns":>16s}']
     for n,(cells,area,slack,effective,vs) in results.items(): lines.append(f'{n:12s} {cells:8d} {area:13.3f} {slack:10.4f} {effective:12.4f} '+(f'{vs:16.4f}' if vs is not None else '             N/A'))
-    c,h=results['stage3'],results['stage4']; lines+=['', 'Stage 3 FastSel vs Stage 4 Current ACC; identical timing-aware mapping and STA settings.', f'Stage 4 area change: {(h[1]/c[1]-1)*100:+.3f}%',f'Stage 4 global slack change: {h[2]-c[2]:+.4f} ns']
-    if c[3]>0: lines.append(f'Stage 4 global 10-WNS change: {(h[3]/c[3]-1)*100:+.3f}%')
-    if c[4] is not None and h[4] is not None: lines.append(f'Stage 4 VDOT endpoint slack change: {h[4]-c[4]:+.4f} ns (different instruction sets; inspect endpoints)')
+    if not a.extra_only:
+        c,h=results['stage3'],results['stage4']; lines+=['', 'Stage 3 FastSel vs Stage 4 Current ACC; identical timing-aware mapping and STA settings.', f'Stage 4 area change: {(h[1]/c[1]-1)*100:+.3f}%',f'Stage 4 global slack change: {h[2]-c[2]:+.4f} ns']
+        if c[3]>0: lines.append(f'Stage 4 global 10-WNS change: {(h[3]/c[3]-1)*100:+.3f}%')
+        if c[4] is not None and h[4] is not None: lines.append(f'Stage 4 VDOT endpoint slack change: {h[4]-c[4]:+.4f} ns (different instruction sets; inspect endpoints)')
     lines+=['Historical default-mapped area is intentionally not used as the denominator.', 'No power estimate; no whole-core area or frequency claim.']
     summary='\n'.join(lines)+'\n'; (out/'summary.txt').write_text(summary); print(summary); print('VIAluFix MAPPING AND STA PASS')
 

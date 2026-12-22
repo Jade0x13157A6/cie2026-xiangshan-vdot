@@ -1,0 +1,3 @@
+2026-12-20T22:25:11+01:00 python3 -B round4/replay.py round4/logs/freeze.ktOOGuGh/perf2 swg
+2026-12-20T22:25:12+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/eight.jLWcikro/01-swg
+2026-12-20T23:04:27+01:00 01-swg cycles, minstret 249221 229739

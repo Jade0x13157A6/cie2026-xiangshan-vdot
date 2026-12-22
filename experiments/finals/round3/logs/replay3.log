@@ -1,0 +1,11 @@
+old e3bd96c4d74907cd01d364faa086698fadbea478b812e2c318c9b495e3672468 0x80000ee0 0x8000116a
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: error: cannot change output format whilst linking RISC-V binaries
+collect2: error: ld returned 1 exit status
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round3/replay.py", line 37, in <module>
+    subprocess.run(['riscv64-unknown-elf-gcc','-march=rv64gcv','-nostdlib','-Wl,-Ttext=0x10000000','-Wl,--oformat=binary','entry.S','-o','entry.bin'],check=True,cwd=tmp)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['riscv64-unknown-elf-gcc', '-march=rv64gcv', '-nostdlib', '-Wl,-Ttext=0x10000000', '-Wl,--oformat=binary', 'entry.S', '-o', 'entry.bin']' returned non-zero exit status 1.

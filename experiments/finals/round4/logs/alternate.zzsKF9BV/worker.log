@@ -1,0 +1,15 @@
+2026-12-20T21:02:39+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 zero repeat
+2026-12-20T21:02:39+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 rv2
+2026-12-20T21:02:39+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 zero
+2026-12-20T21:02:40+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/01-rv2
+2026-12-20T21:20:48+01:00 01-rv2 cycles, minstret 375182 158795
+2026-12-20T21:20:49+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/02-zero
+2026-12-20T21:29:36+01:00 02-zero cycles, minstret 166330 84750
+2026-12-20T21:29:37+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/03-rv2
+2026-12-20T21:48:42+01:00 03-rv2 cycles, minstret 375182 158795
+2026-12-20T21:48:42+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/04-zero
+2026-12-20T21:57:27+01:00 04-zero cycles, minstret 166330 84750
+2026-12-20T21:57:27+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/05-rv2
+2026-12-20T22:16:34+01:00 05-rv2 cycles, minstret 375182 158795
+2026-12-20T22:16:34+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/06-zero
+2026-12-20T22:25:09+01:00 06-zero cycles, minstret 166330 84750

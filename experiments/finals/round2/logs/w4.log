@@ -1,0 +1,7 @@
+numpy 2.3.5 steps 64 pilot False
+dense {'positions': 323, 'top1': 0.978328173374613, 'cosine': 0.9999519328850517, 'trace_nll': 0.6175917625984503}
+('cls',) 16384 {'positions': 323, 'top1': 0.9256965944272446, 'cosine': 0.9987581131525022, 'trace_nll': 0.6048722111578781} gate False
+('w1', 'w3') 56320 {'positions': 323, 'top1': 0.9287925696594427, 'cosine': 0.9981729322621294, 'trace_nll': 0.7054089530924628} gate False
+('w2',) 28160 {'positions': 323, 'top1': 0.9102167182662538, 'cosine': 0.9988285965538389, 'trace_nll': 0.6619438999684584} gate False
+('wq', 'wk', 'wv', 'wo') 30720 {'positions': 323, 'top1': 0.8823529411764706, 'cosine': 0.9978239632482937, 'trace_nll': 0.6901361025685341} gate False
+('wq', 'wk', 'wv', 'wo', 'w1', 'w2', 'w3', 'cls') 131584 {'positions': 323, 'top1': 0.804953560371517, 'cosine': 0.9928349687384667, 'trace_nll': 0.8206626929538685} gate False

@@ -1,0 +1,3 @@
+/home/jade/work/xiangshan-vdot/r4op.f60_qhg7
+gcc -O2 -DORIGINAL -DHOST_TEST -ffp-contract=off -fno-fast-math main.c -lm -o samples
+PASS 6a9ec70be3afd2ceeca2a79f721957cbf297222cc1289f5ff73ad9e2d6e081a8

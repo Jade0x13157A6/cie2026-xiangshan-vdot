@@ -1,0 +1,4 @@
+design,boundary,source,cells,dff,area_um2,arrival_ns,setup_slack_ns,period_minus_slack_ns
+fixed,VIAluFix,R5 historical,43209,1375,53507.230,3.7201,6.2418,3.7582
+pair,VIAluFix,R5 historical,47283,1407,58136.428,3.5623,6.3964,3.6036
+config,VIAluFix,NOT_RUN,,,,,,

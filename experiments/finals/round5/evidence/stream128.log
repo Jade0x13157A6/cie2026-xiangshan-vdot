@@ -1,0 +1,9 @@
+/home/jade/work/xiangshan-vdot/r2stream.dch158o9
+csa_current 1 tasks 128 cycles 512 dynamic_mW 0.6807711907 leak_mW 0.1261191646 pJ/group 32.275614796
+pair4 1 tasks 128 cycles 512 dynamic_mW 0.7290851208 leak_mW 0.12206367679999999 pJ/group 34.045951908
+pair8 1 tasks 128 cycles 256 dynamic_mW 1.4981225832 leak_mW 0.25216554059999996 pJ/group 35.00576132
+single16 1 tasks 128 cycles 256 dynamic_mW 1.3553309835999998 leak_mW 0.24728997960000001 pJ/group 32.05241868
+csa_current 3 tasks 128 cycles 512 dynamic_mW 0.761237432 leak_mW 0.1266644103 pJ/group 35.516074859999996
+pair4 3 tasks 128 cycles 512 dynamic_mW 0.731715234 leak_mW 0.12271023300000002 pJ/group 34.17701926
+pair8 3 tasks 128 cycles 256 dynamic_mW 1.5674046590000001 leak_mW 0.2547977201 pJ/group 36.444049320000005
+single16 3 tasks 128 cycles 256 dynamic_mW 1.5342859552 leak_mW 0.2496958477 pJ/group 35.67963606

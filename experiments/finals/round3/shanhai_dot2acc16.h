@@ -1,0 +1,70 @@
+#pragma once
+#include <stdint.h>
+/* VLEN=128. Assumes VS enabled and vstart=0. One tile computes 16 rows.
+ * a is zero padded to kp (positive multiple of 16). w is a 16-row stripe
+ * from export.py --pack. d has space for 16 i32. n is kp/8, not kp.
+ * Call with the standard scalar ABI, no live vectors across the call.
+ * Requires the experimental 0xce000057 OPIVV extension.
+ */
+static __attribute__((unused,noinline,noclone)) void shanhai_dot2acc16(const int8_t *a,const uint8_t *w,int32_t *d,int n){
+ asm volatile(
+ "mv t0,%[a]\n"
+ "mv t1,%[w]\n"
+ "mv t2,%[d]\n"
+ "mv t3,%[n]\n"
+ "vsetivli zero,8,e8,m1,ta,ma\n"
+ "vmv.v.i v8,0\n"
+ "vmv.v.i v9,0\n"
+ "vmv.v.i v10,0\n"
+ "vmv.v.i v11,0\n"
+ "vmv.v.i v12,0\n"
+ "vmv.v.i v13,0\n"
+ "vmv.v.i v14,0\n"
+ "vmv.v.i v15,0\n"
+ "1:\n"
+ "vle8.v v1,(t0)\n"
+ "addi t0,t0,8\n"
+ "vl8re8.v v16,(t1)\n"
+ "addi t1,t1,128\n"
+ ".word 0xcf008457\n"
+ ".word 0xcf1084d7\n"
+ ".word 0xcf208557\n"
+ ".word 0xcf3085d7\n"
+ ".word 0xcf408657\n"
+ ".word 0xcf5086d7\n"
+ ".word 0xcf608757\n"
+ ".word 0xcf7087d7\n"
+ "vle8.v v2,(t0)\n"
+ "addi t0,t0,8\n"
+ "vl8re8.v v24,(t1)\n"
+ "addi t1,t1,128\n"
+ ".word 0xcf810457\n"
+ ".word 0xcf9104d7\n"
+ ".word 0xcfa10557\n"
+ ".word 0xcfb105d7\n"
+ ".word 0xcfc10657\n"
+ ".word 0xcfd106d7\n"
+ ".word 0xcfe10757\n"
+ ".word 0xcff107d7\n"
+ "addi t3,t3,-2\n"
+ "bnez t3,1b\n"
+ "vsetivli zero,2,e32,m1,ta,ma\n"
+ "vse32.v v8,(t2)\n"
+ "addi t2,t2,8\n"
+ "vse32.v v9,(t2)\n"
+ "addi t2,t2,8\n"
+ "vse32.v v10,(t2)\n"
+ "addi t2,t2,8\n"
+ "vse32.v v11,(t2)\n"
+ "addi t2,t2,8\n"
+ "vse32.v v12,(t2)\n"
+ "addi t2,t2,8\n"
+ "vse32.v v13,(t2)\n"
+ "addi t2,t2,8\n"
+ "vse32.v v14,(t2)\n"
+ "addi t2,t2,8\n"
+ "vse32.v v15,(t2)\n"
+ "addi t2,t2,8\n"
+ : : [a]"r"(a),[w]"r"(w),[d]"r"(d),[n]"r"(n) : "t0","t1","t2","t3","memory");
+}
+

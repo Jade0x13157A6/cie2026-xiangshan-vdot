@@ -1,0 +1,13 @@
+{"time": "2026-12-21T00:05:13+01:00", "event": "start", "throttle": 1994686, "ac": 1, "bat": 100, "state": "Full", "temp": 94.0, "mem": 6956}
+{"time": "2026-12-21T00:05:15+01:00", "event": "run", "throttle": 1994706, "ac": 1, "bat": 100, "state": "Full", "temp": 61.0, "mem": 6831}
+{"time": "2026-12-21T00:05:15+01:00", "event": "hold", "throttle": 1994748, "ac": 1, "bat": 100, "state": "Full", "temp": 91.0, "mem": 6831}
+{"time": "2026-12-21T00:05:22+01:00", "event": "hold", "throttle": 1994800, "ac": 1, "bat": 100, "state": "Full", "temp": 96.0, "mem": 6798}
+{"time": "2026-12-21T00:05:28+01:00", "event": "hold", "throttle": 1995008, "ac": 1, "bat": 100, "state": "Full", "temp": 96.0, "mem": 6672}
+{"time": "2026-12-21T00:05:28+01:00", "event": "blocked", "throttle": 1995008, "ac": 1, "bat": 100, "state": "Full", "temp": 96.0, "mem": 6672}
+{"time": "2026-12-21T00:07:48+01:00", "event": "run", "throttle": 1996264, "ac": 1, "bat": 100, "state": "Full", "temp": 55.0, "mem": 6603}
+{"time": "2026-12-21T00:07:49+01:00", "event": "hold", "throttle": 1996310, "ac": 1, "bat": 100, "state": "Full", "temp": 96.0, "mem": 6614}
+{"time": "2026-12-21T00:07:59+01:00", "event": "hold", "throttle": 1996626, "ac": 1, "bat": 100, "state": "Full", "temp": 95.0, "mem": 6627}
+{"time": "2026-12-21T00:08:04+01:00", "event": "run", "throttle": 1996844, "ac": 1, "bat": 100, "state": "Full", "temp": 63.0, "mem": 6697}
+{"time": "2026-12-21T00:08:05+01:00", "event": "hold", "throttle": 1996852, "ac": 1, "bat": 100, "state": "Full", "temp": 93.0, "mem": 6720}
+{"time": "2026-12-21T00:08:05+01:00", "event": "blocked", "throttle": 1996852, "ac": 1, "bat": 100, "state": "Full", "temp": 94.0, "mem": 6720}
+{"time": "2026-12-21T00:08:30+01:00", "event": "finished", "throttle": 1997072, "ac": 1, "bat": 100, "state": "Full", "temp": 59.0, "mem": 6726}

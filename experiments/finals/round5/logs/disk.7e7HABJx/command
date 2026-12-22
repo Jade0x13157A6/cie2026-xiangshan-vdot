@@ -1,0 +1,1 @@
+env DUTY=.3 python3 -B round5/guard.py --adopt 218595 

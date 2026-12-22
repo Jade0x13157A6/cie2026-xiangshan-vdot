@@ -1,0 +1,19 @@
+/home/jade/work/xiangshan-vdot/r2epi.848jm2c5
+/home/jade/work/xiangshan-vdot/nemu.5cpkrac3
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+image 696396 55357addd8ee4b98833567046cadaa90baca611eacaa748d116e91e6e6bcd8e0
+NEMU PASS rows dense tokens 2 both layouts; logits SHA256 523c45464aa6cc30bccfc9e15420bc7252e5a7455bc8a6b56ad3a877d781e13e
+/home/jade/work/xiangshan-vdot/nemu.je6e3hqh
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+image 698444 89c8aac978f6c19b3bf0e051a2dd0d568314fec3e9c6db7449133c7b3faa239b
+NEMU PASS rows mixed tokens 2 both layouts; logits SHA256 25ba23dc938d993a9fb1e09faac64fb64ba3595aa1f6a25c17e7f02d6619dce7

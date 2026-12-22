@@ -1,0 +1,22 @@
+/home/jade/work/xiangshan-vdot/nemu.9xg6o34j
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: /tmp/ccXgeRct.o: in function `quant_rvv.constprop.0':
+compute.c:(.text+0x22c): undefined reference to `memset'
+collect2: error: ld returned 1 exit status
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/nemu.py", line 25, in <module>
+    sp.run([tool+'gcc','-O2','-fno-tree-vectorize','-ffp-contract=off','-fno-fast-math',
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            '-march=rv64gcv_zba','-mabi=lp64d','-mcmodel=medany','-mno-relax','-nostdlib',
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            '-Wl,-Ttext=0x80000000','compute.c','-o','model.elf'],check=True,cwd=out)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['riscv64-unknown-elf-gcc', '-O2', '-fno-tree-vectorize', '-ffp-contract=off', '-fno-fast-math', '-march=rv64gcv_zba', '-mabi=lp64d', '-mcmodel=medany', '-mno-relax', '-nostdlib', '-Wl,-Ttext=0x80000000', 'compute.c', '-o', 'model.elf']' returned non-zero exit status 1.

@@ -1,0 +1,18 @@
+/home/jade/work/xiangshan-vdot/r3guest.tvqo8bnp
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 7516 3526155200b91a4fd2963cc1935a5dea1ac0e0a62cd2f216e12bba7823aa7135
+NEMU PASS ['round3/attention.py', '8']
+minstret 564 564 564
+/home/jade/work/xiangshan-vdot/r3guest.lgqjxem9
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 38236 30a119dc1c5db48cb29d8fd1d620f40aa443231ea6c135e9870fdf234470ee72
+NEMU PASS ['round3/attention.py', '128']
+minstret 3175 3175 3175

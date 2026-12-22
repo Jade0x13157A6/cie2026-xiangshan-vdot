@@ -1,0 +1,4 @@
+PASS 3 C sources, 3 ELF and 9 RAM images
+PASS 5 modes including 3 alternating rounds and the fixed-core cross-check
+PASS 16-token RTL and NEMU logs vs Host tokens [403, 407, 261, 378, 432, 383, 286, 261, 376, 298, 315, 421, 395, 317, 426, 338]
+PASS coverage evidence and independent arithmetic DSE

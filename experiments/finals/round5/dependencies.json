@@ -1,0 +1,38 @@
+{
+  "public": {
+    "xs-env": "bbb8a79e4940e3ad88ddcdd5ccb85c0f170d0e6e",
+    "xiangshan": "16ae9ddcda54fc9a2fddffad73174cf793ac7814",
+    "rocket-chip": "bea0af5d855a871699b907c1988961141bbf28e7",
+    "yunsuan": "cadd3c2f43096e253d61296b33ac697be8354e29",
+    "nemu": "53bcb5686f8fd05248ae98546b7dc04bdca1bbb0",
+    "nexus-am": "086a238062fdfb3281b745a537b361983d0154b5"
+  },
+  "local_base": {
+    "xs-env": "8ef5238fa7a7205270f85f5e43e36093b7a6a246",
+    "xiangshan": "0255614d43bd9b141475792e12ae7638ede86291",
+    "rocket-chip": "f97c8d0351b96e72022bf9c94aa8407b9c612240",
+    "yunsuan": "92806d16e0ef9d08a278f748f48ac31b973d15d6",
+    "nemu": "8d313955ab3f2262c88fa1b1324f3bf2e792b181",
+    "nexus-am": "8540f6641aeacda8068ffa63c24f700b4d46b2c5"
+  },
+  "hardware": {
+    "DRAMsim3": "1d2a9bf6da8e050d975ef2669c42faa93943f489",
+    "XiangShan/difftest": "62e4540c03c03aa947bdb67f4b6bf66f1a29c5d0",
+    "XiangShan/huancun": "90aaf5935206ff322e461c3d021436c20dd0ac85",
+    "XiangShan/fudian": "e1bd4695ca7beb36a5ce7357e9527ad9e95b9ec1",
+    "XiangShan/utility": "a8ca0c6564865ee69b564d431ecbc52074ba8060",
+    "XiangShan/coupledL2": "82079f4081bbc1f0221c790fbf8a29b1f23f48b8",
+    "XiangShan/openLLC": "614ceb4c5d39d32e6ae786693a35da429ea32c12",
+    "XiangShan/src/main/resources/aia": "9464aee3c77b021a037f28aa1b3fe53c71b516f6",
+    "XiangShan/rocket-chip/hardfloat": "d93aa570806013dea479a92ba9bb33d1f2d4f69f",
+    "XiangShan/rocket-chip/cde": "52768c97a27b254c0cc0ac9401feb55b29e18c28",
+    "XiangShan/openLLC/openNCB": "546a621ed82302db1bd1edc900b17ba55682c15c",
+    "DRAMsim3/ext/SuperLU_MT_3.1": "68739c5a23cc48c9a13d28793834e4fee95d33ee"
+  },
+  "reference": {
+    "NEMU/resource/softfloat/repo": "a0c6494cdc11865811dec815d5c0049fba9d82a8",
+    "NEMU/resource/nanopb": "e49c19c5ca9e933f3acbcb9b80dfd1d448630b79"
+  },
+  "flake.nix": "c4a35e798a894a3f478a6bb384681e8a89f94693e50746dcda85b71d6b0c7fb9",
+  "flake.lock": "1d923d37033eee522a7879f4fbf726efd5a903724c5a092daaf2b3a186bc4514"
+}

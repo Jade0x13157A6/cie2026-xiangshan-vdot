@@ -1,0 +1,17 @@
+--- /home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/difftest/src/test/csrc/difftest/difftest.cpp	2026-08-29 18:02:54.751643602 +0200
++++ trace.cpp	2026-12-20 18:51:08.630813612 +0100
+@@ -521,6 +521,14 @@
+ }
+ 
+ int Difftest::do_instr_commit(int i) {
++  // One line per commit packet, prior to the original comparisons.
++  static FILE *r4 = fopen("packets.tsv","wx");
++  if (!r4) abort();
++  fprintf(r4,"%lu %d %lx %lx %u %u %x\n",
++       (unsigned long)get_trap_event()->cycleCnt,i,(unsigned long)proxy->pc,
++       (unsigned long)dut->commit[i].pc,(unsigned)dut->commit[i].nFused+1,
++       (unsigned)dut->commit[i].skip,(unsigned)dut->commit[i].instr);
++
+ 
+   // store the writeback info to debug array
+ #ifdef BASIC_DIFFTEST_ONLY

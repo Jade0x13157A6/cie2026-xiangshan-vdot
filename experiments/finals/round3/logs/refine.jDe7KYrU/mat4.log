@@ -1,0 +1,23 @@
+/home/jade/work/xiangshan-vdot/r3run.i1uebcbV
+/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu round3/writeback.py 4
+seed=0 limit=1350 cycles=180000
+5bb7ad60d1077b075c6e33d5743f404ebdcae80e623e110d0d23b7cfb11bc00b  /home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+320e844ea0cd9cb0294d82ffd840491746f42216c463cf65f6aa73ba948e1155  build/pilot-riscv64-xs.bin
+2 1537 1596
+3 1588 1571
+4 2444 1443
+5 1533 1561
+6 1516 1727
+7 1289 1725
+8 1353 1555
+9 2359 1443
+10 1333 1551
+11 1383 1571
+12 1413 1617
+13 1426 1637
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 67350, cycleCnt = 61856, IPC = 1.088819
+[0m[34mSeed=0 Guest cycle spent: 61876 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 160039ms
+[0m

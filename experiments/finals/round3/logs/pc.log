@@ -1,0 +1,27 @@
+old e3bd96c4d74907cd01d364faa086698fadbea478b812e2c318c9b495e3672468 0x80000ee0 0x8000116a
+pos 0 AM_steps 159174 {'rms.constprop.0': 11, 'vset': 2185, 'vload': 38529, 'vstore': 4231, 'old': 444, 'dot': 32896, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 165254 {'rms.constprop.0': 11, 'vset': 2305, 'vload': 38969, 'vstore': 4351, 'old': 444, 'dot': 32896, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+sw f496aa69e32e004a31f053ba964aaa1eb87a78d71d7a65ec987306e306f57a9a 0x80000ee0 0x8000116a
+pos 0 AM_steps 143170 {'rms.constprop.0': 11, 'vset': 2185, 'vload': 22081, 'vstore': 4231, 'sw': 444, 'dot': 32896, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 149250 {'rms.constprop.0': 11, 'vset': 2305, 'vload': 22521, 'vstore': 4351, 'sw': 444, 'dot': 32896, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+rv16 95bfdebdc4d8fae3c3b1edaa4d1876cf876d9785cda18aed2bcf4862d71c3716 0x80000ee0 0x8000116a
+pos 0 AM_steps 122630 {'rms.constprop.0': 11, 'vset': 1519, 'vload': 17969, 'vstore': 901, 'rv16': 222, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 128710 {'rms.constprop.0': 11, 'vset': 1639, 'vload': 18409, 'vstore': 1021, 'rv16': 222, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+p16 444b0e140ec46ffc1ba1d5c1a0be13ee4c8246ae4642f0a6eee2c8bae35a93f5 0x80000ee0 0x8000116a
+pos 0 AM_steps 90284 {'rms.constprop.0': 11, 'vset': 1297, 'vload': 20025, 'vstore': 2455, 'p16': 222, 'dot': 16448, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 96364 {'rms.constprop.0': 11, 'vset': 1417, 'vload': 20465, 'vstore': 2575, 'p16': 222, 'dot': 16448, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+g16 3e7e9a98b8dc1c9d99a034e170dd984490c87b5c12b511fc9cdddf10e2eb757d 0x80000ee0 0x8000116a
+pos 0 AM_steps 61500 {'rms.constprop.0': 11, 'vset': 1297, 'vload': 5633, 'vstore': 2455, 'g16': 222, 'dot': 16448, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 67580 {'rms.constprop.0': 11, 'vset': 1417, 'vload': 6073, 'vstore': 2575, 'g16': 222, 'dot': 16448, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+u16 6180b95be7125990eca693e012d432b57b281aac3e4304b1fbc2472980c6c859 0x80000ee0 0x8000116a
+pos 0 AM_steps 59444 {'rms.constprop.0': 11, 'vset': 1297, 'vload': 5633, 'vstore': 2455, 'u16': 222, 'dot': 16448, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 65524 {'rms.constprop.0': 11, 'vset': 1417, 'vload': 6073, 'vstore': 2575, 'u16': 222, 'dot': 16448, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+pack16 322a638947d1d8eeee5613802dbb93dab1b481bacce299383690276576e1d710 0x80000ee0 0x8000116a
+pos 0 AM_steps 60612 {'rms.constprop.0': 11, 'vset': 1297, 'vload': 5633, 'vstore': 1567, 'pack16': 222, 'dot': 16448, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 66692 {'rms.constprop.0': 11, 'vset': 1417, 'vload': 6073, 'vstore': 1687, 'pack16': 222, 'dot': 16448, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+pipe16 6ac973371f739f3e9e6206e16e477f5f3e09feb54446870112d43b96abd03893 0x80000ee0 0x8000116a
+pos 0 AM_steps 59444 {'rms.constprop.0': 11, 'vset': 1297, 'vload': 5633, 'vstore': 2455, 'pipe16': 222, 'dot': 16448, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 65524 {'rms.constprop.0': 11, 'vset': 1417, 'vload': 6073, 'vstore': 2575, 'pipe16': 222, 'dot': 16448, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+g8 c68947b9c8df9b85095657fc370a51124455ea707b0cc452ed5f8bb6833067eb 0x80000ee0 0x8000116a
+pos 0 AM_steps 79830 {'rms.constprop.0': 11, 'vset': 1741, 'vload': 9745, 'vstore': 2455, 'g8': 444, 'dot': 16448, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 85910 {'rms.constprop.0': 11, 'vset': 1861, 'vload': 10185, 'vstore': 2575, 'g8': 444, 'dot': 16448, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}

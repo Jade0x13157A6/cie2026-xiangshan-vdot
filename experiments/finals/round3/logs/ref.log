@@ -1,0 +1,21 @@
+/home/jade/work/xiangshan-vdot/r3ref.62xra9ho
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ CC src/device/device.c
++ CC src/nemu-main.c
+/bin/sh: 1: /home/jade/work/xiangshan-vdot/r3ref.62xra9ho/tools/fixdep/build/fixdep: not found
+/bin/sh: 1: /home/jade/work/xiangshan-vdot/r3ref.62xra9ho/tools/fixdep/build/fixdep: not found
+make: *** [/home/jade/work/xiangshan-vdot/r3ref.62xra9ho/scripts/build.mk:62: /home/jade/work/xiangshan-vdot/r3ref.62xra9ho/build/obj-riscv64-nemu-interpreter-so/src/nemu-main.o] Error 127
+make: *** Waiting for unfinished jobs....
+make: *** [/home/jade/work/xiangshan-vdot/r3ref.62xra9ho/scripts/build.mk:62: /home/jade/work/xiangshan-vdot/r3ref.62xra9ho/build/obj-riscv64-nemu-interpreter-so/src/device/device.o] Error 127
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round3/reference.py", line 48, in <module>
+    sp.run(['nice','-n','10','make','__NOT_DEFINED=1','-j2'],cwd=d,check=True)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['nice', '-n', '10', 'make', '__NOT_DEFINED=1', '-j2']' returned non-zero exit status 2.

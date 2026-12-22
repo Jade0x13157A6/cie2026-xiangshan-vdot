@@ -1,0 +1,30 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/jade/work/xiangshan-vdot/.venv-pdf, got /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/../.venv-pdf
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/jade/work/xiangshan-vdot/.venv-pdf, got /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/../.venv-pdf
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage2/vdot_functional_tests.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage2/sparse_vdot_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage2/denseacc_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage2/sparseacc_terminal.png
+BACKUP: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/submission/pdf/backups/20261219-211921-669276/STAGE2_REPORT.pdf
+PDF CREATED: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/submission/pdf/STAGE2_REPORT.pdf (12 pages)
+Markdown and original screenshots unchanged.
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/jade/work/xiangshan-vdot/.venv-pdf, got /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/../.venv-pdf
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/jade/work/xiangshan-vdot/.venv-pdf, got /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/../.venv-pdf
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/vdot_difftest_pass.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/rvv_vdot_benchmark.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/sparse_mlp_validation.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/nangate45_ppa_results.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/vdot_arithmetic_datapath.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/dense_sparse_mode_switch.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/real_ffn_dense_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/real_ffn_sparse_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/stories_e2e_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/rvv_quant_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/rvvquant_e2e_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/stories_fair_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/rvvquant_final_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage4/stories260k-context-512/context128_cycles.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/acc_ppa_terminal.png
+IMAGE: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/results/stage3/acc_energy_terminal.png
+BACKUP: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/submission/pdf/backups/20261219-211923-831671/STAGE3_REPORT.pdf
+PDF CREATED: /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/submission/pdf/STAGE3_REPORT.pdf (27 pages)
+Markdown and original screenshots unchanged.

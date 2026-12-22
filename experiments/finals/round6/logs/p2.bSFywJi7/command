@@ -1,0 +1,1 @@
+env DUTY=.04 WALL=150 python3 -B round6/light.py 

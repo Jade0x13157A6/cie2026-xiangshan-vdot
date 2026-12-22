@@ -1,0 +1,68 @@
+/home/jade/work/xiangshan-vdot/r3ref.al1h9bqm
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ CC src/nemu-main.c
++ CC src/device/device.c
++ CC src/device/alarm.c
++ CC src/device/intr.c
++ CC src/device/flash.c
++ CC src/cpu/cpu-exec.c
++ CC src/cpu/difftest/dut.c
++ CC src/cpu/difftest/ref.c
++ CC src/cpu/tcache.c
++ CC src/monitor/monitor.c
++ CC src/monitor/ui.c
++ CC src/monitor/image_loader.c
++ CC src/monitor/aligncheck.c
++ CC src/monitor/watchpoint.c
++ CC src/utils/br_log.c
++ CC src/utils/expr.c
++ CC src/utils/timer.c
++ CC src/utils/log.c
++ CC src/utils/state.c
++ CC src/utils/dynamic-config.c
++ CC src/utils/iqueue.c
++ CC src/utils/filename.c
++ CC src/memory/host-tlb.c
++ CC src/memory/paddr.c
++ CC src/memory/vaddr.c
++ CC src/isa/riscv64/difftest/dut.c
++ CC src/isa/riscv64/difftest/ref.c
++ CC src/isa/riscv64/system/intr.c
++ CC src/isa/riscv64/system/aia.c
++ CC src/isa/riscv64/system/timer.c
++ CC src/isa/riscv64/system/priv.c
++ CC src/isa/riscv64/system/trigger.c
++ CC src/isa/riscv64/system/mmu.c
++ CC src/isa/riscv64/init.c
++ CC src/isa/riscv64/clint.c
++ CC src/isa/riscv64/reg.c
++ CC src/isa/riscv64/instr/rvk/aes_common.c
++ CC src/isa/riscv64/instr/priv/system.c
++ CC src/isa/riscv64/instr/decode.c
++ CC src/isa/riscv64/instr/fp.c
++ CC src/isa/riscv64/instr/vp.c
++ CC src/isa/riscv64/instr/rva/amo.c
++ CC src/isa/riscv64/instr/rvv/vldst_impl.c
++ CC src/isa/riscv64/instr/rvv/vcommon.c
++ CC src/isa/riscv64/instr/rvv/vcompute_impl.c
++ CC src/isa/riscv64/instr/rvv/vreg_impl.c
++ CC src/isa/riscv64/instr/rvcbo/cbo_impl.c
++ CC src/isa/riscv64/logo.c
++ CC src/engine/interpreter/hostcall.c
++ CC src/engine/interpreter/fp.c
++ CC src/engine/interpreter/init.c
++ CC src/device/io/map.c
++ CC src/device/io/port-io.c
++ CC src/device/io/mmio.c
++ CC src/profiling/profiling_control.c
++ CXX src/memory/store_queue_wrapper.cpp
+fatal: not a git repository (or any of the parent directories): .git
+make: [Makefile:146: compile_git] Error 128 (ignored)
+fatal: not a git repository (or any of the parent directories): .git
+make: [Makefile:146: compile_git] Error 128 (ignored)
++ ccache g++ /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so

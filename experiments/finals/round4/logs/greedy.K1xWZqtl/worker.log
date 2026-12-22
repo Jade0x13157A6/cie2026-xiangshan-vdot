@@ -1,0 +1,13 @@
+2026-12-20T20:55:59+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh/perf2 zero generate
+2026-12-20T20:56:03+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv6 BUILD_ONLY=1 bash core.sh round4/deploy.py old 6 rg2,sw4,peak,pair,align,identity,n4,heads8 kv
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv6 identical outside 263172 bytes 25423c629a696d201cc52156a18a94fa84be6d34a35fcbfcc5fb2c8b05780e25
+2026-12-20T20:56:06+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv6 rv2
+2026-12-20T20:56:08+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv6 zero
+2026-12-20T20:56:09+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/steps6/01-zero
+2026-12-20T21:54:32+01:00 01-zero cycles, minstret 471708 262476
+2026-12-20T21:54:32+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv16 BUILD_ONLY=1 bash core.sh round4/deploy.py old 16 rg2,sw4,peak,pair,align,identity,n4,heads8 kv
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv16 identical outside 263172 bytes 878ebc30266180e3bbdcc5ce9b4aef85b64c9aa0af724248ad6abcd4b04da50b
+2026-12-20T21:54:35+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv16 rv2
+2026-12-20T21:54:39+01:00 python3 -B round4/replay.py /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/kv16 zero
+2026-12-20T21:54:42+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/greedy.K1xWZqtl/steps16/01-zero
+2026-12-20T23:17:38+01:00 01-zero cycles, minstret 1326517 784902

@@ -1,0 +1,17 @@
+test,window,mode,cycles,minstret
+short2,0,pair,2274,1558
+short2,1,across,1039,657
+short2,2,across,941,639
+short2,3,pair,2112,1587
+short4,0,pair,2361,1667
+short4,1,across,1353,909
+short4,2,across,1341,836
+short4,3,pair,2179,1743
+short6,0,pair,2457,1775
+short6,1,across,1750,1066
+short6,2,across,1687,1036
+short6,3,pair,2268,1823
+short8,0,pair,2522,1975
+short8,1,across,2057,1216
+short8,2,across,2007,1178
+short8,3,pair,2331,1956

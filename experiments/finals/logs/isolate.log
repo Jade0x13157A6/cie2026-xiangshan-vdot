@@ -1,0 +1,13 @@
+/home/jade/work/xiangshan-vdot/fix.wqr8dy0k
+openjdk version "21.0.12" 2026-07-21
+OpenJDK Runtime Environment (build 21.0.12+8-nixos)
+OpenJDK 64-Bit Server VM (build 21.0.12+8-nixos, mixed mode, sharing)
+numBytes: 16, byteWidth: 4
+elemIdxWidth: 8
+[warn] VIAluFix.scala 326:47: [W004] Dynamic index with width 7 is too wide for Vec of size 8 (expected index width 3).
+[warn]   private val maskUsed = splitMask(maskDataVec(maskIdx), Mux(eewVd_is_1b, eewVs1, eewVd))
+[warn]                                               ^
+[warn] VIAluFix.scala 328:79: [W004] Dynamic index with width 7 is too wide for Vec of size 8 (expected index width 3).
+[warn]   private val oldVdUsed = splitMask(VecDataToMaskDataVec(oldVd, vs1Type(1, 0))(vuopIdx), eewVs1)
+[warn]                                                                               ^
+[warn] There were 2 warning(s) during hardware elaboration.

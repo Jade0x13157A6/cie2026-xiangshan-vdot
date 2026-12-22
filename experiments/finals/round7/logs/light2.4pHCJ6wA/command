@@ -1,0 +1,1 @@
+env X=../../../r3core.nf7hgw5e N=../../../r3ref.al1h9bqm bash round7/tests/light.sh 

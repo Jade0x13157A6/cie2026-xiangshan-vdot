@@ -1,0 +1,33 @@
+--- a/src/main/scala/xiangshan/backend/fu/wrapper/VIAluFix.scala
++++ b/src/main/scala/xiangshan/backend/fu/wrapper/VIAluFix.scala
+@@ -478,7 +478,7 @@
+         (outVxsatReal & mgu.io.out.active).orR))
+ 
+   io.out.bits.ctrl.exceptionVec.get(ExceptionNO.illegalInstr) :=
+-    ((mgu.io.out.illegal || vdotIllegal) && !outVstartGeVl) || sparseIllegal || denseAccIllegal
++    (mgu.io.out.illegal && !outVstartGeVl) || vdotIllegal || sparseIllegal || denseAccIllegal
+ 
+   // util function
+   def splitMask(maskIn: UInt, sew: SewOH): Vec[UInt] = {
+--- a/src/main/scala/xiangshan/backend/fu/wrapper/CSR.scala
++++ b/src/main/scala/xiangshan/backend/fu/wrapper/CSR.scala
+@@ -117,6 +117,19 @@
+       in.bits.redirectFlush := redirectFlush
+   }
+   csrMod.io.trapInst := trapInstMod.io.currentTrapInst
++  // Metadata and VL faults arise after decode. Use only the faulting ROB entry,
++  // even when a younger decode fault is buffered in TrapInstMod.
++  private val faultWord = csrIn.exception.bits.instr
++  private val isDotFault = {
++    import freechips.rocketchip.rocket.Instructions._
++    (VDOT_VV === faultWord) || (VDOT_ACC_VV === faultWord) ||
++      (VDOT_S24_VV === faultWord) || (VDOT_S24_ACC_VV === faultWord)
++  }
++  when (csrIn.exception.valid && !csrIn.exception.bits.isInterrupt &&
++        csrIn.exception.bits.exceptionVec(EX_II) && isDotFault) {
++    csrMod.io.trapInst.valid := true.B
++    csrMod.io.trapInst.bits := faultWord
++  }
+   csrMod.io.fetchMalTval := trapTvalMod.io.tval
+   csrMod.io.fromMem.excpVA  := csrIn.memExceptionVAddr
+   csrMod.io.fromMem.excpGPA := csrIn.memExceptionGPAddr

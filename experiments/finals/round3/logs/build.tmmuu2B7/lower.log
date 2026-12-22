@@ -1,0 +1,11 @@
+VIAluFix 2654 2784
+VIAluFix_1 2654 2784
+CSR 876 897
+DecodeUnit 14101 14121
+DecodeUnit_1 14101 14121
+DecodeUnit_2 14101 14121
+DecodeUnit_3 14101 14121
+DecodeUnit_4 14101 14121
+DecodeUnit_5 14101 14121
+baseline SHA256 f5d99e3f0f1e91098770a69540b7190e3ed80662f9b23753a5e37813382bf128
+/usr/bin/time -v -o lower.time /home/jade/.cache/llvm-firtool/1.62.1/bin/firtool build/rtl/SimTop.fir --split-verilog -o build/rtl --repl-seq-mem --repl-seq-mem-file=SimTop.sv.conf -O=release --disable-annotation-unknown --lowering-options=explicitBitcast,disallowLocalVariables,disallowPortDeclSharing,locationInfoStyle=none --ignore-read-enable-mem --mlir-disable-threading --strip-debug-info

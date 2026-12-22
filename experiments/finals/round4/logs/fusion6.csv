@@ -1,0 +1,13 @@
+test,window,mode,cycles,minstret
+fusion6,0,u16,3364,1381
+fusion6,1,fu8,3507,1888
+fusion6,2,fu16,1492,1336
+fusion6,3,fu4,1462,1512
+fusion6,4,rvf,14883,4260
+fusion6,5,rv16,6897,4243
+fusion6,6,rv16,6685,4220
+fusion6,7,rvf,6706,4242
+fusion6,8,fu4,1381,1560
+fusion6,9,fu16,1440,1384
+fusion6,10,fu8,1648,1962
+fusion6,11,u16,1355,1444

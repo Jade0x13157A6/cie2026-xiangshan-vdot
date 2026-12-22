@@ -1,0 +1,6 @@
+PASS R5 pair -> R7 delta, 8 source files
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Icarus Verilog version 14.0 (devel) (s20260301-328-geda9fdcd1-dirty)
+PASS host C helper, mocked RF and traps: 40
+FATAL: round7/tests/control.sv:32: case           0
+       Time: 1  Scope: Test

@@ -1,0 +1,72 @@
+/home/jade/work/xiangshan-vdot/r3guest._qto5vk8
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 12928 995cffbe34761b31e2496f55ecbdd70d08cc9083fb5872ed16874c4e79570283
+NEMU PASS ['round3/supply.py', '1']
+minstret 793 1081 953 757 481 547 323 307 315 307 307 315 307 323 547 481 757 953 1081 793
+/home/jade/work/xiangshan-vdot/r3guest.obb97np5
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 59648 e6f1aacb80f16b44b90055f63607b0b57f1241cd402f29f423ffde627e9598b9
+NEMU PASS ['round3/supply.py', '4']
+minstret 4285 5869 5165 4087 2569 2932 1700 1612 1656 1612 1612 1656 1612 1700 2932 2569 4087 5165 5869 4285
+/home/jade/work/xiangshan-vdot/r3guest.4_0b4udh
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 59264 c415172a694ccfe9e9862214482bbd6d616e700bdf38d8559c404db49b405e90
+NEMU PASS ['round3/supply.py', '6']
+minstret 4145 5281 4577 3513 2289 2645 1413 1325 1397 1325 1325 1397 1325 1413 2645 2289 3513 4577 5281 4145
+/home/jade/work/xiangshan-vdot/r3guest.y8hod9ia
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 23296 1c3acdd578b2cf3941af2000331afa0d4afa97ec4ad994271d38fbf4d27566ac
+NEMU PASS ['round3/supply.py', '0']
+minstret 1569 2145 1889 1497 945 1077 629 597 613 597 597 613 597 629 1077 945 1497 1889 2145 1569
+/home/jade/work/xiangshan-vdot/r3guest.gycrcmrc
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 12928 4bedebae05b5d5812069902534bb20dbf708dded755ede3be33f5b85c688aebe
+NEMU PASS ['round3/supply.py', '2']
+minstret 793 1081 953 757 481 547 323 307 315 307 307 315 307 323 547 481 757 953 1081 793
+/home/jade/work/xiangshan-vdot/r3guest.a95rfik8
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 23296 ca88f698a73f32a00ea3c123ffcf2faa5d1f173064d86d92eaa15fac2f83f543
+NEMU PASS ['round3/supply.py', '3']
+minstret 1569 2145 1889 1497 945 1077 629 597 613 597 597 613 597 629 1077 945 1497 1889 2145 1569
+/home/jade/work/xiangshan-vdot/r3guest.r6teroi0
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 59648 4fdf44944ef635540b21b29a0ac2258e2d452ef72afd8df5ec69c8c657330e93
+NEMU PASS ['round3/supply.py', '5']
+minstret 4285 5869 5165 4087 2569 2932 1700 1612 1656 1612 1612 1656 1612 1700 2932 2569 4087 5165 5869 4285
+/home/jade/work/xiangshan-vdot/r3guest.t0owrr86
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 168448 3af917834e821235af0392000a5c3ee357573d2adcb4d525a4bfe2fe1c73d213
+NEMU PASS ['round3/supply.py', '7']
+minstret 12433 17041 14993 11857 7441 8497 4913 4657 4785 4657 4657 4785 4657 4913 8497 7441 11857 14993 17041 12433

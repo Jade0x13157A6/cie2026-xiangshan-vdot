@@ -1,0 +1,10 @@
+NangateOpenCellLibrary.macro.lef: OK
+NangateOpenCellLibrary_typical.lib: OK
+make_tracks.tcl: OK
+rcx_patterns.rules: OK
+setRC.tcl: OK
+tech.lef: OK
+26Q3 
+3324ec3de56a55a512c9e0d5fb2b5220f39888a9d73bd2374a5accbbaff1960f  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/artifacts/net/fixed.sta.v
+a4715c2445f7bd6dc9743b61a8bd87ef90c901fa5d7e80bebf611755bf6665b7  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/physical.tcl
+e5d4c4c71c491cfa02826f2c6715d3170d6495bdafe9c108123c3da235e85b4c  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/constraints.tcl

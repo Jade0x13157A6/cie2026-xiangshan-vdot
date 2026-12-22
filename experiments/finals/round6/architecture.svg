@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="585" viewBox="0 0 1160 585">
+<defs><style>text{font-family:DejaVu Sans,sans-serif;fill:#14344a;font-size:17px} .head{font-size:27px;font-weight:bold} .n{fill:#e2eef6;stroke:#a8bfd3} .g{fill:#ddf2eb;stroke:#5a9e90} .p{fill:none;stroke:#205978;stroke-width:2;marker-end:url(#a)}</style>
+<marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#205978"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text class="head" x="30" y="46">Shanhai  /  Configurable signed dot products</text>
+<text x="30" y="80">P0    128-bit operands     •     A = DOT8     B = DOT16     C = 2 × DOT8 + ACC     •     explicit control only</text>
+<g text-anchor="middle">
+<rect class="n" x="30" y="118" width="210" height="84" rx="8"/><text x="135" y="151">X[7:0] or FastSel</text><text x="135" y="180">W[7:0] bytes</text>
+<rect class="g" x="30" y="238" width="210" height="105" rx="8"/><text x="135" y="268">B: X[15:8]</text><text x="135" y="294">C: X[7:0]</text><text x="135" y="320">W[15:8] or zero</text>
+<rect class="n" x="288" y="118" width="185" height="84" rx="8"/><text x="380" y="151">8 × INT8 MUL</text><text x="380" y="180">2 × CSA4 → L</text>
+<rect class="n" x="288" y="248" width="185" height="84" rx="8"/><text x="380" y="281">8 × INT8 MUL</text><text x="380" y="310">2 × CSA4 → H</text>
+<rect class="g" x="538" y="118" width="285" height="84" rx="8"/><text x="680" y="151">A: L    B: L + H</text><text x="680" y="180">C: L + old[31:0]</text>
+<rect class="g" x="538" y="248" width="285" height="84" rx="8"/><text x="680" y="281">C: H + old[63:32]</text><text x="680" y="310">independent add32</text>
+<rect class="n" x="895" y="154" width="235" height="145" rx="8"/><text x="1012" y="194">128-bit output</text><text x="1012" y="226">zero | high | low</text><text x="1012" y="258">registered valid, error</text>
+</g>
+<path class="p" d="M240 160H288"/><path class="p" d="M240 290H288"/><path class="p" d="M473 160H538"/><path class="p" d="M473 290H538"/><path class="p" d="M480 290H501V187H538"/><path class="p" d="M823 160H855V192H895"/><path class="p" d="M823 290H855V260H895"/>
+<text x="30" y="382">S24 uses the two lower CSA4 outputs and both adders. A and B zero the unused output words.</text>
+<rect x="30" y="408" width="1100" height="145" rx="10" fill="#f2f6fa"/>
+<text x="51" y="443">P1 folded    •    signed 9-bit input ports on the shared multipliers    •    20-bit bank sums</text>
+<text x="51" y="482">Beat 0    X × unsigned W.lo → P0[27:0]          Beat 1    X × signed W.hi → P1[27:0]</text>
+<text x="51" y="521">Each beat combines L + (H &lt;&lt; 8). Output is P0 + (P1 &lt;&lt; 8) + optional bias, modulo 2⁶⁴.</text>
+</svg>

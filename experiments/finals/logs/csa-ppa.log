@@ -1,0 +1,17 @@
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/../../../ppa.MjyTYm
+ABC: 5 fF; STA: 5 Liberty units
+=== dense_csa-map ===
+dense_csa: mapped cells=42113 area=52164.728; VDOT D pins=19
+=== dense_csa-sta ===
+VIAluFix; Nangate45 typical; pre-layout mapped cell area and constrained STA.
+Global 10-slack includes sequential timing requirements; not pure combinational delay or whole-core Fmax.
+VDOT endpoint slack only when mapped result flops are identified; check endpoint list.
+Power not measured.
+
+Version         Cells      Area/um2     WNS/ns    10-WNS/ns    VDOT slack/ns
+dense_csa       42113     52164.728     6.5122       3.4878           8.1208
+Historical default-mapped area is intentionally not used as the denominator.
+No power estimate; no whole-core area or frequency claim.
+
+VIAluFix MAPPING AND STA PASS
+exit=0

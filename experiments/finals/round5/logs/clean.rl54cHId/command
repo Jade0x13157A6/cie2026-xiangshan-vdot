@@ -1,0 +1,1 @@
+env DUTY=.06 python3 -B round5/guard.py bash round5/patchcheck.sh 

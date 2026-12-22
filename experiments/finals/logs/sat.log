@@ -1,0 +1,524 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Running command `read_verilog -sv /tmp/tmphl7tox8z/merged.sv; prep -top proof; sat -verify -prove ok 1 -timeout 30' --
+
+1. Executing Verilog-2005 frontend: /tmp/tmphl7tox8z/merged.sv
+Parsing SystemVerilog input from `/tmp/tmphl7tox8z/merged.sv' to AST representation.
+Generating RTLIL representation for module `\proof'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \proof
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \proof
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 7 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\proof.$proc$/tmp/tmphl7tox8z/merged.sv:13$14'.
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\proof.\add3$func$/tmp/tmphl7tox8z/merged.sv:13$1.$result' from process `\proof.$proc$/tmp/tmphl7tox8z/merged.sv:13$14'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `proof.$proc$/tmp/tmphl7tox8z/merged.sv:13$14'.
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+<suppressed ~1 debug messages>
+
+2.3. Executing FUTURE pass.
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module proof...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 21 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \proof.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 21 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Computing hashes of 19 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Computing hashes of 18 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Computing hashes of 17 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/tmp/tmphl7tox8z/merged.sv:15$13.
+    dead port 2/2 on $mux $ternary$/tmp/tmphl7tox8z/merged.sv:15$13.
+Removed 2 multiplexer ports.
+<suppressed ~8 debug messages>
+
+2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \proof.
+Performed a total of 0 changes.
+
+2.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 16 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 2 unused cells and 3 unused wires.
+<suppressed ~5 debug messages>
+
+2.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.14. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.15. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+2.7.16. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \proof.
+Performed a total of 0 changes.
+
+2.7.17. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 14 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.7.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+
+2.7.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.20. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Converting cell proof.$add$/tmp/tmphl7tox8z/merged.sv:4$3 ($add) from unsigned to signed.
+Removed top 14 bits (of 32) from port A of cell proof.$add$/tmp/tmphl7tox8z/merged.sv:4$3 ($add).
+Removed top 14 bits (of 32) from port B of cell proof.$add$/tmp/tmphl7tox8z/merged.sv:4$3 ($add).
+Removed top 13 bits (of 32) from port Y of cell proof.$add$/tmp/tmphl7tox8z/merged.sv:4$3 ($add).
+Removed top 1 bits (of 32) from port Y of cell proof.$or$/tmp/tmphl7tox8z/merged.sv:9$30 ($or).
+Removed top 1 bits (of 32) from port A of cell proof.$or$/tmp/tmphl7tox8z/merged.sv:9$30 ($or).
+Removed top 1 bits (of 32) from port B of cell proof.$or$/tmp/tmphl7tox8z/merged.sv:9$30 ($or).
+Removed top 1 bits (of 32) from port Y of cell proof.$or$/tmp/tmphl7tox8z/merged.sv:9$28 ($or).
+Removed top 1 bits (of 32) from port A of cell proof.$or$/tmp/tmphl7tox8z/merged.sv:9$28 ($or).
+Removed top 1 bits (of 32) from port B of cell proof.$or$/tmp/tmphl7tox8z/merged.sv:9$28 ($or).
+Removed top 1 bits (of 32) from port Y of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$29 ($and).
+Removed top 1 bits (of 32) from port A of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$29 ($and).
+Removed top 1 bits (of 32) from port B of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$29 ($and).
+Removed top 1 bits (of 32) from port Y of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$26 ($and).
+Removed top 1 bits (of 32) from port A of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$26 ($and).
+Removed top 1 bits (of 32) from port B of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$26 ($and).
+Removed top 1 bits (of 32) from port Y of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$27 ($and).
+Removed top 1 bits (of 32) from port A of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$27 ($and).
+Removed top 1 bits (of 32) from port B of cell proof.$and$/tmp/tmphl7tox8z/merged.sv:9$27 ($and).
+Removed top 1 bits (of 32) from wire proof.$or$/tmp/tmphl7tox8z/merged.sv:9$28_Y.
+Removed top 1 bits (of 32) from wire proof.$and$/tmp/tmphl7tox8z/merged.sv:9$29_Y.
+Removed top 1 bits (of 32) from wire proof.$or$/tmp/tmphl7tox8z/merged.sv:9$30_Y.
+Removed top 1 bits (of 32) from wire proof.$and$/tmp/tmphl7tox8z/merged.sv:9$27_Y.
+Removed top 1 bits (of 32) from wire proof.$and$/tmp/tmphl7tox8z/merged.sv:9$26_Y.
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 14 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Executing SORT pass.
+
+2.13. Printing statistics.
+
+=== proof ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       27 wires
+      836 wire bits
+       16 public wires
+      487 public wire bits
+        5 ports
+      103 port bits
+       14 cells
+        3   $add
+        3   $and
+        1   $eq
+        3   $mux
+        2   $or
+        2   $xor
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module proof...
+Found and reported 0 problems.
+
+3. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Imported 14 cells to SAT database.
+Import proof-constraint: \ok = 1'1
+Final proof equation: \ok = 1'1
+
+Solving problem with 2993 variables and 7999 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
+End of script. Logfile hash: fe6c58b51c, time: 0.09s, user: 0.08s, system: 0.01s, MEM: 20.80 MB peak
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 77% 1x sat (0 sec), 6% 6x opt_clean (0 sec), ...
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Running command `read_verilog -sv /tmp/tmphl7tox8z/isolate.sv; prep -top proof; sat -verify -prove ok 1 -timeout 30' --
+
+1. Executing Verilog-2005 frontend: /tmp/tmphl7tox8z/isolate.sv
+Parsing SystemVerilog input from `/tmp/tmphl7tox8z/isolate.sv' to AST representation.
+Generating RTLIL representation for module `\proof'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \proof
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \proof
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 7 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\proof.$proc$/tmp/tmphl7tox8z/isolate.sv:13$16'.
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\proof.\add3$func$/tmp/tmphl7tox8z/isolate.sv:13$1.$result' from process `\proof.$proc$/tmp/tmphl7tox8z/isolate.sv:13$16'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `proof.$proc$/tmp/tmphl7tox8z/isolate.sv:13$16'.
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+<suppressed ~1 debug messages>
+
+2.3. Executing FUTURE pass.
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module proof...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 23 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~18 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \proof.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 23 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Computing hashes of 22 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \proof.
+Performed a total of 0 changes.
+
+2.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 22 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+
+2.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Converting cell proof.$add$/tmp/tmphl7tox8z/isolate.sv:4$3 ($add) from unsigned to signed.
+Removed top 14 bits (of 32) from port A of cell proof.$add$/tmp/tmphl7tox8z/isolate.sv:4$3 ($add).
+Removed top 14 bits (of 32) from port B of cell proof.$add$/tmp/tmphl7tox8z/isolate.sv:4$3 ($add).
+Removed top 13 bits (of 32) from port Y of cell proof.$add$/tmp/tmphl7tox8z/isolate.sv:4$3 ($add).
+Removed top 1 bits (of 32) from port Y of cell proof.$or$/tmp/tmphl7tox8z/isolate.sv:9$32 ($or).
+Removed top 1 bits (of 32) from port A of cell proof.$or$/tmp/tmphl7tox8z/isolate.sv:9$32 ($or).
+Removed top 1 bits (of 32) from port B of cell proof.$or$/tmp/tmphl7tox8z/isolate.sv:9$32 ($or).
+Removed top 1 bits (of 32) from port Y of cell proof.$or$/tmp/tmphl7tox8z/isolate.sv:9$30 ($or).
+Removed top 1 bits (of 32) from port A of cell proof.$or$/tmp/tmphl7tox8z/isolate.sv:9$30 ($or).
+Removed top 1 bits (of 32) from port B of cell proof.$or$/tmp/tmphl7tox8z/isolate.sv:9$30 ($or).
+Removed top 1 bits (of 32) from port Y of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$31 ($and).
+Removed top 1 bits (of 32) from port A of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$31 ($and).
+Removed top 1 bits (of 32) from port B of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$31 ($and).
+Removed top 1 bits (of 32) from port Y of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$28 ($and).
+Removed top 1 bits (of 32) from port A of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$28 ($and).
+Removed top 1 bits (of 32) from port B of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$28 ($and).
+Removed top 1 bits (of 32) from port Y of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$29 ($and).
+Removed top 1 bits (of 32) from port A of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$29 ($and).
+Removed top 1 bits (of 32) from port B of cell proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$29 ($and).
+Removed top 1 bits (of 32) from wire proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$28_Y.
+Removed top 1 bits (of 32) from wire proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$29_Y.
+Removed top 1 bits (of 32) from wire proof.$or$/tmp/tmphl7tox8z/isolate.sv:9$30_Y.
+Removed top 1 bits (of 32) from wire proof.$and$/tmp/tmphl7tox8z/isolate.sv:9$31_Y.
+Removed top 1 bits (of 32) from wire proof.$or$/tmp/tmphl7tox8z/isolate.sv:9$32_Y.
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 22 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Executing SORT pass.
+
+2.13. Printing statistics.
+
+=== proof ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+     1029 wire bits
+       18 public wires
+      551 public wire bits
+        5 ports
+      103 port bits
+       22 cells
+        5   $add
+        3   $and
+        2   $eq
+        8   $mux
+        2   $or
+        2   $xor
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module proof...
+Found and reported 0 problems.
+
+3. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Imported 22 cells to SAT database.
+Import proof-constraint: \ok = 1'1
+Final proof equation: \ok = 1'1
+
+Solving problem with 4882 variables and 13152 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
+End of script. Logfile hash: 7f047fe13e, time: 0.10s, user: 0.10s, system: 0.01s, MEM: 22.57 MB peak
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 83% 1x sat (0 sec), 4% 5x opt_clean (0 sec), ...

@@ -1,0 +1,8 @@
+/home/jade/work/xiangshan-vdot/nemu.8joqjpih
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 4704 ad79d010c27c4876b68f1e93062f77e00dcf37ad4a208e5fa34498181d2d3167
+NEMU masks 64 legal instructions 0 illegal instructions 128

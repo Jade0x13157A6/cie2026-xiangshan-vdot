@@ -1,0 +1,22 @@
+/home/jade/work/xiangshan-vdot/r2run.UW0aC7Jd
+/home/jade/work/xiangshan-vdot/xs-env/XiangShan/build/emu round2/gemv.py 4 1 rv_8 rv4_8 rv_16 rv4_16 base_8 pre_4 pre_8 pre_16 batch_8 pair_8 pipe_8 u2_8 dot_8
+d0ccab2df82337b60ae918dcb55baf86a0c7403c760e705771b126d451da0aff  /home/jade/work/xiangshan-vdot/xs-env/XiangShan/build/emu
+148d5aade556b6d5441ec38a8d3b04534fa721bb364015de4890b647b8227bae  /home/jade/work/xiangshan-vdot/xs-env/NEMU/build/riscv64-nemu-interpreter-so
+eb0df6ed56dfa2d59a58819cd933936ea3e5a995ec49dd3c53abacdc36d2c095  build/pilot-riscv64-xs.bin
+1 9814
+2 14939
+3 6900
+4 6059
+5 6392
+6 4262
+7 5972
+8 4368
+9 4044
+10 4141
+11 4172
+12 9071
+Core 0: [32mHIT GOOD TRAP at pc = 0x0
+[0m[35mCore-0 instrCnt = 124710, cycleCnt = 119962, IPC = 1.039579
+[0m[34mSeed=0 Guest cycle spent: 119982 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 789862ms
+[0m

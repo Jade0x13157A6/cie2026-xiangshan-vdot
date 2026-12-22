@@ -1,0 +1,24 @@
+/home/jade/work/xiangshan-vdot/r4trace.uWiU58ME
+=== Welcome to XiangShan devshell! ===
+Version info:
+- Verilator 5.048 2026-04-26 rev v5.048
+- GSIM 70f2ab1dc9efd024bc4d5220e5714262dede90fa
+- Mill Build Tool version 0.12.17
+- gcc (GCC) 15.2.0
+- riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+- clang version 21.1.8
+- openjdk version "21.0.12" 2026-07-21
+You can press Ctrl + D to exit devshell.
+SET XS_PROJECT_ROOT: /home/jade/work/xiangshan-vdot/xs-env
+SET NOOP_HOME (XiangShan RTL Home): /home/jade/work/xiangshan-vdot/xs-env/XiangShan
+SET NEMU_HOME: /home/jade/work/xiangshan-vdot/xs-env/NEMU
+SET AM_HOME: /home/jade/work/xiangshan-vdot/xs-env/nexus-am
+SET DRAMSIM3_HOME: /home/jade/work/xiangshan-vdot/xs-env/DRAMsim3
+make: Entering directory '/home/jade/work/xiangshan-vdot/r4trace.uWiU58ME/obj'
+clang++  -I.  -MMD -I/nix/store/33kfadc1nk19fg6f4ygbk1b3ng2w49cg-verilator-5.048/share/verilator/include -I/nix/store/33kfadc1nk19fg6f4ygbk1b3ng2w49cg-verilator-5.048/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/difftest/src/test/csrc/common -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/difftest/config -DNOOP_HOME=\"/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e\" -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/generated-src -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/difftest/src/test/csrc/plugin/include -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/difftest/src/test/csrc/difftest -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build -DENABLE_CHISEL_DB -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build -DENABLE_CONSTANTIN -DREF_PROXY=NemuProxy -DREF_HOME=\"/home/jade/work/xiangshan-vdot/xs-env/NEMU\" -DBASIC_DIFFTEST_ONLY -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/difftest/src/test/csrc/plugin/spikedasm -I/home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/difftest/src/test/csrc/verilator -DVERILATOR -DNUM_CORES=1 --std=c++17 -DVERILATOR_4_210 -DEMU_THREAD=1   -O2 -c -o trace.o trace.cpp
+clang++    chisel_db.o constantin.o difftest-dpic.o SimJTAG.o common.o compress.o coverage.o device.o dut.o elfloader.o flash.o golden.o keyboard.o lightsss.o main.o mpool.o perf.o query.o ram.o remote_bitbang.o sdcard.o uart.o vga.o trace.o difftrace.o goldenmem.o refproxy.o spikedasm.o emu.o snapshot.o verilated.o verilated_dpi.o verilated_threads.o VSimTop__ALL.a   -lsqlite3 -lz -lzstd -ldl  -pthread -lpthread -latomic   -o ../emu
+make: Leaving directory '/home/jade/work/xiangshan-vdot/r4trace.uWiU58ME/obj'
+bc082c7743b584df4b183467610f8bb1ef0de7a2f1405915ba985d99c5ca7924  /home/jade/work/xiangshan-vdot/r4trace.uWiU58ME/emu
+5bb7ad60d1077b075c6e33d5743f404ebdcae80e623e110d0d23b7cfb11bc00b  /home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu
+ea61143280b19005d3efb7d4da0a0a86f7f41dfa58710317e322fe91f9a94ae0  /home/jade/work/xiangshan-vdot/r4trace.uWiU58ME/obj/VSimTop__ALL.a
+ea61143280b19005d3efb7d4da0a0a86f7f41dfa58710317e322fe91f9a94ae0  /home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu-compile/VSimTop__ALL.a

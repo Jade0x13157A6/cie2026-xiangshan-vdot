@@ -1,0 +1,6 @@
+u16 d86cacf42dc01be5193279e8a91a1437865c47f0a415eca5657e1ebd53aaab54 0x80000ee0 0x8000116a
+pos 0 AM_steps 57002 {'rms.constprop.0': 11, 'vset': 1297, 'vload': 5633, 'vstore': 2455, 'u16': 222, 'dot': 16448, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 63082 {'rms.constprop.0': 11, 'vset': 1417, 'vload': 6073, 'vstore': 2575, 'u16': 222, 'dot': 16448, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}
+rv16 beae29751513bf1b3c2ad927543cdac018fdf6d262e931499939d7bbee003e79 0x80000ee0 0x8000116a
+pos 0 AM_steps 120188 {'rms.constprop.0': 11, 'vset': 1519, 'vload': 17969, 'vstore': 901, 'rv16': 222, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 126268 {'rms.constprop.0': 11, 'vset': 1639, 'vload': 18409, 'vstore': 1021, 'rv16': 222, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}

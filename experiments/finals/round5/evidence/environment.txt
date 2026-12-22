@@ -1,0 +1,19 @@
+c9ea86b0604b302fc23fd098736c9d8732d1e6cb
+Python 3.14.4
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+riscv64-unknown-linux-gnu-gcc (GCC) 15.2.0
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Icarus Verilog version 14.0 (devel) (s20260301-328-geda9fdcd1-dirty)
+LLVM (http://llvm.org/):
+  LLVM version 18.0.0git
+  Optimized build.
+CIRCT firtool-1.62.1
+2dbe4d2aec55027dafd1770254f631a6476b917759a6d0d946931f9159585207  candidate.patch
+16d74f4ca5a21002f2e1e893c6fd2892e67d3de165b3780daa79188de95ef571  ../../../r2core.h79b0l4i/build/emu
+5bb7ad60d1077b075c6e33d5743f404ebdcae80e623e110d0d23b7cfb11bc00b  /home/jade/work/xiangshan-vdot/r3core.nf7hgw5e/build/emu
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  /home/jade/work/xiangshan-vdot/r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+d0ccab2df82337b60ae918dcb55baf86a0c7403c760e705771b126d451da0aff  ../../../xs-env/XiangShan/build/emu
+148d5aade556b6d5441ec38a8d3b04534fa721bb364015de4890b647b8227bae  ../../../xs-env/NEMU/build/riscv64-nemu-interpreter-so
+fd7ac20f05825831f0129288f40284f3841e4572fa13ab951baff3bb8bbec2f2  ../../../host.Q7NVEg/0.c
+31565a91c92a9d68ff69dbe76f2b621556ab3ccff183dfc81f2079410f706a5a  ../../../host.Q7NVEg/0-greedy-opt.bin

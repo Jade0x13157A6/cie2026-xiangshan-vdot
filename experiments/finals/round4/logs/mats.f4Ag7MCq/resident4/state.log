@@ -1,0 +1,9 @@
+{"time": "2026-12-20T19:31:43+01:00", "event": "preflight", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7305, "temp": 96.0}
+{"time": "2026-12-20T19:31:43+01:00", "event": "deferred", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7305, "temp": 95.0}
+{"time": "2026-12-20T19:31:46+01:00", "event": "started", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7240, "temp": 61.0, "pid": 195237}
+{"time": "2026-12-20T19:31:46+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7240, "temp": 61.0}
+{"time": "2026-12-20T19:32:32+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7339, "temp": 87.0}
+{"time": "2026-12-20T19:33:18+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7340, "temp": 91.0}
+{"time": "2026-12-20T19:34:04+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7342, "temp": 86.0}
+{"time": "2026-12-20T19:34:50+01:00", "event": "running", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7381, "temp": 91.0}
+{"time": "2026-12-20T19:35:00+01:00", "event": "exit", "ac": 1, "capacity": 100, "charge": 2490000, "status": "Full", "mem": 7413, "temp": 85.0, "code": 0}

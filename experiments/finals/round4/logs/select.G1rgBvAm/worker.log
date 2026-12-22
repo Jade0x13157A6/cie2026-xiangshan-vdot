@@ -1,0 +1,6 @@
+2026-12-20T20:14:01+01:00 python3 -B round4/replay.py round4/logs/freeze.ktOOGuGh/perf2 zero
+2026-12-20T20:14:02+01:00 python3 -B round4/replay.py round4/logs/freeze.ktOOGuGh/perf2 u16
+2026-12-20T20:14:02+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/select.G1rgBvAm/01-zero
+2026-12-20T20:35:45+01:00 01-zero cycles, minstret 166330 84750
+2026-12-20T20:35:45+01:00 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/select.G1rgBvAm/02-u16
+2026-12-20T20:55:52+01:00 02-u16 cycles, minstret 169295 112519

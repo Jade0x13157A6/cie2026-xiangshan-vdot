@@ -1,0 +1,14 @@
+2026-12-20T23:18:29+01:00
+c9ea86b0604b302fc23fd098736c9d8732d1e6cb
+main
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Python 3.14.4
+tmux 3.6
+5bb7ad60d1077b075c6e33d5743f404ebdcae80e623e110d0d23b7cfb11bc00b  ../../../r3core.nf7hgw5e/build/emu
+9751e3c3afab6d97d90beb84d48ec7aad1abe6be78dc15f570d0381b1ed78847  ../../../r3ref.al1h9bqm/build/riscv64-nemu-interpreter-so
+16d74f4ca5a21002f2e1e893c6fd2892e67d3de165b3780daa79188de95ef571  ../../../r2core.h79b0l4i/build/emu
+b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696  ../../../models/stories260K/stories260K.bin
+037cb335abb25d1fa9e8ecae30ed2a3a8ace9302862ebcdc05d51a6bbb10c312  ../../../models/stories260K/tok512.bin
+afdc6be0f6b50fd7c50d96e18ff9386aac47b3aec5b8f05baea8c2b29157cd3c  ../../../r4base.hPnl0dHJ/files.sha256
+34f9b3f1f416e4503813d291ed3a6a8fbe9d338a7f8c45fc5866e0c3c5cd9d86  round3/archive.sha256

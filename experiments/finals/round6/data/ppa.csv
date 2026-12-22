@@ -1,0 +1,6 @@
+design,kind,cells,ff,area_um2,arrival_ns,setup_ns,period_minus_slack_ns,start,end,pair_data_ns,pair_slack_ns,mul_count_x_result_bits,status
+fixed8,0,4988,66,6461.672,2.03912,7.92196,2.07804,w[72],u_4953,,,8x16,mapped
+pair8,1,8943,66,10665.27,2.17406,7.79145,2.20855,w[69],u_8908,,,16x16,mapped
+cfg8,2,9113,66,11134.76,2.22738,7.73025,2.26975,w[68],u_9078,,,16x16,mapped
+separate,3,,,,,,,,,,,,interrupted
+folded,4,,,,,,,,,,,,not_run

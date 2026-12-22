@@ -1,0 +1,18 @@
+rv2 8de4b0e43047273a9d630db2ba3b754c80c5cc5fa9e1290fb07c3ae7277381b1 0x80002100 0x80002382
+position 0 {"gemv": 64506, "steps": 78484, "vload": 2278, "vset": 888, "vstore": 222}
+position 1 {"across": 5, "gemv": 64506, "steps": 80464, "vload": 2278, "vset": 888, "vstore": 222}
+position 2 {"across": 5, "gemv": 64506, "steps": 80758, "vload": 2278, "vset": 888, "vstore": 222}
+position 3 {"across": 5, "gemv": 64506, "steps": 81283, "vload": 2278, "vset": 888, "vstore": 222}
+position 4 {"across": 5, "gemv": 64506, "steps": 81752, "vload": 2278, "vset": 888, "vstore": 222}
+position 5 {"across": 5, "gemv": 64506, "steps": 82123, "vload": 2278, "vset": 888, "vstore": 222}
+position 6 {"across": 5, "gemv": 64506, "steps": 82459, "vload": 2278, "vset": 888, "vstore": 222}
+position 7 {"across": 5, "gemv": 64506, "steps": 82858, "vload": 2278, "vset": 888, "vstore": 222}
+position 8 {"gemv": 64506, "pair": 20, "steps": 90043, "vload": 2278, "vset": 888, "vstore": 222}
+position 9 {"gemv": 64506, "pair": 20, "steps": 90233, "vload": 2278, "vset": 888, "vstore": 222}
+position 10 {"gemv": 64506, "pair": 20, "steps": 90507, "vload": 2278, "vset": 888, "vstore": 222}
+position 11 {"gemv": 64506, "pair": 20, "steps": 90858, "vload": 2278, "vset": 888, "vstore": 222}
+position 12 {"gemv": 64506, "pair": 20, "steps": 91097, "vload": 2278, "vset": 888, "vstore": 222}
+position 13 {"gemv": 64506, "pair": 20, "steps": 91287, "vload": 2278, "vset": 888, "vstore": 222}
+position 14 {"gemv": 64506, "pair": 20, "steps": 91645, "vload": 2278, "vset": 888, "vstore": 222}
+position 15 {"gemv": 64506, "pair": 20, "steps": 91388, "vload": 2278, "vset": 888, "vstore": 222}
+PASS all logits, KV, greedy sequence [403, 407, 261, 378, 432, 383, 286, 261, 376, 298, 315, 421, 395, 317, 426, 338]

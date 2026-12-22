@@ -1,0 +1,12 @@
+/home/jade/work/xiangshan-vdot/nemu.wc4amrgk
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+Traceback (most recent call last):
+  File "/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/nemu.py", line 30, in <module>
+    assert sym['_start']==0x80000000
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

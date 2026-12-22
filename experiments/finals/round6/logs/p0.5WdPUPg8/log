@@ -1,0 +1,39 @@
+c9ea86b0604b302fc23fd098736c9d8732d1e6cb
+2026-12-22T20:28:38+01:00
+Icarus Verilog version 14.0 (devel) (s20260301-328-geda9fdcd1-dirty)
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+2.7.0
+c148966d16ea09d94f4799eac0fa9c363489ca618690a82478146d8e7af3d39f  round6/rtl/byte_core.sv
+126d521c8f08481c522a6003ff8f522038c77b785a2402bff5f96cbb464876a1  round6/tests/gen.py
+93b975b0119fc8659f77566d6408127f8c586f5d9a61b5f8a6804feca75cf686  round6/tests/tb.sv
+4f1cca24d2c6f1bee0f2e1f4d35369632ca40afe2b6bfae631abf02f2f3472e0  round6/emit.py
+976b7a1b7066d523bb664e690af50123a2d374ca3128395fdf48dc3aa0370851  round6/guard.py
+b781010e58cca747fe046c1f19b99bc8021e53cf4e9db54f1023f518fcffd95f  round6/ppa.py
+137f94c3a4a4b71e746ee621a2ea861950b063a57810fcd39cd8a53cc09185ea  round6/launch.sh
+313b15b303fe437c0509a6bf38a63f8ba134290146b702f7ea593ad75adfdaf8  round6/stage.sh
+eb1d1f5dc9a442891242e9187d875fbc03924ad2b9c82ad4914f1eff8a385690  round6/test.sh
+e5d4c4c71c491cfa02826f2c6715d3170d6495bdafe9c108123c3da235e85b4c  round6/constraints.tcl
+KIND=0
+seed=20261222 randomized= 2048 requests= 2293 {'mode0': 543, 'mode1': 512, 'mode2': 542, 'mode3': 512, 'error': 184}
+PASS cycles=2315
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/tb.sv:21: $finish called at 9264 (1s)
+KIND=1
+seed=20261222 randomized= 2048 requests= 2293 {'mode0': 441, 'mode1': 416, 'mode2': 440, 'mode3': 416, 'mode4': 441, 'error': 139}
+PASS cycles=2315
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/tb.sv:21: $finish called at 9264 (1s)
+KIND=2
+seed=20261222 randomized= 2048 requests= 2293 {'mode0': 373, 'mode1': 352, 'mode2': 371, 'mode3': 352, 'mode4': 373, 'mode5': 373, 'error': 99}
+PASS cycles=2315
+/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round6/tests/tb.sv:21: $finish called at 9264 (1s)
+KIND 0 rtl c148966d16ea09d94f4799eac0fa9c363489ca618690a82478146d8e7af3d39f lib 8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1 sdc e5d4c4c71c491cfa02826f2c6715d3170d6495bdafe9c108123c3da235e85b4c
+yosys -m slang -Q -s map.ys map.log
+/nix/store/3w50bq2pdjvn3sapk4j221phjhdmbcnd-opensta/bin/sta -exit sta.tcl sta.log
+{'kind': 0, 'cells': 4988, 'ff': 66, 'area_um2': 6461.672, 'arrival_ns': 2.03912, 'setup_ns': 7.92196, 'required_ns': 2.07804, 'start': 'w[72]', 'end': 'u_4953'}
+KIND 1 rtl c148966d16ea09d94f4799eac0fa9c363489ca618690a82478146d8e7af3d39f lib 8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1 sdc e5d4c4c71c491cfa02826f2c6715d3170d6495bdafe9c108123c3da235e85b4c
+yosys -m slang -Q -s map.ys map.log
+/nix/store/3w50bq2pdjvn3sapk4j221phjhdmbcnd-opensta/bin/sta -exit sta.tcl sta.log
+{'kind': 1, 'cells': 8943, 'ff': 66, 'area_um2': 10665.27, 'arrival_ns': 2.17406, 'setup_ns': 7.79145, 'required_ns': 2.20855, 'start': 'w[69]', 'end': 'u_8908'}
+KIND 2 rtl c148966d16ea09d94f4799eac0fa9c363489ca618690a82478146d8e7af3d39f lib 8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1 sdc e5d4c4c71c491cfa02826f2c6715d3170d6495bdafe9c108123c3da235e85b4c
+yosys -m slang -Q -s map.ys map.log
+/nix/store/3w50bq2pdjvn3sapk4j221phjhdmbcnd-opensta/bin/sta -exit sta.tcl sta.log
+{'kind': 2, 'cells': 9113, 'ff': 66, 'area_um2': 11134.76, 'arrival_ns': 2.22738, 'setup_ns': 7.73025, 'required_ns': 2.26975, 'start': 'w[68]', 'end': 'u_9078'}

@@ -1,0 +1,3 @@
+sw 691eccaf5541f2eef3788f48a2261ec8bc098658446761ac022088721762ea29 0x80000ee0 0x8000116a
+pos 0 AM_steps 118054 {'rms.constprop.0': 11, 'vset': 1741, 'vload': 9745, 'vstore': 4231, 'sw': 444, 'dot': 32896, 'rope': 10, 'swiglu': 5, 'argmax.constprop.0': 1}
+pos 1 AM_steps 124134 {'rms.constprop.0': 11, 'vset': 1861, 'vload': 10185, 'vstore': 4351, 'sw': 444, 'dot': 32896, 'rope': 10, 'qk8': 40, 'soft': 40, 'value8.constprop.0': 40, 'swiglu': 5, 'argmax.constprop.0': 1}

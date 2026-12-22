@@ -1,0 +1,1 @@
+env DUTY=.08 WALL=900 python3 -B round6/guard.py bash round6/stage.sh 2048 3 4 

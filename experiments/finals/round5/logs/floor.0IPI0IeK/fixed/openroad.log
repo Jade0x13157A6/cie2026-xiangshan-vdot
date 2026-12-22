@@ -1,0 +1,26 @@
+[INFO ODB-0227] LEF file: /home/jade/work/xiangshan-vdot/r2pdk.99sW1T4L/tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /home/jade/work/xiangshan-vdot/r2pdk.99sW1T4L/NangateOpenCellLibrary.macro.lef, created 134 library cells
+[WARNING ORD-2056] The following 1 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  TAPCELL_X1
+[INFO IFP-0107] Defining die area using utilization: 38.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (6.000, 6.000) snapped to (6.080, 7.000).
+[INFO IFP-0001] Added 267 rows of 1974 site FreePDK45_38x28_10R_NP_162NW_34O.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 387.245 387.245 ) um
+[INFO IFP-0101] Core BBox: (  6.080  7.000 ) ( 381.140 380.800 ) um
+[INFO IFP-0102] Core area:                       140197.428 um^2
+[INFO IFP-0103] Total instances area:             53507.230 um^2
+[INFO IFP-0104] Effective utilization:                0.382
+[INFO IFP-0105] Number of instances:                  43209
+[INFO IFP-0030] Inserted 1 tiecells using LOGIC0_X1/Z.
+[INFO IFP-0030] Inserted 0 tiecells using LOGIC1_X1/Z.
+Found 0 macro blocks.
+[INFO PPL-0001] Number of available slots 7528
+[INFO PPL-0002] Number of I/O             4710
+[INFO PPL-0003] Number of I/O w/sink      2168
+[INFO PPL-0004] Number of I/O w/o sink    2542
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 520261.50 um.
+R5 STAGE floor
+Design area 53508 um^2 38% utilization.
+R5 TIME floor

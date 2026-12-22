@@ -1,0 +1,3 @@
+numpy 2.3.5 steps 32 pilot True
+dense {'positions': 20, 'top1': 0.9, 'cosine': 0.9999416558975301, 'trace_nll': 0.7790070930298613}
+('cls',) 16384 {'positions': 20, 'top1': 0.9, 'cosine': 0.9986351781025655, 'trace_nll': 0.7645396367582453} gate False

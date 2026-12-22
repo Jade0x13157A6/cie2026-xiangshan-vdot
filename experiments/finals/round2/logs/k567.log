@@ -1,0 +1,24 @@
+/home/jade/work/xiangshan-vdot/r2kernel.v20ru_os
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 60096 25ca5c57c9fee8350ecdbc75e708a84597b06232ae71e77db2a2148ca5c4b3d0
+NEMU GEMV PASS ['5', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+/home/jade/work/xiangshan-vdot/r2kernel.0e6wv3w5
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 59776 881b0536d5e9cb1ce8711a83efae5d3670dcafdc17d6da43b429f2428fc12a97
+NEMU GEMV PASS ['6', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']
+/home/jade/work/xiangshan-vdot/r2kernel.mxvc72q4
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 168960 1a7f113cb8bd1464e7ad237e476c43769dbffb8d35387b94227f229b00716573
+NEMU GEMV PASS ['7', 'dot_8', 'rv_8', 'rv4_8', 'rv_16', 'rv4_16', 'base_8', 'pre_4', 'pre_8', 'pre_16', 'batch_8', 'pair_8', 'pipe_8', 'u2_8']

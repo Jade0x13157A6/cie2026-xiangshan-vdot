@@ -1,0 +1,9 @@
+/home/jade/work/xiangshan-vdot/r4base.hPnl0dHJ
+xs-env/XiangShan/build/emu: OK
+xs-env/XiangShan/build/rtl/VIAluFix.sv: OK
+xs-env/NEMU/build/riscv64-nemu-interpreter-so: OK
+models/stories260K/stories260K.bin: OK
+models/stories260K/tok512.bin: OK
+5.0G	/home/jade/work/xiangshan-vdot/r4base.hPnl0dHJ/tree
+13906 /home/jade/work/xiangshan-vdot/r4base.hPnl0dHJ/files.sha256
+VERIFIED

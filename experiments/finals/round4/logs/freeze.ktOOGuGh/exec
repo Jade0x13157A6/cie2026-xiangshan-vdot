@@ -1,0 +1,1 @@
+env R4_DEPLOY=1 python3 -B round4/cool.py round4/prepare.py 2 rg2\,sw4\,peak\,pair\,align\,identity\,n4\,heads8 /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/freeze.ktOOGuGh 

@@ -1,0 +1,9 @@
+read_slang --top VIAluFix -D SYNTHESIS /home/jade/work/xiangshan-vdot/fix.o4o5ogfq/build/vdot-csa/VIAluFix.v
+hierarchy -check -top VIAluFix
+synth -top VIAluFix -flatten -noabc
+dfflibmap -liberty "/home/jade/work/xiangshan-vdot/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"
+abc -liberty "/home/jade/work/xiangshan-vdot/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib" -constr "/home/jade/work/xiangshan-vdot/ppa.qc8DsO/fixed/abc.constr"
+clean
+stat -liberty "/home/jade/work/xiangshan-vdot/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"
+write_verilog -noattr -noexpr "/home/jade/work/xiangshan-vdot/ppa.qc8DsO/fixed/fixed.mapped.v"
+write_json "/home/jade/work/xiangshan-vdot/ppa.qc8DsO/fixed/fixed.mapped.json"

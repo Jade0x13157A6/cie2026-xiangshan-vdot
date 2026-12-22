@@ -1,0 +1,11 @@
+phase,path,mode,cycles0,cycles1,cycles,ins0,ins1,minstret,speedup
+pilot,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/select.G1rgBvAm/01-zero,zero,92690,73640,166330,41443,43307,84750,2.255648
+pilot,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/select.G1rgBvAm/02-u16,u16,94653,74642,169295,55331,57188,112519,2.216143
+pilot,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/controls.HhoniIDX/01-swg,swg,134606,114615,249221,113941,115798,229739,1.505419
+pilot,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/controls.HhoniIDX/02-old,old,143682,126275,269957,155061,156918,311979,1.389784
+alternate,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/01-rv2,rv2,200254,174928,375182,78469,80326,158795,1.0
+alternate,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/02-zero,zero,92690,73640,166330,41443,43307,84750,2.255648
+alternate,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/03-rv2,rv2,200254,174928,375182,78469,80326,158795,1.0
+alternate,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/04-zero,zero,92690,73640,166330,41443,43307,84750,2.255648
+alternate,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/05-rv2,rv2,200254,174928,375182,78469,80326,158795,1.0
+alternate,/home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round4/logs/alternate.zzsKF9BV/06-zero,zero,92690,73640,166330,41443,43307,84750,2.255648

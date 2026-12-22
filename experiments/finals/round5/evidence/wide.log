@@ -1,0 +1,50 @@
+/home/jade/work/xiangshan-vdot/r2wide.do4qj2_k
+=== verify-build ===
+=== verify ===
+CSA HYBRID ALL PASS count=      16384 seed=20261220 invalid flag only
+- tb.sv:24: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.051 devel
+- Verilator: $finish at 16ns; walltime 0.132 s; speed 124.347 ns/s
+- Verilator: cpu 0.132 s on 1 threads; allocated 7 MB
+
+=== csa_current-map ===
+=== csa_current-export ===
+=== csa_current-all-sta ===
+=== csa_current-0-sta ===
+=== csa_current-1-sta ===
+=== csa_current-2-sta ===
+=== csa_current-3-sta ===
+=== pair4-map ===
+=== pair4-export ===
+=== pair4-all-sta ===
+=== pair4-0-sta ===
+=== pair4-1-sta ===
+=== pair4-2-sta ===
+=== pair4-3-sta ===
+=== pair8-map ===
+=== pair8-export ===
+=== pair8-all-sta ===
+=== pair8-0-sta ===
+=== pair8-1-sta ===
+=== pair8-2-sta ===
+=== pair8-3-sta ===
+=== single16-map ===
+=== single16-export ===
+=== single16-all-sta ===
+=== single16-0-sta ===
+=== single16-1-sta ===
+=== single16-2-sta ===
+=== single16-3-sta ===
+Standalone pre-layout Nangate45; no whole-core Fmax/power claim.
+Mode order: all, dense, denseacc, sparse, sparseacc.
+Architecture               Area/um2    All/ns      D/ns     DA/ns      S/ns     SA/ns
+csa_current                5347.398    3.1926    1.9558    2.8352    1.9157    2.3661
+pair4                      5169.444    2.1329    1.6759    2.0204    1.7811    2.1256
+pair8                     10698.786    2.7764    2.2795    2.4568    1.8878    2.4164
+single16                  10567.116    3.4053    2.8567    2.8594    1.8926    2.3874
+Relative to current (%; negative means reduced):
+csa_current                +0.00%     +0.00%     +0.00%     +0.00%     +0.00%     +0.00%
+pair4                      -3.33%    -33.19%    -14.31%    -28.74%     -7.03%    -10.16%
+pair8                    +100.07%    -13.04%    +16.55%    -13.35%     -1.46%     +2.13%
+single16                  +97.61%     +6.66%    +46.06%     +0.85%     -1.21%     +0.90%
+

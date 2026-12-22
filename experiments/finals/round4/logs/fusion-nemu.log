@@ -1,0 +1,72 @@
+/home/jade/work/xiangshan-vdot/r3guest.cu82d3j9
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 41868 d203ac8fd0cb15d53588c73ea6bbc7894aaf9a51cdd00d72fff4fec0da9cd70e
+NEMU PASS ['round4/fusion.py', '4']
+minstret 1771 2395 1625 1801 1537 4408 4444 4444 4408 1537 1801 1625 2395 1771
+/home/jade/work/xiangshan-vdot/r3guest.gmp0a6r9
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 36876 e656a635a0ea1e1ee541578695ac0e0d9dee43ffb572d57dbabd9a98fd5d4f05
+NEMU PASS ['round4/fusion.py', '6']
+minstret 1395 1884 1328 1504 4188 4215 4215 4188 1504 1328 1884 1395
+/home/jade/work/xiangshan-vdot/r3guest.2te52vdk
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 13068 b7ddc8cefe04e5455694664a39d8e7af475210b1d75cf4cb94b70c7504aae56e
+NEMU PASS ['round4/fusion.py', '1']
+minstret 349 451 311 343 295 817 835 835 817 295 343 311 451 349
+/home/jade/work/xiangshan-vdot/r3guest.vzx2fyz0
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 19468 8077fe169f3e151448d1790db06be7861adc463f10b4fcf5da44d6479c93e906
+NEMU PASS ['round4/fusion.py', '0']
+minstret 665 883 603 667 571 1615 1637 1637 1615 571 667 603 883 665
+/home/jade/work/xiangshan-vdot/r3guest.chgsbxf2
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 13068 ab9060b84e114b6a482dd749ec89a6812abb52135d5ffb002f77de910ca32e1d
+NEMU PASS ['round4/fusion.py', '2']
+minstret 349 451 311 343 295 817 835 835 817 295 343 311 451 349
+/home/jade/work/xiangshan-vdot/r3guest.u4zhd7ie
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 19468 28635244a12fc477b3e3052f109723b55ea173ba3676200fa8f94e537313cf2a
+NEMU PASS ['round4/fusion.py', '3']
+minstret 665 883 603 667 571 1615 1637 1637 1615 571 667 603 883 665
+/home/jade/work/xiangshan-vdot/r3guest._h0y0ror
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 41868 337137b40ca3733ca56219f0f95286ec00c33fb31b8f7d73f92940c6e8994ac0
+NEMU PASS ['round4/fusion.py', '5']
+minstret 1771 2395 1625 1801 1537 4408 4444 4444 4408 1537 1801 1625 2395 1771
+/home/jade/work/xiangshan-vdot/r3guest.nm3voap4
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+image 109068 51ee04191d6e172334e6e3058936595f4c2d6075ebc0edc764973c419ea165a4
+NEMU PASS ['round4/fusion.py', '7']
+minstret 5089 6933 4693 5205 4437 12789 12865 12865 12789 4437 5205 4693 6933 5089

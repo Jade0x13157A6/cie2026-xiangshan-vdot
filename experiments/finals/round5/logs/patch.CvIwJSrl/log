@@ -1,0 +1,20 @@
+/home/jade/work/xiangshan-vdot/r5clean.l6LRW5SI
+nemu-base.txt: OK
+nemu.patch: OK
+nexus-am-base.txt: OK
+nexus-am.patch: OK
+rocket-chip-base.txt: OK
+rocket-chip.patch: OK
+xiangshan-base.txt: OK
+xiangshan.patch: OK
+xs-env-base.txt: OK
+yunsuan-base.txt: OK
+yunsuan.patch: OK
+git archive /home/jade/work/xiangshan-vdot/xs-env 8ef5238fa7a7205270f85f5e43e36093b7a6a246
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan 0255614d43bd9b141475792e12ae7638ede86291
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan/rocket-chip f97c8d0351b96e72022bf9c94aa8407b9c612240
+git archive /home/jade/work/xiangshan-vdot/xs-env/XiangShan/yunsuan 92806d16e0ef9d08a278f748f48ac31b973d15d6
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU 8d313955ab3f2262c88fa1b1324f3bf2e792b181
+git archive /home/jade/work/xiangshan-vdot/xs-env/nexus-am 8540f6641aeacda8068ffa63c24f700b4d46b2c5
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU/resource/softfloat/repo a0c6494cdc11865811dec815d5c0049fba9d82a8
+git archive /home/jade/work/xiangshan-vdot/xs-env/NEMU/resource/nanopb e49c19c5ca9e933f3acbcb9b80dfd1d448630b79

@@ -1,0 +1,4 @@
+rvloop 8e1a9ad7be73bf196b0f5fd377cb5ac98c3618923af07a1e03fa3986820a49de 0x80001b7c 0x80001de2
+position 0 {"gemv": 98792, "steps": 114557, "vload": 16670, "vset": 666, "vstore": 222}
+position 1 {"gemv": 98792, "pair": 20, "steps": 119457, "vload": 16670, "vset": 666, "vstore": 222}
+PASS all logits, KV, greedy sequence [403, 407]

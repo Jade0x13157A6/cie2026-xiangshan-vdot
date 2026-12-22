@@ -1,0 +1,9 @@
+/home/jade/work/xiangshan-vdot/nemu.hcv2y6zf
+riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/home/jade/opt/riscv/riscv64-unknown-elf/bin/ld: warning: model.elf has a LOAD segment with RWX permissions
+image 698896 87aeb573f675623a8ae0f7b1164b8c8c06b823dcee53cbfbac6a7b9f595808a1
+NEMU PASS rows 16 tokens 2 both layouts; logits SHA256 54f7a451272e29d71103fb9f8145d8df669a18c9143b14d1d1d1ecde9a0b163d

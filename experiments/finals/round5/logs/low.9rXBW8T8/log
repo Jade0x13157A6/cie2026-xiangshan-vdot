@@ -1,0 +1,16 @@
+NangateOpenCellLibrary.macro.lef: OK
+NangateOpenCellLibrary_typical.lib: OK
+make_tracks.tcl: OK
+rcx_patterns.rules: OK
+setRC.tcl: OK
+tech.lef: OK
+26Q3 
+58a2a234f2bbe31f88a825ffacbcfb71ddecf7602411f96044b10543fd936914  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/artifacts/net/pair.sta.v
+fd19384ee7bcf70934835a08d3fe5d959158cb57305b88f7bd2811dd0232ee10  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/physical.tcl
+e5d4c4c71c491cfa02826f2c6715d3170d6495bdafe9c108123c3da235e85b4c  /home/jade/work/xiangshan-vdot/cie2026-jade-vdot/experiments/finals/round5/constraints.tcl
+[INFO PPL-0004] Number of I/O w/o sink    2542
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 531055.31 um.
+R5 STAGE floor
+Design area 58137 um^2 38% utilization.

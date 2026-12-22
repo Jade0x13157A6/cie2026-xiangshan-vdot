@@ -1,0 +1,1 @@
+env DUTY=.04 python3 -B round5/guard.py taskset -c 2 bash -c bash\ round5/build.sh\ ../../../.r5clean.uXo8Cey5/fixed\ \"\$RUN\"\ transition\ perf2\ kv6\ kv16 

@@ -1,0 +1,15 @@
+DecodeUnit 14103
+DecodeUnit_1 14103
+DecodeUnit_2 14103
+DecodeUnit_3 14103
+DecodeUnit_4 14103
+DecodeUnit_5 14103
+CSR 878
+VIAluFix 2656
+VIAluFix_1 2656
+pre alu 2654 2664 46
+post alu 2654 2784 186
+pre csr 876 876 7
+post csr 876 897 71
+pre dec 14101 14101 7
+post dec 14101 14121 23192

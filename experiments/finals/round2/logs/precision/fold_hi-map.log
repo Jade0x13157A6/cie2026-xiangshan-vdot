@@ -1,0 +1,1295 @@
+
+-- Running command `read_verilog -sv fold_hi.sv; synth -top fold_hi -flatten -noabc; abc -liberty "/home/jade/work/xiangshan-vdot/r2precision.pnyvcrgl/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"; clean; stat -liberty "/home/jade/work/xiangshan-vdot/r2precision.pnyvcrgl/vdot_ppa_study/pdk/nangate45/NangateOpenCellLibrary_typical.lib"; write_verilog -noattr fold_hi.mapped.v' --
+
+1. Executing Verilog-2005 frontend: fold_hi.sv
+Parsing SystemVerilog input from `fold_hi.sv' to AST representation.
+Generating RTLIL representation for module `\fold_hi'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \fold_hi
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \fold_hi
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 60 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:47$302'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:47$301'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:47$300'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:47$299'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:47$298'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:47$297'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:47$296'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:47$295'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:37$290'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:36$287'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:29$285'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:37$280'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:36$277'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:29$275'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:37$270'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:36$267'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:29$265'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:37$260'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:36$257'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:29$255'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:37$250'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:36$247'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:29$245'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:37$240'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:36$237'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:29$235'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:37$230'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:36$227'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:29$225'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:37$220'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:36$217'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:29$215'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:53$199'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:52$183'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:51$167'.
+Creating decoders for process `\fold_hi.$proc$fold_hi.sv:50$151'.
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\fold_hi.\q[7]' from process `\fold_hi.$proc$fold_hi.sv:47$302'.
+No latch inferred for signal `\fold_hi.\q[6]' from process `\fold_hi.$proc$fold_hi.sv:47$301'.
+No latch inferred for signal `\fold_hi.\q[5]' from process `\fold_hi.$proc$fold_hi.sv:47$300'.
+No latch inferred for signal `\fold_hi.\q[4]' from process `\fold_hi.$proc$fold_hi.sv:47$299'.
+No latch inferred for signal `\fold_hi.\q[3]' from process `\fold_hi.$proc$fold_hi.sv:47$298'.
+No latch inferred for signal `\fold_hi.\q[2]' from process `\fold_hi.$proc$fold_hi.sv:47$297'.
+No latch inferred for signal `\fold_hi.\q[1]' from process `\fold_hi.$proc$fold_hi.sv:47$296'.
+No latch inferred for signal `\fold_hi.\q[0]' from process `\fold_hi.$proc$fold_hi.sv:47$295'.
+No latch inferred for signal `\fold_hi.\p[7]' from process `\fold_hi.$proc$fold_hi.sv:37$290'.
+No latch inferred for signal `\fold_hi.\lo[7]' from process `\fold_hi.$proc$fold_hi.sv:36$287'.
+No latch inferred for signal `\fold_hi.\hi[7]' from process `\fold_hi.$proc$fold_hi.sv:29$285'.
+No latch inferred for signal `\fold_hi.\p[6]' from process `\fold_hi.$proc$fold_hi.sv:37$280'.
+No latch inferred for signal `\fold_hi.\lo[6]' from process `\fold_hi.$proc$fold_hi.sv:36$277'.
+No latch inferred for signal `\fold_hi.\hi[6]' from process `\fold_hi.$proc$fold_hi.sv:29$275'.
+No latch inferred for signal `\fold_hi.\p[5]' from process `\fold_hi.$proc$fold_hi.sv:37$270'.
+No latch inferred for signal `\fold_hi.\lo[5]' from process `\fold_hi.$proc$fold_hi.sv:36$267'.
+No latch inferred for signal `\fold_hi.\hi[5]' from process `\fold_hi.$proc$fold_hi.sv:29$265'.
+No latch inferred for signal `\fold_hi.\p[4]' from process `\fold_hi.$proc$fold_hi.sv:37$260'.
+No latch inferred for signal `\fold_hi.\lo[4]' from process `\fold_hi.$proc$fold_hi.sv:36$257'.
+No latch inferred for signal `\fold_hi.\hi[4]' from process `\fold_hi.$proc$fold_hi.sv:29$255'.
+No latch inferred for signal `\fold_hi.\p[3]' from process `\fold_hi.$proc$fold_hi.sv:37$250'.
+No latch inferred for signal `\fold_hi.\lo[3]' from process `\fold_hi.$proc$fold_hi.sv:36$247'.
+No latch inferred for signal `\fold_hi.\hi[3]' from process `\fold_hi.$proc$fold_hi.sv:29$245'.
+No latch inferred for signal `\fold_hi.\p[2]' from process `\fold_hi.$proc$fold_hi.sv:37$240'.
+No latch inferred for signal `\fold_hi.\lo[2]' from process `\fold_hi.$proc$fold_hi.sv:36$237'.
+No latch inferred for signal `\fold_hi.\hi[2]' from process `\fold_hi.$proc$fold_hi.sv:29$235'.
+No latch inferred for signal `\fold_hi.\p[1]' from process `\fold_hi.$proc$fold_hi.sv:37$230'.
+No latch inferred for signal `\fold_hi.\lo[1]' from process `\fold_hi.$proc$fold_hi.sv:36$227'.
+No latch inferred for signal `\fold_hi.\hi[1]' from process `\fold_hi.$proc$fold_hi.sv:29$225'.
+No latch inferred for signal `\fold_hi.\p[0]' from process `\fold_hi.$proc$fold_hi.sv:37$220'.
+No latch inferred for signal `\fold_hi.\lo[0]' from process `\fold_hi.$proc$fold_hi.sv:36$217'.
+No latch inferred for signal `\fold_hi.\hi[0]' from process `\fold_hi.$proc$fold_hi.sv:29$215'.
+No latch inferred for signal `\fold_hi.\csa$func$fold_hi.sv:53$4.$result' from process `\fold_hi.$proc$fold_hi.sv:53$199'.
+No latch inferred for signal `\fold_hi.\csa$func$fold_hi.sv:52$3.$result' from process `\fold_hi.$proc$fold_hi.sv:52$183'.
+No latch inferred for signal `\fold_hi.\csa$func$fold_hi.sv:51$2.$result' from process `\fold_hi.$proc$fold_hi.sv:51$167'.
+No latch inferred for signal `\fold_hi.\csa$func$fold_hi.sv:50$1.$result' from process `\fold_hi.$proc$fold_hi.sv:50$151'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `fold_hi.$proc$fold_hi.sv:47$302'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:47$301'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:47$300'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:47$299'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:47$298'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:47$297'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:47$296'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:47$295'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:37$290'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:36$287'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:29$285'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:37$280'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:36$277'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:29$275'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:37$270'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:36$267'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:29$265'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:37$260'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:36$257'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:29$255'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:37$250'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:36$247'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:29$245'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:37$240'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:36$237'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:29$235'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:37$230'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:36$227'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:29$225'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:37$220'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:36$217'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:29$215'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:53$199'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:52$183'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:51$167'.
+Removing empty process `fold_hi.$proc$fold_hi.sv:50$151'.
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+<suppressed ~28 debug messages>
+
+2.3. Executing CHECK pass (checking for obvious problems).
+Checking module fold_hi...
+Found and reported 0 problems.
+
+2.4. Executing FLATTEN pass (flatten design).
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+Removed 0 unused cells and 166 unused wires.
+<suppressed ~1 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module fold_hi...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 202 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 198 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fold_hi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fold_hi.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 198 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+2.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fold_hi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+2.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fold_hi.
+Performed a total of 0 changes.
+
+2.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 198 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing FSM pass (extract and optimize FSM).
+
+2.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.10. Executing OPT pass (performing simple optimizations).
+
+2.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 198 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fold_hi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+2.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fold_hi.
+Performed a total of 0 changes.
+
+2.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 198 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.10.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.11. Executing WREDUCE pass (reducing word size of cells).
+Converting cell fold_hi.$add$fold_hi.sv:59$16 ($add) from unsigned to signed.
+Removed top 20 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:59$16 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:59$16 ($add).
+Removed top 19 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:59$16 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:59$17 ($add) from unsigned to signed.
+Removed top 19 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:59$17 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:59$17 ($add).
+Removed top 18 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:59$17 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:59$18 ($add) from unsigned to signed.
+Removed top 18 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:59$18 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:59$18 ($add).
+Removed top 17 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:59$18 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:59$19 ($add) from unsigned to signed.
+Removed top 17 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:59$19 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:59$19 ($add).
+Removed top 16 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:59$19 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:59$20 ($add) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:59$20 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:59$20 ($add).
+Removed top 15 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:59$20 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:59$21 ($add) from unsigned to signed.
+Removed top 15 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:59$21 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:59$21 ($add).
+Removed top 14 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:59$21 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:59$22 ($add) from unsigned to signed.
+Removed top 14 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:59$22 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:59$22 ($add).
+Removed top 13 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:59$22 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:61$23 ($add) from unsigned to signed.
+Removed top 20 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:61$23 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:61$23 ($add).
+Removed top 19 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:61$23 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:61$24 ($add) from unsigned to signed.
+Removed top 19 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:61$24 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:61$24 ($add).
+Removed top 18 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:61$24 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:61$25 ($add) from unsigned to signed.
+Removed top 18 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:61$25 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:61$25 ($add).
+Removed top 17 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:61$25 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:61$26 ($add) from unsigned to signed.
+Removed top 17 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:61$26 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:61$26 ($add).
+Removed top 16 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:61$26 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:61$27 ($add) from unsigned to signed.
+Removed top 16 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:61$27 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:61$27 ($add).
+Removed top 15 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:61$27 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:61$28 ($add) from unsigned to signed.
+Removed top 15 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:61$28 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:61$28 ($add).
+Removed top 14 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:61$28 ($add).
+Converting cell fold_hi.$add$fold_hi.sv:61$29 ($add) from unsigned to signed.
+Removed top 14 bits (of 32) from port A of cell fold_hi.$add$fold_hi.sv:61$29 ($add).
+Removed top 20 bits (of 32) from port B of cell fold_hi.$add$fold_hi.sv:61$29 ($add).
+Removed top 13 bits (of 32) from port Y of cell fold_hi.$add$fold_hi.sv:61$29 ($add).
+Removed top 2 bits (of 3) from port A of cell fold_hi.$add$fold_hi.sv:10$39 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$39 ($add).
+Removed top 1 bits (of 3) from port Y of cell fold_hi.$add$fold_hi.sv:10$39 ($add).
+Removed top 1 bits (of 3) from port A of cell fold_hi.$add$fold_hi.sv:10$40 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$40 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$41 ($add).
+Removed top 1 bits (of 3) from port B of cell fold_hi.$ne$fold_hi.sv:11$42 ($ne).
+Removed top 2 bits (of 3) from port A of cell fold_hi.$add$fold_hi.sv:10$43 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$43 ($add).
+Removed top 1 bits (of 3) from port Y of cell fold_hi.$add$fold_hi.sv:10$43 ($add).
+Removed top 1 bits (of 3) from port A of cell fold_hi.$add$fold_hi.sv:10$44 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$44 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$45 ($add).
+Removed top 1 bits (of 3) from port B of cell fold_hi.$ne$fold_hi.sv:11$46 ($ne).
+Removed top 2 bits (of 3) from port A of cell fold_hi.$add$fold_hi.sv:10$47 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$47 ($add).
+Removed top 1 bits (of 3) from port Y of cell fold_hi.$add$fold_hi.sv:10$47 ($add).
+Removed top 1 bits (of 3) from port A of cell fold_hi.$add$fold_hi.sv:10$48 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$48 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$49 ($add).
+Removed top 1 bits (of 3) from port B of cell fold_hi.$ne$fold_hi.sv:11$50 ($ne).
+Removed top 2 bits (of 3) from port A of cell fold_hi.$add$fold_hi.sv:10$51 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$51 ($add).
+Removed top 1 bits (of 3) from port Y of cell fold_hi.$add$fold_hi.sv:10$51 ($add).
+Removed top 1 bits (of 3) from port A of cell fold_hi.$add$fold_hi.sv:10$52 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$52 ($add).
+Removed top 2 bits (of 3) from port B of cell fold_hi.$add$fold_hi.sv:10$53 ($add).
+Removed top 1 bits (of 3) from port B of cell fold_hi.$ne$fold_hi.sv:11$54 ($ne).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:30$66 ($mul).
+Removed top 3 bits (of 16) from mux cell fold_hi.$ternary$fold_hi.sv:33$67 ($mux).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:30$77 ($mul).
+Removed top 3 bits (of 16) from mux cell fold_hi.$ternary$fold_hi.sv:33$78 ($mux).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:30$90 ($mul).
+Removed top 3 bits (of 16) from mux cell fold_hi.$ternary$fold_hi.sv:33$91 ($mux).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:30$101 ($mul).
+Removed top 3 bits (of 16) from mux cell fold_hi.$ternary$fold_hi.sv:33$102 ($mux).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:30$114 ($mul).
+Removed top 3 bits (of 16) from mux cell fold_hi.$ternary$fold_hi.sv:33$115 ($mux).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:30$125 ($mul).
+Removed top 3 bits (of 16) from mux cell fold_hi.$ternary$fold_hi.sv:33$126 ($mux).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:30$138 ($mul).
+Removed top 3 bits (of 16) from mux cell fold_hi.$ternary$fold_hi.sv:33$139 ($mux).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:30$149 ($mul).
+Removed top 3 bits (of 16) from mux cell fold_hi.$ternary$fold_hi.sv:33$150 ($mux).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$or$fold_hi.sv:42$165 ($or).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$or$fold_hi.sv:42$165 ($or).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$or$fold_hi.sv:42$165 ($or).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$or$fold_hi.sv:42$181 ($or).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$or$fold_hi.sv:42$181 ($or).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$or$fold_hi.sv:42$181 ($or).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$or$fold_hi.sv:42$197 ($or).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$or$fold_hi.sv:42$197 ($or).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$or$fold_hi.sv:42$197 ($or).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$or$fold_hi.sv:42$213 ($or).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$or$fold_hi.sv:42$213 ($or).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$or$fold_hi.sv:42$213 ($or).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:29$216 ($mul).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$sub$fold_hi.sv:36$219 ($sub).
+Removed top 4 bits (of 16) from port Y of cell fold_hi.$sub$fold_hi.sv:36$219 ($sub).
+Removed top 4 bits (of 16) from port B of cell fold_hi.$sub$fold_hi.sv:36$219 ($sub).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$add$fold_hi.sv:37$222 ($add).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:29$226 ($mul).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$sub$fold_hi.sv:36$229 ($sub).
+Removed top 4 bits (of 16) from port Y of cell fold_hi.$sub$fold_hi.sv:36$229 ($sub).
+Removed top 4 bits (of 16) from port B of cell fold_hi.$sub$fold_hi.sv:36$229 ($sub).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$add$fold_hi.sv:37$232 ($add).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:29$236 ($mul).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$sub$fold_hi.sv:36$239 ($sub).
+Removed top 4 bits (of 16) from port Y of cell fold_hi.$sub$fold_hi.sv:36$239 ($sub).
+Removed top 4 bits (of 16) from port B of cell fold_hi.$sub$fold_hi.sv:36$239 ($sub).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$add$fold_hi.sv:37$242 ($add).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:29$246 ($mul).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$sub$fold_hi.sv:36$249 ($sub).
+Removed top 4 bits (of 16) from port Y of cell fold_hi.$sub$fold_hi.sv:36$249 ($sub).
+Removed top 4 bits (of 16) from port B of cell fold_hi.$sub$fold_hi.sv:36$249 ($sub).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$add$fold_hi.sv:37$252 ($add).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:29$256 ($mul).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$sub$fold_hi.sv:36$259 ($sub).
+Removed top 4 bits (of 16) from port Y of cell fold_hi.$sub$fold_hi.sv:36$259 ($sub).
+Removed top 4 bits (of 16) from port B of cell fold_hi.$sub$fold_hi.sv:36$259 ($sub).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$add$fold_hi.sv:37$262 ($add).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:29$266 ($mul).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$sub$fold_hi.sv:36$269 ($sub).
+Removed top 4 bits (of 16) from port Y of cell fold_hi.$sub$fold_hi.sv:36$269 ($sub).
+Removed top 4 bits (of 16) from port B of cell fold_hi.$sub$fold_hi.sv:36$269 ($sub).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$add$fold_hi.sv:37$272 ($add).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:29$276 ($mul).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$sub$fold_hi.sv:36$279 ($sub).
+Removed top 4 bits (of 16) from port Y of cell fold_hi.$sub$fold_hi.sv:36$279 ($sub).
+Removed top 4 bits (of 16) from port B of cell fold_hi.$sub$fold_hi.sv:36$279 ($sub).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$add$fold_hi.sv:37$282 ($add).
+Removed top 8 bits (of 12) from port B of cell fold_hi.$mul$fold_hi.sv:29$286 ($mul).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$sub$fold_hi.sv:36$289 ($sub).
+Removed top 4 bits (of 16) from port Y of cell fold_hi.$sub$fold_hi.sv:36$289 ($sub).
+Removed top 4 bits (of 16) from port B of cell fold_hi.$sub$fold_hi.sv:36$289 ($sub).
+Removed top 4 bits (of 16) from port A of cell fold_hi.$add$fold_hi.sv:37$292 ($add).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$or$fold_hi.sv:42$163 ($or).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$or$fold_hi.sv:42$163 ($or).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$or$fold_hi.sv:42$163 ($or).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$164 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$164 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$164 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$or$fold_hi.sv:42$179 ($or).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$or$fold_hi.sv:42$179 ($or).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$or$fold_hi.sv:42$179 ($or).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$180 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$180 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$180 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$or$fold_hi.sv:42$195 ($or).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$or$fold_hi.sv:42$195 ($or).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$or$fold_hi.sv:42$195 ($or).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$196 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$196 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$196 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$or$fold_hi.sv:42$211 ($or).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$or$fold_hi.sv:42$211 ($or).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$or$fold_hi.sv:42$211 ($or).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$212 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$212 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$212 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$161 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$161 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$161 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$162 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$162 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$162 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$177 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$177 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$177 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$178 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$178 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$178 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$193 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$193 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$193 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$194 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$194 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$194 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$209 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$209 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$209 ($and).
+Removed top 1 bits (of 19) from port Y of cell fold_hi.$and$fold_hi.sv:42$210 ($and).
+Removed top 1 bits (of 19) from port A of cell fold_hi.$and$fold_hi.sv:42$210 ($and).
+Removed top 1 bits (of 19) from port B of cell fold_hi.$and$fold_hi.sv:42$210 ($and).
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$196_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$or$fold_hi.sv:42$195_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$194_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$193_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$or$fold_hi.sv:42$213_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$or$fold_hi.sv:42$165_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$164_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$or$fold_hi.sv:42$163_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$162_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$161_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$209_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$210_Y.
+Removed top 1 bits (of 3) from wire fold_hi.$add$fold_hi.sv:10$51_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$or$fold_hi.sv:42$211_Y.
+Removed top 1 bits (of 3) from wire fold_hi.$add$fold_hi.sv:10$47_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$212_Y.
+Removed top 1 bits (of 3) from wire fold_hi.$add$fold_hi.sv:10$43_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$or$fold_hi.sv:42$197_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$or$fold_hi.sv:42$181_Y.
+Removed top 1 bits (of 3) from wire fold_hi.$add$fold_hi.sv:10$39_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$180_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$or$fold_hi.sv:42$179_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$178_Y.
+Removed top 1 bits (of 19) from wire fold_hi.$and$fold_hi.sv:42$177_Y.
+Removed top 3 bits (of 16) from wire fold_hi.MUL[7].corr.
+Removed top 3 bits (of 16) from wire fold_hi.MUL[6].corr.
+Removed top 3 bits (of 16) from wire fold_hi.MUL[5].corr.
+Removed top 3 bits (of 16) from wire fold_hi.MUL[4].corr.
+Removed top 3 bits (of 16) from wire fold_hi.MUL[3].corr.
+Removed top 3 bits (of 16) from wire fold_hi.MUL[2].corr.
+Removed top 3 bits (of 16) from wire fold_hi.MUL[1].corr.
+Removed top 3 bits (of 16) from wire fold_hi.MUL[0].corr.
+
+2.12. Executing PEEPOPT pass (run peephole optimizers).
+
+2.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+Removed 0 unused cells and 44 unused wires.
+<suppressed ~1 debug messages>
+
+2.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module fold_hi:
+  creating $macc model for $sub$fold_hi.sv:36$249 ($sub).
+  creating $macc model for $add$fold_hi.sv:37$262 ($add).
+  creating $macc model for $mul$fold_hi.sv:29$246 ($mul).
+  creating $macc model for $add$fold_hi.sv:37$244 ($add).
+  creating $macc model for $mul$fold_hi.sv:29$256 ($mul).
+  creating $macc model for $add$fold_hi.sv:37$242 ($add).
+  creating $macc model for $sub$fold_hi.sv:36$289 ($sub).
+  creating $macc model for $sub$fold_hi.sv:36$239 ($sub).
+  creating $macc model for $sub$fold_hi.sv:36$279 ($sub).
+  creating $macc model for $mul$fold_hi.sv:29$236 ($mul).
+  creating $macc model for $add$fold_hi.sv:37$234 ($add).
+  creating $macc model for $add$fold_hi.sv:37$274 ($add).
+  creating $macc model for $add$fold_hi.sv:37$232 ($add).
+  creating $macc model for $add$fold_hi.sv:37$292 ($add).
+  creating $macc model for $sub$fold_hi.sv:36$229 ($sub).
+  creating $macc model for $add$fold_hi.sv:37$264 ($add).
+  creating $macc model for $mul$fold_hi.sv:29$226 ($mul).
+  creating $macc model for $add$fold_hi.sv:37$224 ($add).
+  creating $macc model for $sub$fold_hi.sv:36$269 ($sub).
+  creating $macc model for $add$fold_hi.sv:37$222 ($add).
+  creating $macc model for $add$fold_hi.sv:37$294 ($add).
+  creating $macc model for $sub$fold_hi.sv:36$219 ($sub).
+  creating $macc model for $mul$fold_hi.sv:29$266 ($mul).
+  creating $macc model for $mul$fold_hi.sv:29$216 ($mul).
+  creating $macc model for $sub$fold_hi.sv:36$259 ($sub).
+  creating $macc model for $add$fold_hi.sv:37$272 ($add).
+  creating $macc model for $add$fold_hi.sv:37$282 ($add).
+  creating $macc model for $mul$fold_hi.sv:29$286 ($mul).
+  creating $macc model for $mul$fold_hi.sv:30$149 ($mul).
+  creating $macc model for $mul$fold_hi.sv:30$138 ($mul).
+  creating $macc model for $add$fold_hi.sv:37$254 ($add).
+  creating $macc model for $mul$fold_hi.sv:30$125 ($mul).
+  creating $macc model for $mul$fold_hi.sv:30$114 ($mul).
+  creating $macc model for $mul$fold_hi.sv:29$276 ($mul).
+  creating $macc model for $mul$fold_hi.sv:30$101 ($mul).
+  creating $macc model for $mul$fold_hi.sv:30$90 ($mul).
+  creating $macc model for $add$fold_hi.sv:37$252 ($add).
+  creating $macc model for $mul$fold_hi.sv:30$77 ($mul).
+  creating $macc model for $mul$fold_hi.sv:30$66 ($mul).
+  creating $macc model for $add$fold_hi.sv:37$284 ($add).
+  creating $macc model for $add$fold_hi.sv:10$53 ($add).
+  creating $macc model for $add$fold_hi.sv:10$52 ($add).
+  creating $macc model for $add$fold_hi.sv:10$51 ($add).
+  creating $macc model for $add$fold_hi.sv:10$49 ($add).
+  creating $macc model for $add$fold_hi.sv:10$48 ($add).
+  creating $macc model for $add$fold_hi.sv:10$47 ($add).
+  creating $macc model for $add$fold_hi.sv:10$45 ($add).
+  creating $macc model for $add$fold_hi.sv:10$44 ($add).
+  creating $macc model for $add$fold_hi.sv:10$43 ($add).
+  creating $macc model for $add$fold_hi.sv:10$41 ($add).
+  creating $macc model for $add$fold_hi.sv:10$40 ($add).
+  creating $macc model for $add$fold_hi.sv:10$39 ($add).
+  creating $macc model for $add$fold_hi.sv:64$36 ($add).
+  creating $macc model for $add$fold_hi.sv:63$33 ($add).
+  creating $macc model for $add$fold_hi.sv:61$29 ($add).
+  creating $macc model for $add$fold_hi.sv:61$28 ($add).
+  creating $macc model for $add$fold_hi.sv:61$27 ($add).
+  creating $macc model for $add$fold_hi.sv:61$26 ($add).
+  creating $macc model for $add$fold_hi.sv:61$25 ($add).
+  creating $macc model for $add$fold_hi.sv:61$24 ($add).
+  creating $macc model for $add$fold_hi.sv:61$23 ($add).
+  creating $macc model for $add$fold_hi.sv:59$22 ($add).
+  creating $macc model for $add$fold_hi.sv:59$21 ($add).
+  creating $macc model for $add$fold_hi.sv:59$20 ($add).
+  creating $macc model for $add$fold_hi.sv:59$19 ($add).
+  creating $macc model for $add$fold_hi.sv:59$18 ($add).
+  creating $macc model for $add$fold_hi.sv:59$17 ($add).
+  creating $macc model for $add$fold_hi.sv:59$16 ($add).
+  creating $macc model for $add$fold_hi.sv:55$15 ($add).
+  creating $macc model for $add$fold_hi.sv:54$14 ($add).
+  creating $macc model for $add$fold_hi.sv:54$13 ($add).
+  merging $macc model for $add$fold_hi.sv:59$16 into $add$fold_hi.sv:59$17.
+  merging $macc model for $add$fold_hi.sv:59$17 into $add$fold_hi.sv:59$18.
+  merging $macc model for $add$fold_hi.sv:59$18 into $add$fold_hi.sv:59$19.
+  merging $macc model for $add$fold_hi.sv:59$19 into $add$fold_hi.sv:59$20.
+  merging $macc model for $add$fold_hi.sv:59$20 into $add$fold_hi.sv:59$21.
+  merging $macc model for $add$fold_hi.sv:59$21 into $add$fold_hi.sv:59$22.
+  merging $macc model for $add$fold_hi.sv:61$23 into $add$fold_hi.sv:61$24.
+  merging $macc model for $add$fold_hi.sv:61$24 into $add$fold_hi.sv:61$25.
+  merging $macc model for $add$fold_hi.sv:61$25 into $add$fold_hi.sv:61$26.
+  merging $macc model for $add$fold_hi.sv:61$26 into $add$fold_hi.sv:61$27.
+  merging $macc model for $add$fold_hi.sv:61$27 into $add$fold_hi.sv:61$28.
+  merging $macc model for $add$fold_hi.sv:61$28 into $add$fold_hi.sv:61$29.
+  merging $macc model for $add$fold_hi.sv:10$39 into $add$fold_hi.sv:10$40.
+  merging $macc model for $add$fold_hi.sv:10$40 into $add$fold_hi.sv:10$41.
+  merging $macc model for $add$fold_hi.sv:10$43 into $add$fold_hi.sv:10$44.
+  merging $macc model for $add$fold_hi.sv:10$44 into $add$fold_hi.sv:10$45.
+  merging $macc model for $add$fold_hi.sv:10$47 into $add$fold_hi.sv:10$48.
+  merging $macc model for $add$fold_hi.sv:10$48 into $add$fold_hi.sv:10$49.
+  merging $macc model for $add$fold_hi.sv:10$51 into $add$fold_hi.sv:10$52.
+  merging $macc model for $add$fold_hi.sv:10$52 into $add$fold_hi.sv:10$53.
+  merging $macc model for $add$fold_hi.sv:37$282 into $add$fold_hi.sv:37$284.
+  merging $macc model for $add$fold_hi.sv:37$252 into $add$fold_hi.sv:37$254.
+  merging $macc model for $add$fold_hi.sv:37$292 into $add$fold_hi.sv:37$294.
+  merging $macc model for $add$fold_hi.sv:37$222 into $add$fold_hi.sv:37$224.
+  merging $macc model for $add$fold_hi.sv:37$262 into $add$fold_hi.sv:37$264.
+  merging $macc model for $add$fold_hi.sv:37$272 into $add$fold_hi.sv:37$274.
+  merging $macc model for $add$fold_hi.sv:37$232 into $add$fold_hi.sv:37$234.
+  merging $macc model for $add$fold_hi.sv:37$242 into $add$fold_hi.sv:37$244.
+  creating $alu model for $macc $add$fold_hi.sv:64$36.
+  creating $alu model for $macc $add$fold_hi.sv:55$15.
+  creating $alu model for $macc $sub$fold_hi.sv:36$259.
+  creating $alu model for $macc $sub$fold_hi.sv:36$219.
+  creating $alu model for $macc $sub$fold_hi.sv:36$269.
+  creating $alu model for $macc $sub$fold_hi.sv:36$229.
+  creating $alu model for $macc $add$fold_hi.sv:63$33.
+  creating $alu model for $macc $add$fold_hi.sv:54$14.
+  creating $alu model for $macc $sub$fold_hi.sv:36$279.
+  creating $alu model for $macc $sub$fold_hi.sv:36$239.
+  creating $alu model for $macc $sub$fold_hi.sv:36$289.
+  creating $alu model for $macc $add$fold_hi.sv:54$13.
+  creating $alu model for $macc $sub$fold_hi.sv:36$249.
+  creating $macc cell for $mul$fold_hi.sv:30$138: $auto$alumacc.cc:382:replace_macc$335
+  creating $macc cell for $mul$fold_hi.sv:30$149: $auto$alumacc.cc:382:replace_macc$336
+  creating $macc cell for $mul$fold_hi.sv:29$286: $auto$alumacc.cc:382:replace_macc$337
+  creating $macc cell for $add$fold_hi.sv:61$29: $auto$alumacc.cc:382:replace_macc$338
+  creating $macc cell for $mul$fold_hi.sv:30$125: $auto$alumacc.cc:382:replace_macc$339
+  creating $macc cell for $mul$fold_hi.sv:30$114: $auto$alumacc.cc:382:replace_macc$340
+  creating $macc cell for $mul$fold_hi.sv:29$216: $auto$alumacc.cc:382:replace_macc$341
+  creating $macc cell for $mul$fold_hi.sv:29$266: $auto$alumacc.cc:382:replace_macc$342
+  creating $macc cell for $mul$fold_hi.sv:29$276: $auto$alumacc.cc:382:replace_macc$343
+  creating $macc cell for $add$fold_hi.sv:37$294: $auto$alumacc.cc:382:replace_macc$344
+  creating $macc cell for $add$fold_hi.sv:10$41: $auto$alumacc.cc:382:replace_macc$345
+  creating $macc cell for $mul$fold_hi.sv:30$101: $auto$alumacc.cc:382:replace_macc$346
+  creating $macc cell for $add$fold_hi.sv:37$224: $auto$alumacc.cc:382:replace_macc$347
+  creating $macc cell for $mul$fold_hi.sv:29$226: $auto$alumacc.cc:382:replace_macc$348
+  creating $macc cell for $add$fold_hi.sv:37$264: $auto$alumacc.cc:382:replace_macc$349
+  creating $macc cell for $mul$fold_hi.sv:30$90: $auto$alumacc.cc:382:replace_macc$350
+  creating $macc cell for $add$fold_hi.sv:10$45: $auto$alumacc.cc:382:replace_macc$351
+  creating $macc cell for $mul$fold_hi.sv:30$77: $auto$alumacc.cc:382:replace_macc$352
+  creating $macc cell for $add$fold_hi.sv:37$274: $auto$alumacc.cc:382:replace_macc$353
+  creating $macc cell for $add$fold_hi.sv:37$234: $auto$alumacc.cc:382:replace_macc$354
+  creating $macc cell for $mul$fold_hi.sv:29$236: $auto$alumacc.cc:382:replace_macc$355
+  creating $macc cell for $mul$fold_hi.sv:30$66: $auto$alumacc.cc:382:replace_macc$356
+  creating $macc cell for $add$fold_hi.sv:37$284: $auto$alumacc.cc:382:replace_macc$357
+  creating $macc cell for $add$fold_hi.sv:10$53: $auto$alumacc.cc:382:replace_macc$358
+  creating $macc cell for $add$fold_hi.sv:37$254: $auto$alumacc.cc:382:replace_macc$359
+  creating $macc cell for $mul$fold_hi.sv:29$256: $auto$alumacc.cc:382:replace_macc$360
+  creating $macc cell for $add$fold_hi.sv:37$244: $auto$alumacc.cc:382:replace_macc$361
+  creating $macc cell for $mul$fold_hi.sv:29$246: $auto$alumacc.cc:382:replace_macc$362
+  creating $macc cell for $add$fold_hi.sv:10$49: $auto$alumacc.cc:382:replace_macc$363
+  creating $macc cell for $add$fold_hi.sv:59$22: $auto$alumacc.cc:382:replace_macc$364
+  creating $alu cell for $sub$fold_hi.sv:36$249: $auto$alumacc.cc:512:replace_alu$365
+  creating $alu cell for $add$fold_hi.sv:54$13: $auto$alumacc.cc:512:replace_alu$368
+  creating $alu cell for $sub$fold_hi.sv:36$289: $auto$alumacc.cc:512:replace_alu$371
+  creating $alu cell for $sub$fold_hi.sv:36$239: $auto$alumacc.cc:512:replace_alu$374
+  creating $alu cell for $sub$fold_hi.sv:36$279: $auto$alumacc.cc:512:replace_alu$377
+  creating $alu cell for $add$fold_hi.sv:54$14: $auto$alumacc.cc:512:replace_alu$380
+  creating $alu cell for $add$fold_hi.sv:63$33: $auto$alumacc.cc:512:replace_alu$383
+  creating $alu cell for $sub$fold_hi.sv:36$229: $auto$alumacc.cc:512:replace_alu$386
+  creating $alu cell for $sub$fold_hi.sv:36$269: $auto$alumacc.cc:512:replace_alu$389
+  creating $alu cell for $sub$fold_hi.sv:36$219: $auto$alumacc.cc:512:replace_alu$392
+  creating $alu cell for $sub$fold_hi.sv:36$259: $auto$alumacc.cc:512:replace_alu$395
+  creating $alu cell for $add$fold_hi.sv:55$15: $auto$alumacc.cc:512:replace_alu$398
+  creating $alu cell for $add$fold_hi.sv:64$36: $auto$alumacc.cc:512:replace_alu$401
+  created 13 $alu and 30 $macc cells.
+
+2.15. Executing SHARE pass (SAT-based resource sharing).
+
+2.16. Executing OPT pass (performing simple optimizations).
+
+2.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 198 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fold_hi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+2.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fold_hi.
+Performed a total of 0 changes.
+
+2.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 198 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+Removed 28 unused cells and 28 unused wires.
+<suppressed ~29 debug messages>
+
+2.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fold_hi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+2.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fold_hi.
+Performed a total of 0 changes.
+
+2.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 170 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.17. Executing MEMORY pass.
+
+2.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.19. Executing OPT pass (performing simple optimizations).
+
+2.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+<suppressed ~184 debug messages>
+
+2.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 194 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+Removed 24 unused cells and 72 unused wires.
+<suppressed ~25 debug messages>
+
+2.19.5. Finished fast OPT passes.
+
+2.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.21. Executing OPT pass (performing simple optimizations).
+
+2.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 170 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fold_hi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+2.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fold_hi.
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:33$150:
+      Old ports: A=13'0000000000000, B={ \MUL[7].x [7] \MUL[7].x [7] \MUL[7].x [7] \MUL[7].x [7] \MUL[7].x [7] \MUL[7].x }, Y=\MUL[7].corr
+      New ports: A=8'00000000, B=\MUL[7].x, Y=\MUL[7].corr [7:0]
+      New connections: \MUL[7].corr [12:8] = { \MUL[7].corr [7] \MUL[7].corr [7] \MUL[7].corr [7] \MUL[7].corr [7] \MUL[7].corr [7] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:33$139:
+      Old ports: A=13'0000000000000, B={ \MUL[6].x [7] \MUL[6].x [7] \MUL[6].x [7] \MUL[6].x [7] \MUL[6].x [7] \MUL[6].x }, Y=\MUL[6].corr
+      New ports: A=8'00000000, B=\MUL[6].x, Y=\MUL[6].corr [7:0]
+      New connections: \MUL[6].corr [12:8] = { \MUL[6].corr [7] \MUL[6].corr [7] \MUL[6].corr [7] \MUL[6].corr [7] \MUL[6].corr [7] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:33$126:
+      Old ports: A=13'0000000000000, B={ \MUL[5].x [7] \MUL[5].x [7] \MUL[5].x [7] \MUL[5].x [7] \MUL[5].x [7] \MUL[5].x }, Y=\MUL[5].corr
+      New ports: A=8'00000000, B=\MUL[5].x, Y=\MUL[5].corr [7:0]
+      New connections: \MUL[5].corr [12:8] = { \MUL[5].corr [7] \MUL[5].corr [7] \MUL[5].corr [7] \MUL[5].corr [7] \MUL[5].corr [7] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:33$115:
+      Old ports: A=13'0000000000000, B={ \MUL[4].x [7] \MUL[4].x [7] \MUL[4].x [7] \MUL[4].x [7] \MUL[4].x [7] \MUL[4].x }, Y=\MUL[4].corr
+      New ports: A=8'00000000, B=\MUL[4].x, Y=\MUL[4].corr [7:0]
+      New connections: \MUL[4].corr [12:8] = { \MUL[4].corr [7] \MUL[4].corr [7] \MUL[4].corr [7] \MUL[4].corr [7] \MUL[4].corr [7] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:33$102:
+      Old ports: A=13'0000000000000, B={ \MUL[3].x [7] \MUL[3].x [7] \MUL[3].x [7] \MUL[3].x [7] \MUL[3].x [7] \MUL[3].x }, Y=\MUL[3].corr
+      New ports: A=8'00000000, B=\MUL[3].x, Y=\MUL[3].corr [7:0]
+      New connections: \MUL[3].corr [12:8] = { \MUL[3].corr [7] \MUL[3].corr [7] \MUL[3].corr [7] \MUL[3].corr [7] \MUL[3].corr [7] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:33$91:
+      Old ports: A=13'0000000000000, B={ \MUL[2].x [7] \MUL[2].x [7] \MUL[2].x [7] \MUL[2].x [7] \MUL[2].x [7] \MUL[2].x }, Y=\MUL[2].corr
+      New ports: A=8'00000000, B=\MUL[2].x, Y=\MUL[2].corr [7:0]
+      New connections: \MUL[2].corr [12:8] = { \MUL[2].corr [7] \MUL[2].corr [7] \MUL[2].corr [7] \MUL[2].corr [7] \MUL[2].corr [7] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:33$78:
+      Old ports: A=13'0000000000000, B={ \MUL[1].x [7] \MUL[1].x [7] \MUL[1].x [7] \MUL[1].x [7] \MUL[1].x [7] \MUL[1].x }, Y=\MUL[1].corr
+      New ports: A=8'00000000, B=\MUL[1].x, Y=\MUL[1].corr [7:0]
+      New connections: \MUL[1].corr [12:8] = { \MUL[1].corr [7] \MUL[1].corr [7] \MUL[1].corr [7] \MUL[1].corr [7] \MUL[1].corr [7] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:33$67:
+      Old ports: A=13'0000000000000, B={ \MUL[0].x [7] \MUL[0].x [7] \MUL[0].x [7] \MUL[0].x [7] \MUL[0].x [7] \MUL[0].x }, Y=\MUL[0].corr
+      New ports: A=8'00000000, B=\MUL[0].x, Y=\MUL[0].corr [7:0]
+      New connections: \MUL[0].corr [12:8] = { \MUL[0].corr [7] \MUL[0].corr [7] \MUL[0].corr [7] \MUL[0].corr [7] \MUL[0].corr [7] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:64$34:
+      Old ports: A={ \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 [18] \g1 }, B={ \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18] \hi_sum [18:0] }, Y=$ternary$fold_hi.sv:64$34_Y
+      New ports: A=\g1, B=\hi_sum [18:0], Y=$ternary$fold_hi.sv:64$34_Y [18:0]
+      New connections: $ternary$fold_hi.sv:64$34_Y [31:19] = { $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] $ternary$fold_hi.sv:64$34_Y [18] }
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:63$30:
+      Old ports: A={ \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense [18] \dense }, B={ \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 [18] \g0 }, Y=$ternary$fold_hi.sv:63$30_Y
+      New ports: A=\dense, B=\g0, Y=$ternary$fold_hi.sv:63$30_Y [18:0]
+      New connections: $ternary$fold_hi.sv:63$30_Y [31:19] = { $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] $ternary$fold_hi.sv:63$30_Y [18] }
+  Optimizing cells in module \fold_hi.
+    Consolidated identical input bits for $mux cell $ternary$fold_hi.sv:63$31:
+      Old ports: A=$ternary$fold_hi.sv:63$30_Y, B={ \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18] \lo_sum [18:0] }, Y=$ternary$fold_hi.sv:63$31_Y
+      New ports: A=$ternary$fold_hi.sv:63$30_Y [18:0], B=\lo_sum [18:0], Y=$ternary$fold_hi.sv:63$31_Y [18:0]
+      New connections: $ternary$fold_hi.sv:63$31_Y [31:19] = { $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] $ternary$fold_hi.sv:63$31_Y [18] }
+  Optimizing cells in module \fold_hi.
+Performed a total of 11 changes.
+
+2.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 170 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.21.6. Executing OPT_SHARE pass.
+
+2.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.21.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.21.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fold_hi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~43 debug messages>
+
+2.21.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fold_hi.
+Performed a total of 0 changes.
+
+2.21.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 170 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Removed a total of 0 cells.
+
+2.21.14. Executing OPT_SHARE pass.
+
+2.21.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+
+2.21.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+
+2.21.18. Finished fast OPT passes. (There is nothing left to do.)
+
+2.22. Executing TECHMAP pass (map to technology primitives).
+
+2.22.1. Executing Verilog-2005 frontend: /home/jade/tools/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/jade/tools/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod$12350b8c8422a70d10b7db4eaae1202a7148b784\_90_alu for cells of type $alu.
+Using template $paramod$4e6ee5eb737cf7428f8e246e911ae1dac9ae2979\_90_alu for cells of type $alu.
+Using template $paramod$a7ecfa730f7b429cdd2d19291637694b0937162d\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add { \lo[0] [11:3] \MUL[0].u [2:0] } (12 bits, signed)
+  add { \lo[7] [11:3] \MUL[7].u [2:0] } (12 bits, signed)
+  add { \lo[6] [11:3] \MUL[6].u [2:0] } (12 bits, signed)
+  add { \lo[5] [11:3] \MUL[5].u [2:0] } (12 bits, signed)
+  add { \lo[4] [11:3] \MUL[4].u [2:0] } (12 bits, signed)
+  add { \lo[3] [11:3] \MUL[3].u [2:0] } (12 bits, signed)
+  add { \lo[2] [11:3] \MUL[2].u [2:0] } (12 bits, signed)
+  add { \lo[1] [11:3] \MUL[1].u [2:0] } (12 bits, signed)
+  add \w [72] (1 bits, unsigned)
+  add \w [75] (1 bits, unsigned)
+  add \w [74] (1 bits, unsigned)
+  add \w [73] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \MUL[3].x * \w [31:28] (8x4 bits, signed)
+  add \MUL[2].u (12 bits, signed)
+  add { \hi[2] 4'0000 } (16 bits, signed)
+  add { \MUL[2].corr [7] \MUL[2].corr [7] \MUL[2].corr [7] \MUL[2].corr [7] \MUL[2].corr [7] \MUL[2].corr [7:0] 3'000 } (16 bits, signed)
+  add \MUL[4].x * \w [39:36] (8x4 bits, signed)
+  add \MUL[3].u (12 bits, signed)
+  add { \hi[3] 4'0000 } (16 bits, signed)
+  add { \MUL[3].corr [7] \MUL[3].corr [7] \MUL[3].corr [7] \MUL[3].corr [7] \MUL[3].corr [7] \MUL[3].corr [7:0] 3'000 } (16 bits, signed)
+  add \w [76] (1 bits, unsigned)
+  add \w [79] (1 bits, unsigned)
+  add \w [78] (1 bits, unsigned)
+  add \w [77] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \MUL[6].u (12 bits, signed)
+  add { \hi[6] 4'0000 } (16 bits, signed)
+  add { \MUL[6].corr [7] \MUL[6].corr [7] \MUL[6].corr [7] \MUL[6].corr [7] \MUL[6].corr [7] \MUL[6].corr [7:0] 3'000 } (16 bits, signed)
+  add \MUL[0].x * { 1'0 \w [2:0] } (8x4 bits, signed)
+  add \MUL[2].x * \w [23:20] (8x4 bits, signed)
+  add \MUL[1].u (12 bits, signed)
+  add { \hi[1] 4'0000 } (16 bits, signed)
+  add { \MUL[1].corr [7] \MUL[1].corr [7] \MUL[1].corr [7] \MUL[1].corr [7] \MUL[1].corr [7] \MUL[1].corr [7:0] 3'000 } (16 bits, signed)
+  add \MUL[5].u (12 bits, signed)
+  add { \hi[5] 4'0000 } (16 bits, signed)
+  add { \MUL[5].corr [7] \MUL[5].corr [7] \MUL[5].corr [7] \MUL[5].corr [7] \MUL[5].corr [7] \MUL[5].corr [7:0] 3'000 } (16 bits, signed)
+  add \MUL[1].x * { 1'0 \w [10:8] } (8x4 bits, signed)
+  add \w [68] (1 bits, unsigned)
+  add \w [71] (1 bits, unsigned)
+  add \w [70] (1 bits, unsigned)
+  add \w [69] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \MUL[2].x * { 1'0 \w [18:16] } (8x4 bits, signed)
+  add \MUL[4].u (12 bits, signed)
+  add { \hi[4] 4'0000 } (16 bits, signed)
+  add { \MUL[4].corr [7] \MUL[4].corr [7] \MUL[4].corr [7] \MUL[4].corr [7] \MUL[4].corr [7] \MUL[4].corr [7:0] 3'000 } (16 bits, signed)
+  add \MUL[1].x * \w [15:12] (8x4 bits, signed)
+  add \MUL[0].u (12 bits, signed)
+  add { \hi[0] 4'0000 } (16 bits, signed)
+  add { \MUL[0].corr [7] \MUL[0].corr [7] \MUL[0].corr [7] \MUL[0].corr [7] \MUL[0].corr [7] \MUL[0].corr [7:0] 3'000 } (16 bits, signed)
+  add \MUL[3].x * { 1'0 \w [26:24] } (8x4 bits, signed)
+  add \w [64] (1 bits, unsigned)
+  add \w [67] (1 bits, unsigned)
+  add \w [66] (1 bits, unsigned)
+  add \w [65] (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+  add \MUL[7].u (12 bits, signed)
+  add { \hi[7] 4'0000 } (16 bits, signed)
+  add { \MUL[7].corr [7] \MUL[7].corr [7] \MUL[7].corr [7] \MUL[7].corr [7] \MUL[7].corr [7] \MUL[7].corr [7:0] 3'000 } (16 bits, signed)
+  add \MUL[6].x * \w [55:52] (8x4 bits, signed)
+  add \MUL[5].x * \w [47:44] (8x4 bits, signed)
+  add \MUL[0].x * \w [7:4] (8x4 bits, signed)
+  add \MUL[4].x * { 1'0 \w [34:32] } (8x4 bits, signed)
+  add \MUL[5].x * { 1'0 \w [42:40] } (8x4 bits, signed)
+  add \hi[0] (12 bits, signed)
+  add \hi[7] (12 bits, signed)
+  add \hi[6] (12 bits, signed)
+  add \hi[5] (12 bits, signed)
+  add \hi[4] (12 bits, signed)
+  add \hi[3] (12 bits, signed)
+  add \hi[2] (12 bits, signed)
+  add \hi[1] (12 bits, signed)
+  add \MUL[7].x * \w [63:60] (8x4 bits, signed)
+  add \MUL[7].x * { 1'0 \w [58:56] } (8x4 bits, signed)
+  add \MUL[6].x * { 1'0 \w [50:48] } (8x4 bits, signed)
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001100 for cells of type $fa.
+Using template $paramod$ee3d784672cdb1cb32d9a801a3af776716f16b74\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010011 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~4490 debug messages>
+
+2.23. Executing OPT pass (performing simple optimizations).
+
+2.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fold_hi.
+<suppressed ~4232 debug messages>
+
+2.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fold_hi'.
+Computing hashes of 8683 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 8313 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 8214 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 8154 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 8074 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 8010 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 7986 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 7966 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 7946 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 7936 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 7920 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 7904 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 7896 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+Computing hashes of 7878 cells of `\fold_hi'.
+Finding duplicate cells in `\fold_hi'.
+<suppressed ~2415 debug messages>
+Removed a total of 805 cells.
+
+2.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fold_hi..
+Removed 800 unused cells and 2855 unused wires.
+<suppressed ~801 debug messages>
+
+2.23.5. Finished fast OPT passes.
+
+2.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `fold_hi'. Setting top module to fold_hi.
+
+2.24.1. Analyzing design hierarchy..
+Top module:  \fold_hi
+
+2.24.2. Analyzing design hierarchy..
+Top module:  \fold_hi
+Removed 0 unused modules.
+
+2.25. Printing statistics.
+
+=== fold_hi ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1876 wires
+    10951 wire bits
+      191 public wires
+     2658 public wire bits
+        7 ports
+      276 port bits
+     7078 cells
+     3190   $_AND_
+      281   $_MUX_
+      149   $_NOT_
+     1353   $_OR_
+     2105   $_XOR_
+
+2.26. Executing CHECK pass (checking for obvious problems).
+Checking module fold_hi...
+Found and reported 0 problems.
+
+3. Executing ABC pass (technology mapping using ABC).
+
+3.1. Extracting gate netlist of module `\fold_hi' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache/yosys_merged_70acda25.scl (1 files)
+
+3.1.1. Executed ABC.
+Extracted 7078 gates and 7290 wires to a netlist network with 211 inputs and 65 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Jul 28 2026 14:07:14)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache/yosys_merged_70acda25.scl 
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      308
+ABC RESULTS:           AND3_X1 cells:      161
+ABC RESULTS:           AND4_X1 cells:       23
+ABC RESULTS:         AOI211_X1 cells:       37
+ABC RESULTS:          AOI21_X1 cells:      587
+ABC RESULTS:         AOI221_X1 cells:        7
+ABC RESULTS:         AOI222_X1 cells:       12
+ABC RESULTS:          AOI22_X1 cells:       59
+ABC RESULTS:            INV_X1 cells:      280
+ABC RESULTS:           MUX2_X1 cells:       13
+ABC RESULTS:          NAND2_X1 cells:      833
+ABC RESULTS:          NAND3_X1 cells:      300
+ABC RESULTS:          NAND4_X1 cells:       30
+ABC RESULTS:           NOR2_X1 cells:      601
+ABC RESULTS:           NOR3_X1 cells:      191
+ABC RESULTS:           NOR4_X1 cells:        6
+ABC RESULTS:         OAI211_X1 cells:       58
+ABC RESULTS:          OAI21_X1 cells:      554
+ABC RESULTS:         OAI221_X1 cells:        6
+ABC RESULTS:          OAI22_X1 cells:       18
+ABC RESULTS:          OAI33_X1 cells:        6
+ABC RESULTS:            OR2_X1 cells:      221
+ABC RESULTS:            OR3_X1 cells:      110
+ABC RESULTS:            OR4_X1 cells:        3
+ABC RESULTS:          XNOR2_X1 cells:      944
+ABC RESULTS:           XOR2_X1 cells:      513
+ABC RESULTS:        internal signals:     7014
+ABC RESULTS:           input signals:      211
+ABC RESULTS:          output signals:       65
+Removing temp directory.
+Removing global temp directory.
+Removed 0 unused cells and 1988 unused wires.
+
+4. Printing statistics.
+
+=== fold_hi ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     5980        - wires
+     8195        - wire bits
+      164        - public wires
+     2379        - public wire bits
+        7        - ports
+      276        - port bits
+     5881 6.68E+03 cells
+      308  327.712   AND2_X1
+      161   214.13   AND3_X1
+       23   36.708   AND4_X1
+       37    49.21   AOI211_X1
+      587  624.568   AOI21_X1
+        7   11.172   AOI221_X1
+       12   25.536   AOI222_X1
+       59    78.47   AOI22_X1
+      280   148.96   INV_X1
+       13   24.206   MUX2_X1
+      833  664.734   NAND2_X1
+      300    319.2   NAND3_X1
+       30     39.9   NAND4_X1
+      601  479.598   NOR2_X1
+      191  203.224   NOR3_X1
+        6     7.98   NOR4_X1
+       58    77.14   OAI211_X1
+      554  589.456   OAI21_X1
+        6    9.576   OAI221_X1
+       18    23.94   OAI22_X1
+        6   11.172   OAI33_X1
+      221  235.144   OR2_X1
+      110    146.3   OR3_X1
+        3    4.788   OR4_X1
+      944 1.51E+03   XNOR2_X1
+      513  818.748   XOR2_X1
+
+   Chip area for module '\fold_hi': 6678.196000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+5. Executing Verilog backend.
+
+5.1. Executing BMUXMAP pass.
+
+5.2. Executing DEMUXMAP pass.
+Dumping module `\fold_hi'.
+
+End of script. Logfile hash: cd7d30a8e7, time: 2.64s, user: 0.84s, system: 0.05s, MEM: 51.11 MB peak
+Yosys 0.67+102 (git sha1 07a615a28-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 70% 1x abc (1 sec), 4% 29x opt_expr (0 sec), ...

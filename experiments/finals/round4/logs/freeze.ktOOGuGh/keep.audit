@@ -1,0 +1,4 @@
+keep bc5bc08d3e2c52e2a11d5416c01c42fe9ecd0f7585cfea064eecfdbea16cad8a 0x80001f66 0x80002196
+position 0 {"dot": 16448, "gemv": 28692, "steps": 42604, "vload": 2966, "vset": 697, "vstore": 222}
+position 1 {"dot": 16448, "gemv": 28692, "steps": 44509, "vload": 2966, "vset": 697, "vstore": 222}
+PASS all logits, KV, greedy sequence [403, 407]

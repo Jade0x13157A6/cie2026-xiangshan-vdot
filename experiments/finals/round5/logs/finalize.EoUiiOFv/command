@@ -1,0 +1,1 @@
+nice -n 19 bash round5/finalize.sh ../../../r5freeze.20261222/round5 ../../../r5final.20261222 

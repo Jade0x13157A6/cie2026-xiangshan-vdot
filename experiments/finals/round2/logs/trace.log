@@ -1,0 +1,6 @@
+/home/jade/work/xiangshan-vdot/r2trace.coreftky
+gcc -O2 -DORIGINAL -DHOST_TEST -ffp-contract=off -fno-fast-math trace.c -lm -o trace
+trace.c 2743370 efc6835b07e18acf9eb55ec06b668b2990e5b3d5984c1b3c42a7a7351d6f0eed
+kv 34944 3bc474d1766815bb5226a3fecec26616f1c25c87259f8a1cc73d4ffa7db1fab2
+vectors 162800 d7c29420f047537c39842e0af549399ce5a2abc4cde3417ff74a25702ad38f48
+128 greedy scalar logits matched
